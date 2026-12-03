@@ -772,5 +772,595 @@ stay with your group, avoid disturbing wildlife,
 prepare sufficient water and first-aid supplies,
 and avoid trekking during severe weather.
 `
+    },
+
+    {
+        id: 19,
+        title: "Bou Sra Waterfall",
+        location: "Mondulkiri",
+        booked: "800+",
+        price: 150,
+        duration: "2 Day",
+        review: "(520 reviews)",
+        score: "4.8",
+        description: `
+Bou Sra Waterfall is the largest and most famous waterfall in Mondulkiri province, celebrated for its dramatic three-tier cascade surrounded by lush tropical forests and cool mountain air.
+
+Day 1: Journey and Waterfall Exploration
+Morning:
+- Depart for Mondulkiri province and arrive in Sen Monorom.
+- Meet your local guide and head toward Bou Sra Eco Park.
+- Enjoy a scenic walk through the surrounding jungle trails.
+
+Afternoon:
+- Explore the upper and lower tiers of Bou Sra Waterfall.
+- Take photographs and enjoy the refreshing mist and natural pool.
+- Experience optional ziplining over the forest canopy.
+
+Evening:
+- Check in to a local eco-lodge or resort.
+- Enjoy a traditional Khmer or Bunong dinner.
+
+Day 2: Forest Trails and Return
+Morning:
+- Enjoy breakfast surrounded by cool mountain breezes.
+- Take a short morning walk to nearby viewpoints and coffee stalls.
+- Purchase local wild honey and forest products.
+
+Afternoon:
+- Enjoy lunch in Sen Monorom town.
+- Prepare for your return journey.
+
+Evening:
+- Arrive back at your destination.
+
+Safety: Always stay behind safety barriers near slippery rocks, swim only in designated safe zones, wear sturdy footwear, and follow local guide instructions during the rainy season.
+`
+    },
+
+    {
+        id: 20,
+        title: "Mondulkiri Project",
+        location: "Mondulkiri",
+        booked: "1,200+",
+        price: 180,
+        duration: "2 Day",
+        review: "(890 reviews)",
+        score: "4.9",
+        description: `
+The Mondulkiri Project is an ethical elephant sanctuary and forest conservation initiative where visitors can learn about elephant rescue and enjoy a meaningful wildlife experience in their natural habitat.
+
+Day 1: Ethical Elephant Sanctuary Experience
+Morning:
+- Arrive at the Mondulkiri Project meeting point and transfer to the sanctuary.
+- Receive an introduction to elephant conservation and sanctuary rules.
+- Walk into the protected jungle to observe rescued elephants roaming freely.
+
+Afternoon:
+- Prepare natural treats and feed the elephants under guide supervision.
+- Walk alongside the elephants down to the jungle river.
+- Watch the elephants bathe and play in the water.
+
+Evening:
+- Stay overnight in a rustic jungle lodge or hammock camp.
+- Enjoy a communal dinner and learn about indigenous Bunong culture.
+
+Day 2: Jungle Trekking and Waterfall Visit
+Morning:
+- Wake up to the sounds of the rainforest and enjoy breakfast.
+- Embark on a guided jungle trek through protected community forest.
+- Visit a secluded forest waterfall for a refreshing swim.
+
+Afternoon:
+- Return to the base camp for a local lunch.
+- Transfer back to Sen Monorom town.
+
+Evening:
+- Depart for your next destination.
+
+Safety: Never ride elephants, maintain a respectful distance as instructed by mahouts, bring insect repellent and trekking shoes, and carry sufficient drinking water.
+`
+    },
+
+    {
+        id: 21,
+        title: "Sea Forest Resort",
+        location: "Mondulkiri",
+        booked: "650+",
+        price: 140,
+        duration: "2 Day",
+        review: "(410 reviews)",
+        score: "4.7",
+        description: `
+Sea Forest Resort offers breathtaking panoramic views over an endless ocean of green hills and pine forests in Mondulkiri, making it an ideal retreat for nature lovers and photography enthusiasts.
+
+Day 1: Scenic Hills and Sunset Views
+Morning:
+- Arrive in Mondulkiri and check in to Sea Forest Resort.
+- Settle into your hillside bungalow overlooking the forest valley.
+- Enjoy a welcome drink with panoramic mountain views.
+
+Afternoon:
+- Stroll through the landscaped gardens and scenic viewing decks.
+- Capture stunning landscape photos of the rolling green canopy.
+- Relax at the hilltop cafe with locally grown Mondulkiri coffee.
+
+Evening:
+- Watch the sunset cast golden light across the sea of trees.
+- Enjoy dinner at the resort restaurant in the cool evening air.
+
+Day 2: Morning Mist and Nature Walk
+Morning:
+- Wake up early to witness morning mist drifting over the forest valley.
+- Enjoy breakfast overlooking the mountains.
+- Take a peaceful nature walk along the surrounding pine-covered ridges.
+
+Afternoon:
+- Check out and visit nearby local markets for souvenirs.
+- Prepare for your departure.
+
+Evening:
+- Return to your destination.
+
+Safety: Bring warm clothing as temperatures drop significantly at night and early morning, stay on marked viewing platforms, and watch your step on sloped pathways.
+`
+    },
+
+    {
+        id: 22,
+        title: "Romnea Waterfall",
+        location: "Mondulkiri",
+        booked: "400+",
+        price: 120,
+        duration: "1 Day",
+        review: "(310 reviews)",
+        score: "4.6",
+        description: `
+Romnea Waterfall is a peaceful natural cascade tucked away amidst lush forests, bamboo groves, and rolling hills, offering a tranquil escape away from crowded tourist spots.
+
+Day 1: Peaceful Waterfall and Forest Retreat
+Morning:
+- Depart from Sen Monorom toward Romnea Waterfall.
+- Drive through scenic countryside and coffee plantations.
+- Arrive at the waterfall entrance and walk down the shaded forest path.
+
+Afternoon:
+- Relax beside the wide, gentle cascades of Romnea Waterfall.
+- Enjoy a picnic lunch on the riverbank surrounded by nature.
+- Take photos of the serene forest scenery and clear streams.
+
+Evening:
+- Head back to Sen Monorom town before dusk.
+- Enjoy dinner at a local restaurant.
+
+Safety: Wear non-slip sandals or water shoes when walking near wet rocks, keep valuables dry, and avoid deep currents during peak rainy months.
+`
+    },
+
+    {
+        id: 23,
+        title: "Sen Monorom Waterfall",
+        location: "Mondulkiri",
+        booked: "550+",
+        price: 110,
+        duration: "1 Day",
+        review: "(390 reviews)",
+        score: "4.6",
+        description: `
+Located just minutes from the provincial capital, Sen Monorom Waterfall provides a refreshing natural setting with shaded picnic spots, gentle cascades, and soothing forest scenery.
+
+Day 1: Relaxing Nature Escape
+Morning:
+- Travel a short distance from Sen Monorom town center to the waterfall.
+- Walk along the tree-lined trails leading to the river.
+- Enjoy the fresh morning air and tranquil sound of rushing water.
+
+Afternoon:
+- Relax in a riverside hut and enjoy local Khmer snacks and lunch.
+- Dip your feet in the cool mountain stream and take photographs.
+- Explore the surrounding greenery and small forest paths.
+
+Evening:
+- Return to town for sunset views and dinner.
+
+Safety: Supervise children closely near the water, avoid climbing wet boulders, and dispose of all litter properly to keep the forest clean.
+`
+    },
+
+    {
+        id: 24,
+        title: "Chrey Thom Waterfall",
+        location: "Mondulkiri",
+        booked: "350+",
+        price: 130,
+        duration: "1 Day",
+        review: "(280 reviews)",
+        score: "4.7",
+        description: `
+Chrey Thom Waterfall is known for its wide curtain of flowing water framed by ancient trees and peaceful forest landscapes, making it a hidden gem for quiet nature exploration.
+
+Day 1: Forest Cascade Adventure
+Morning:
+- Depart from Sen Monorom with a local guide toward Chrey Thom Waterfall.
+- Enjoy scenic views of Mondulkiri's rolling hills along the way.
+- Descend the trail into the shaded valley where the waterfall flows.
+
+Afternoon:
+- Admire the wide cascade and towering trees surrounding the pool.
+- Enjoy a packed lunch and unwind in the peaceful natural environment.
+- Capture photographs of the waterfall and surrounding flora.
+
+Evening:
+- Return to Sen Monorom town for dinner and rest.
+
+Safety: Travel with a local guide if visiting during the wet season, wear sturdy footwear for steep steps, and carry drinking water.
+`
+    },
+
+    {
+        id: 25,
+        title: "Pida Coffee Farm",
+        location: "Mondulkiri",
+        booked: "480+",
+        price: 115,
+        duration: "1 Day",
+        review: "(340 reviews)",
+        score: "4.8",
+        description: `
+Pida Coffee Farm invites visitors to experience Mondulkiri's famous highland coffee culture, offering freshly roasted brews alongside sweeping views of lush green plantations.
+
+Day 1: Highland Coffee Tour and Tasting
+Morning:
+- Arrive at Pida Coffee Farm in the cool morning hours.
+- Take a guided walk through rows of Arabica and Robusta coffee trees.
+- Learn about sustainable farming, harvesting, and roasting processes.
+
+Afternoon:
+- Enjoy a freshly brewed cup of Mondulkiri coffee on the terrace.
+- Relax while taking in panoramic views of the green plantations and hills.
+- Purchase freshly roasted coffee beans and local honey as souvenirs.
+
+Evening:
+- Return to your accommodation in Sen Monorom.
+
+Safety: Wear sun protection and comfortable walking shoes while touring the plantation slopes, and stay on designated farm paths.
+`
+    },
+
+    {
+        id: 26,
+        title: "Phnom Dos Kramom",
+        location: "Mondulkiri",
+        booked: "600+",
+        price: 100,
+        duration: "1 Day",
+        review: "(450 reviews)",
+        score: "4.7",
+        description: `
+Phnom Dos Kramom is a sacred hilltop viewpoint overlooking Sen Monorom, offering sweeping 360-degree mountain panoramas, cool breezes, and deep cultural significance for the indigenous Bunong people.
+
+Day 1: Hilltop Panorama and Cultural Visit
+Morning:
+- Ascend to the summit of Phnom Dos Kramom.
+- Visit the sacred shrine revered by local Bunong communities.
+- Enjoy crisp mountain air and panoramic views of the surrounding valleys.
+
+Afternoon:
+- Explore the hilltop trails and relax at the scenic lookout points.
+- Learn about local legends and cultural traditions connected to the mountain.
+
+Evening:
+- Stay for a spectacular sunset over the rolling hills of Mondulkiri.
+- Descend to Sen Monorom town for dinner.
+
+Safety: Dress respectfully when visiting the sacred shrine, bring a light jacket for windy hilltop conditions, and drive carefully on the winding hill road.
+`
+    },
+
+    {
+        id: 27,
+        title: "Pine Tree Plantation",
+        location: "Mondulkiri",
+        booked: "520+",
+        price: 105,
+        duration: "1 Day",
+        
+        review: "(380 reviews)",
+        score: "4.7",
+        description: `
+Mondulkiri's Pine Tree Plantation offers a serene woodland atmosphere where towering pine trees line quiet trails, creating a refreshing outdoor escape ideal for walking and photography.
+
+Day 1: Woodland Walk and Outdoor Picnic
+Morning:
+- Arrive at the Pine Tree Plantation in the cool morning air.
+- Walk along peaceful trails shaded by tall, fragrant pine trees.
+- Enjoy birdwatching and the tranquil atmosphere of the highland woods.
+
+Afternoon:
+- Set up a relaxing picnic beneath the pine canopy.
+- Take scenic photographs along the symmetrical rows of trees.
+- Unwind in nature away from the bustle of the city.
+
+Evening:
+- Head back to Sen Monorom town before dark.
+
+Safety: Avoid lighting fires or smoking in the pine forest, stay on main walking trails, and bring water and light outerwear.
+`
+    },
+
+    {
+        id: 28,
+        title: "Phnom Sampeau",
+        location: "Battambang",
+        booked: "1,500+",
+        price: 130,
+        duration: "1 Day",
+        
+        review: "(1,120 reviews)",
+        score: "4.9",
+        description: `
+Phnom Sampeau is a dramatic limestone mountain near Battambang featuring hilltop pagodas, poignant historical caves, sweeping countryside views, and a world-famous bat exodus at sunset.
+
+Day 1: Hilltop Temples, Caves, and Sunset Bat Exodus
+Morning:
+- Depart from Battambang city to Phnom Sampeau.
+- Climb or take a motorbike up the winding mountain road to the hilltop temples.
+- Admire panoramic views of rice paddies and sugar palm trees.
+
+Afternoon:
+- Visit the historic caves and learn about the region's past.
+- Explore the mountain shrines and watch playful macaques from a safe distance.
+- Descend to the base of the mountain in the late afternoon.
+
+Evening:
+- Find a viewing spot near the Bat Cave before sunset.
+- Witness millions of bats streaming out into the twilight sky in a mesmerizing ribbon.
+- Return to Battambang city for dinner.
+
+Safety: Keep personal belongings secure around monkeys, wear comfortable shoes for steep stairways, and avoid standing directly beneath the cave entrance.
+`
+    },
+
+    {
+        id: 29,
+        title: "Bamboo Train",
+        location: "Battambang",
+        booked: "1,800+",
+        price: 110,
+        duration: "1 Day",
+        
+        review: "(1,350 reviews)",
+        score: "4.8",
+        description: `
+Battambang's famous Bamboo Train (Norry) offers an unforgettable open-air ride on a motorized bamboo platform gliding across scenic countryside tracks and lush green rice fields.
+
+Day 1: Countryside Bamboo Train Adventure
+Morning:
+- Arrive at the Bamboo Train station outside Battambang town.
+- Board your handcrafted bamboo platform and meet your local driver.
+- Ride through picturesque villages, bridges, and expansive rice paddies.
+
+Afternoon:
+- Experience the unique tradition of dismantling the train when meeting oncoming carts.
+- Stop at the turnaround village to browse local handicrafts and cold drinks.
+- Ride back through the breezy countryside landscape.
+
+Evening:
+- Return to Battambang city center to relax and enjoy local cuisine.
+
+Safety: Keep hands, feet, and loose items inside the bamboo platform while moving, hold onto your hat, and follow your driver's instructions during track crossings.
+`
+    },
+
+    {
+        id: 30,
+        title: "Wat Banan",
+        location: "Battambang",
+        booked: "900+",
+        price: 120,
+        duration: "1 Day",
+        review: "(680 reviews)",
+        score: "4.8",
+        description: `
+Wat Banan is an atmospheric 11th-century Angkorian hilltop temple featuring five sandstone towers, stone stairways, and sweeping views over Battambang's countryside and Sangkae River.
+
+Day 1: Ancient Hilltop Temple Exploration
+Morning:
+- Travel along the scenic Sangkae River road from Battambang to Wat Banan.
+- Ascend the 358-step laterite staircase to the temple summit.
+- Explore the five ancient towers and intricate stone carvings.
+
+Afternoon:
+- Enjoy panoramic views of surrounding villages, vineyards, and green fields.
+- Relax in the shaded picnic area at the base of the hill and sample fresh local fruit.
+
+Evening:
+- Return to Battambang city for sunset along the riverfront.
+
+Safety: Take your time climbing the steep stone steps, bring plenty of water, and wear sun protection and sturdy walking shoes.
+`
+    },
+
+    {
+        id: 31,
+        title: "Wat Ek Phnom",
+        location: "Battambang",
+        booked: "850+",
+        price: 115,
+        duration: "1 Day",
+        
+        review: "(610 reviews)",
+        score: "4.7",
+        description: `
+Wat Ek Phnom is an 11th-century sandstone temple ruin set beside a peaceful lotus pond and a towering modern Buddha statue, showcasing rich Khmer history and quiet rural charm.
+
+Day 1: Temple Ruins and Countryside Villages
+Morning:
+- Drive through traditional villages and rice fields north of Battambang.
+- Arrive at Wat Ek Phnom and admire the giant white Buddha statue.
+- Explore the ancient sandstone temple ruins and carved lintels.
+
+Afternoon:
+- Stroll around the lotus ponds and active pagoda grounds.
+- Visit nearby village workshops making traditional rice paper and prahok.
+
+Evening:
+- Return to Battambang town for dinner.
+
+Safety: Watch your step around uneven ancient stones, dress modestly when entering active pagoda areas, and stay hydrated.
+`
+    },
+
+    {
+        id: 32,
+        title: "Bat Cave",
+        location: "Battambang",
+        booked: "1,400+",
+        price: 100,
+        duration: "1 Day",
+        image: "",
+        review: "(980 reviews)",
+        score: "4.9",
+        description: `
+The Bat Cave at Phnom Sampeau offers one of Cambodia's most extraordinary natural wildlife spectacles, as millions of wrinkle-lipped bats pour into the evening sky at dusk.
+
+Day 1: Evening Bat Exodus Spectacle
+Morning:
+- Explore Battambang's countryside villages and local craft markets.
+- Enjoy a relaxed local lunch in town.
+
+Afternoon:
+- Travel to the base of Phnom Sampeau in the late afternoon.
+- Settle into a comfortable viewing spot facing the cliffside cave mouth.
+
+Evening:
+- Watch thousands upon thousands of bats emerge in a continuous swirling stream for nearly an hour.
+- Capture dramatic silhouette photographs against the sunset sky.
+- Return to Battambang for dinner.
+
+Safety: Observe quietly without using bright flashlights or lasers toward the cave, keep a respectful distance, and bring insect repellent for dusk.
+`
+    },
+    {
+        id: 33,
+        title: "Battambang Colonial Buildings",
+        location: "Battambang",
+        booked: "750+",
+        price: 95,
+        duration: "1 Day",
+        image: "",
+        review: "(540 reviews)",
+        score: "4.7",
+        description: `
+Battambang's historic center preserves some of Cambodia's finest French colonial and mid-century architecture, featuring pastel shophouses, heritage mansions, and vibrant riverside streets.
+
+Day 1: Heritage Architecture Walking Tour
+Morning:
+- Begin a guided walking tour along Streets 1, 2, and 3 near the Sangkae River.
+- Admire well-preserved French colonial shophouses, wooden shutters, and vintage facades.
+- Visit the former Governor's Residence and historic local markets.
+
+Afternoon:
+- Stop at a heritage cafe housed in a restored colonial building for lunch and coffee.
+- Browse local art galleries and boutique shops tucked into historic alleyways.
+
+Evening:
+- Enjoy a sunset stroll along the river promenade and dine at a local restaurant.
+
+Safety: Watch for traffic when crossing streets and taking photos, wear comfortable walking shoes, and carry sun protection.
+`
+    },
+
+    {
+        id: 34,
+        title: "Wat Samrong Knong",
+        location: "Battambang",
+        booked: "500+",
+        price: 100,
+        duration: "1 Day",
+        image: "",
+        review: "(370 reviews)",
+        score: "4.6",
+        description: `
+Wat Samrong Knong is one of Battambang's oldest pagodas, blending peaceful temple grounds and ancient brick stupas with an important historical memorial site reflecting Cambodia's past.
+
+Day 1: Historical and Cultural Reflection
+Morning:
+- Travel to Wat Samrong Knong in a quiet rural neighborhood of Battambang.
+- Walk through the tranquil pagoda grounds and admire the centuries-old brick stupa.
+- Learn about the pagoda's history from local guides.
+
+Afternoon:
+- Visit the nearby memorial stupa and reflect on Cambodia's modern history.
+- Explore the surrounding village greenery and local fruit orchards.
+
+Evening:
+- Return to Battambang town for dinner and rest.
+
+Safety: Dress modestly covering shoulders and knees, maintain a respectful and quiet demeanor on temple grounds, and stay hydrated.
+`
+    },
+
+    {
+        id: 35,
+        title: "Phare Ponleu Selpak",
+        location: "Battambang",
+        booked: "1,600+",
+        price: 125,
+        duration: "1 Day",
+        image: "",
+        review: "(1,250 reviews)",
+        score: "4.9",
+        description: `
+Phare Ponleu Selpak is a renowned Cambodian non-profit arts school and circus in Battambang, empowering local youth through acrobatics, theater, live music, and visual arts.
+
+Day 1: Cambodian Circus and Creative Arts Experience
+Morning:
+- Visit the Phare Ponleu Selpak campus to tour the visual arts, music, and performance schools.
+- Learn how the organization supports education and community development through the arts.
+
+Afternoon:
+- Browse student artwork at the campus gallery and enjoy refreshments at the cafe.
+- Relax in Battambang town before the evening show.
+
+Evening:
+- Take your seat under the big top tent for an electrifying live circus performance.
+- Experience high-energy acrobatics, storytelling, and traditional Khmer music.
+- Return to your accommodation after the show.
+
+Safety: Arrive early to secure good seating, follow photography guidelines during live performances, and keep personal items secure.
+`
+    },
+
+    {
+        id: 36,
+        title: "Sek Sak Resort",
+        location: "Battambang",
+        booked: "450+",
+        price: 110,
+        duration: "1 Day",
+        image: "",
+        review: "(320 reviews)",
+        score: "4.6",
+        description: `
+Sek Sak Resort is a tranquil riverside nature retreat in Battambang province, offering lush greenery, shaded bamboo huts, and calm flowing waters ideal for unwinding in nature.
+
+Day 1: Riverside Relaxation and Nature Escape
+Morning:
+- Depart from Battambang city toward Sek Sak Resort in Ratanak Mondul district.
+- Enjoy scenic countryside views of orchards and rolling hills along the way.
+- Arrive at the resort and settle into a shaded riverside hut.
+
+Afternoon:
+- Relax beside the clear river and enjoy a traditional Khmer lunch.
+- Take a peaceful walk through the green surroundings and bamboo groves.
+- Unwind in a hammock and enjoy the quiet natural scenery.
+
+Evening:
+- Return to Battambang city before dark for dinner.
+
+Safety: Swim only in shallow, calm areas of the river, supervise children near the water, and bring insect repellent and extra clothes.
+`
     }
+
 ];
