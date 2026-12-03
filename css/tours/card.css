@@ -1,0 +1,265 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef4ff;
+    color: #1e293b;
+}
+
+.top-travel,
+.tour-packages {
+    background-color: #eef4ff;
+    padding: 25px 0;
+}
+
+.tour-packages {
+    padding-top: 10px;
+    padding-bottom: 45px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 15px;
+}
+
+.h-text {
+    color: #000;
+}
+
+.h-text span {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.star {
+    color: rgb(13, 37, 213);
+    font-size: 28px;
+    margin-right: 6px;
+}
+
+.h-text p {
+    font-size: 16px;
+    margin: 6px 0 0;
+    color: #475569;
+}
+
+.view-more {
+    font-size: 16px;
+    color: rgb(29, 95, 247);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.view-more:hover {
+    text-decoration: underline;
+}
+
+.card-box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.top-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-position: center;
+    transition: 0.3s ease;
+}
+
+.top-card:hover .card-img img {
+    transform: scale(1.04);
+}
+
+.rank-btn {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    border-radius: 10px;
+    padding: 6px 9px;
+    color: #fff;
+    background-color: rgb(29, 95, 247);
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.rank-btn:active {
+    transform: scale(0.96);
+}
+
+.desc {
+    padding: 12px 15px 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-head-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.title {
+    font-size: 19px;
+    margin: 0 0 8px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.star-rating {
+    color: rgb(250, 206, 7);
+}
+
+.score {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.review {
+    color: #64748b;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.loca-icon {
+    color: rgb(3, 60, 166);
+    width: 18px;
+}
+
+.pkg-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+.pkg-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pkg-footer {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.pkg-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(29, 95, 247);
+}
+
+.pkg-price span {
+    font-size: 13px;
+    font-weight: 400;
+    color: #64748b;
+}
+
+.pkg-book-btn {
+    background-color: rgb(29, 95, 247);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.pkg-book-btn:hover {
+    background-color: rgb(8, 27, 174);
+}
+
+.view-all-box {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.view-all-btn {
+    background-color: #fff;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.view-all-btn:hover {
+    border-color: rgb(29, 95, 247);
+    color: rgb(29, 95, 247);
+}
+
+@media (max-width: 768px) {
+    .card-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .card-box {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
