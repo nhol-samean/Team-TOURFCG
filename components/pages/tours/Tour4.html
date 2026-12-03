@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Tour Packages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --bg-page: #eef3fb;
+      --bg-container: #f5f8fd;
+      --border-frame: #2563eb;
+      --card-bg: #ffffff;
+      --text-primary: #1e293b;
+      --text-secondary: #64748b;
+      --text-muted: #94a3b8;
+      --accent-blue: #2563eb;
+      --accent-blue-hover: #1d4ed8;
+      --star-color: #f59e0b;
+      --border-subtle: #e2e8f0;
+      --shadow-card: 0 4px 14px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 10px 24px rgba(37, 99, 235, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      padding: 28px 16px;
+      line-height: 1.45;
+    }
+
+    .tour-section {
+      max-width: 1120px;
+      margin: 0 auto;
+      background-color: var(--bg-container);
+      border: 2px solid var(--border-frame);
+      border-radius: 6px;
+      padding: 20px 22px 24px;
+    }
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .section-title i {
+      color: var(--accent-blue);
+      font-size: 1.05rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .tour-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .tour-card {
+      background: var(--card-bg);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tour-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card-image-wrapper {
+      position: relative;
+      height: 145px;
+      overflow: hidden;
+      background-color: #cbd5e1;
+    }
+
+    .card-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .tour-card:hover .card-image-wrapper img {
+      transform: scale(1.04);
+    }
+
+    .wishlist-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(15, 23, 42, 0.45);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.78rem;
+      backdrop-filter: blur(2px);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .wishlist-btn:hover {
+      background: rgba(239, 68, 68, 0.9);
+      transform: scale(1.06);
+    }
+
+    .card-body {
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .card-top-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tour-name {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .tour-category {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .tour-category i {
+      font-size: 0.68rem;
+      color: var(--text-secondary);
+    }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+    }
+
+    .stars {
+      color: var(--star-color);
+      letter-spacing: -0.5px;
+      font-size: 0.68rem;
+    }
+
+    .rating-score {
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-left: 2px;
+    }
+
+    .review-count {
+      color: var(--text-secondary);
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-row i {
+      width: 12px;
+      text-align: center;
+      color: var(--accent-blue);
+      font-size: 0.7rem;
+    }
+
+    .stats-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .stats-row span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stats-row i {
+      color: var(--text-secondary);
+      font-size: 0.68rem;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .price {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
+
+    .price span {
+      font-size: 0.7rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+    }
+
+    .btn-book {
+      background-color: var(--accent-blue);
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 11px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-book:hover {
+      background-color: var(--accent-blue-hover);
+    }
+    .view-all-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 18px;
+    }
+
+    .btn-view-all {
+      background-color: #ffffff;
+      color: var(--text-primary);
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 0.74rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+      transition: all 0.2s ease;
+    }
+
+    .btn-view-all:hover {
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+    }
+
+    @media (max-width: 900px) {
+      .tour-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 580px) {
+      .tour-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tour-section {
+        padding: 16px 14px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="tour-section">
+    <header class="section-header">
+      <h2 class="section-title">
+        <i class="fa-solid fa-suitcase-rolling"></i>
+        Our Tour Packages
+      </h2>
+      <p class="section-subtitle">Explore 12 amazing tour packages across 10 province of Cambodia</p>
+    </header>
+
+    <div class="tour-grid">
+      <!-- 1. Angkor Wat -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtp3lhc9frrwi1RLy15b_3k1EDMUBz-8cX3D-7EqqpPQ&s=10" alt="Angkor Wat" />
+          <button class="wishlist-btn" aria-label="Save Angkor Wat"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Angkor Wat</h3>
+            <span class="tour-category"><i class="fa-solid fa-gopuram"></i> Temple</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+            <span class="rating-score">4.9</span>
+            <span class="review-count">(1.8k reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Siem Reap, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 500+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$50<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Royal Palace -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKqmmicFnPHYbroJmbWmvlVRNAVDuPVMLkzizL3hT3MA&s=10" alt="Royal Palace" />
+          <button class="wishlist-btn" aria-label="Save Royal Palace"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Royal Palace</h3>
+            <span class="tour-category"><i class="fa-solid fa-landmark"></i> Historical Site</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(890 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Phnom Penh, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 450+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 1 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$30<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Koh Rong Island -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_izC3963knnql95hMeaYTxg9GC5GnUnc7WnvVYtUWUA&s=10" alt="Koh Rong Island" />
+          <button class="wishlist-btn" aria-label="Save Koh Rong Island"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Koh Rong Island</h3>
+            <span class="tour-category"><i class="fa-solid fa-umbrella-beach"></i> Beach</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+            <span class="rating-score">4.7</span>
+            <span class="review-count">(720 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Preah Sihanouk, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 340+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 3 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$150<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Kirirom National Park -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN-hJ69_HX4ehMbAdtucUDhJHmkgEvXe6nZOD79hDy1Q&s=10" alt="Kirirom National Park" />
+          <button class="wishlist-btn" aria-label="Save Kirirom National Park"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Kirirom National Park</h3>
+            <span class="tour-category"><i class="fa-solid fa-person-hiking"></i> Adventure</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.6</span>
+            <span class="review-count">(444 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Kampong Speu, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 280+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$55<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Bamboo Train -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-_fkHT8TwtxdWnm3NhRFpJgzFGgvF9t3lTXfonHza6A&s=10" alt="Bamboo Train" />
+          <button class="wishlist-btn" aria-label="Save Bamboo Train"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Bamboo Train</h3>
+            <span class="tour-category"><i class="fa-solid fa-compass"></i> Adventure</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.5</span>
+            <span class="review-count">(490 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Battambang, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 244+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 1 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$35<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Yeak Laom Lake -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb2lDlSNbgzoEV8pgl7aV4i9k4w3a86bXXWOm0NZDXBA&s=10" alt="Yeak Laom Lake" />
+          <button class="wishlist-btn" aria-label="Save Yeak Laom Lake"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Yeak Laom Lake</h3>
+            <span class="tour-category"><i class="fa-solid fa-water"></i> Lake</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(120 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Ratanakiri, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 111+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$50<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. Bokor Mountain -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWPVY4a12PmQ7LSlWiHH4TPUSUK5imWnPBcf3Ugqw28Q&s=10" alt="Bokor Mountain" />
+          <button class="wishlist-btn" aria-label="Save Bokor Mountain"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Bokor Mountain</h3>
+            <span class="tour-category"><i class="fa-solid fa-mountain"></i> Mountain</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.6</span>
+            <span class="review-count">(610 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Kampot, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 500+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$65<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8. National Museum -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSifRyZKIrqsPg6BtYFBKIFkhe2IJ1ol-7QcSqN5N51Q&s=10" alt="National Museum" />
+          <button class="wishlist-btn" aria-label="Save National Museum"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">National Museum</h3>
+            <span class="tour-category"><i class="fa-solid fa-building-columns"></i> Historical Site</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.2</span>
+            <span class="review-count">(677 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Phnom Penh, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 500+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$50<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9. Koh Tonsay (Rabbit Island) -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsPkvGqrlsQbrg2pc8ueSQUURtRsXB5Y35VbrNNk15pA&s=10" alt="Koh Tonsay (Rabbit Island)" />
+          <button class="wishlist-btn" aria-label="Save Koh Tonsay"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Koh Tonsay (Rabbit Island)</h3>
+            <span class="tour-category"><i class="fa-solid fa-umbrella-beach"></i> Beach</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.3</span>
+            <span class="review-count">(160 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Kep, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 166+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$44<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10. Bou Sra Waterfall -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH1Bh5a18AhkKs_xuZrbipXUTgBgq6do7JPVMcjFBgoQ&s=10" alt="Bou Sra Waterfall" />
+          <button class="wishlist-btn" aria-label="Save Bou Sra Waterfall"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Bou Sra Waterfall</h3>
+            <span class="tour-category"><i class="fa-solid fa-compass"></i> Adventure</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.5</span>
+            <span class="review-count">(200 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Mondulkiri, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 150+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$42<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 11. Ta Prohm Temple -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmqKJCXAH_Jz5PhU6vTsOu-871Xork-SMC1kwwb0z-Fw&s=10" alt="Ta Prohm Temple" />
+          <button class="wishlist-btn" aria-label="Save Ta Prohm Temple"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Ta Prohm Temple</h3>
+            <span class="tour-category"><i class="fa-solid fa-gopuram"></i> Temple</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </span>
+            <span class="rating-score">4.8</span>
+            <span class="review-count">(1.1k reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Siem Reap, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 455+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$50<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 12. Tatai Waterfall -->
+      <article class="tour-card">
+        <div class="card-image-wrapper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrXs_p4OeqvpTI8FBtqPhti8jMQrgS6TrLXbkMiuTq8Q&s=10" alt="Tatai Waterfall" />
+          <button class="wishlist-btn" aria-label="Save Tatai Waterfall"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="card-body">
+          <div class="card-top-row">
+            <h3 class="tour-name">Tatai Waterfall</h3>
+            <span class="tour-category"><i class="fa-solid fa-water"></i> Nature &amp; Waterfall</span>
+          </div>
+          <div class="rating-row">
+            <span class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+            </span>
+            <span class="rating-score">4.5</span>
+            <span class="review-count">(240 reviews)</span>
+          </div>
+          <div class="meta-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Koh Kong, Cambodia</span>
+          </div>
+          <div class="stats-row">
+            <span><i class="fa-solid fa-user-group"></i> 210+ booked</span>
+            <span><i class="fa-regular fa-clock"></i> 2 Day</span>
+          </div>
+          <div class="card-footer">
+            <div class="price">$45<span>/person</span></div>
+            <button class="btn-book">Booking Now</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="view-all-wrapper">
+      <button class="btn-view-all">
+        View All Tours <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>
