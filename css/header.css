@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -5,40 +6,36 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .navbar {
     width: 100%;
     height: 65px;
-    background-color: #0D0264;
+    background: #0D0264;
     display: flex;
     align-items: center;
     justify-content: space-around;
     padding: 0 50px;
+    position: relative;
+    z-index: 100;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 8px;
-    
+    gap: 10px;
+    color: #fc9802;
+    font-size: 23px;
+    font-weight: bold;
+    white-space: nowrap;
 }
 
 .logo img {
     width: 40px;
     height: 40px;
-    border-radius: 50%;
-    object-fit: cover;
-   
+    object-fit: contain;
 }
-
-.logo span {
-    color:  #fc9802;
-    font-size: 14px;
-    font-weight: bold;
-}
-
 
 .head {
     display: flex;
@@ -47,51 +44,149 @@ body {
     list-style: none;
 }
 
-.head a {
+.head li a {
+    color: white;
     text-decoration: none;
-    color:white;
-    font-size: 14px;
+    font-size: 16px;
+    transition: 0.3s;
 }
 
-.head a:hover,
-.head a.active {
-    color:  #fc9802;
-    border-bottom: 2px solid ;
-    padding-bottom: 5px;
+.head li a:hover {
+    color: #fc9802;
 }
-
 
 .button {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 12px;
+    white-space: nowrap;
 }
 
 .button a {
     text-decoration: none;
+    background: #fc9802;
     color: white;
-    background-color: #fc9802;
     padding: 10px 18px;
     border-radius: 25px;
-    font-size: 13px;
-     transition: all .42s;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .button a:hover {
-    background-color: #ce7d03e2;
-    transition: all .42s;
+    background: white;
+    color: #0D0264;
 }
-@media (max-width: 768px) {
+
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: 75px;
+    right: 20px;
+    width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.mobile-menu a {
+    display: block;
+    padding: 13px 20px;
+    text-decoration: none;
+    color: #0D0264;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.mobile-menu a:hover {
+    background: #f1f1f1;
+    color: #fc9802;
+}
+
+#menu-toggle:checked ~ .mobile-menu {
+    display: block;
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
     .navbar {
-        height: auto;
-        flex-direction: column;
-        gap: 20px;
-        padding: 20px;
+        padding: 0 20px;
+        justify-content: space-between;
     }
 
     .head {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 20px;
+        gap: 15px;
+    }
+
+    .head li a {
+        font-size: 14px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .logo img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .button {
+        gap: 7px;
+    }
+
+    .button a {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        height: 65px;
+        padding: 0 15px;
+        justify-content: space-between;
+        gap: 8px;
+    }
+    .head {
+        display: none;
+    }
+    .logo {
+        font-size: 18px;
+        gap: 5px;
+    }
+    .logo img {
+        width: 32px;
+        height: 32px;
+    }
+    .button {
+        gap: 6px;
+    }
+    .button a {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+    .menu-icon {
+        display: block;
+        font-size: 27px;
+    }
+
+    .mobile-menu {
+        top: 58px;
+        right: 12px;
+        width: 150px;
     }
 }
