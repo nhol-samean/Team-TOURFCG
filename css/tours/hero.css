@@ -8,110 +8,198 @@ body {
     background: #fff;
 }
 .tour-hero {
+    position: relative;
+    display: flex;
     width: 100%;
-    height: 300px;    
-    background:
-        linear-gradient(
-            rgba(10, 30, 75, 0.65),
-            rgba(10, 30, 75, 0.65)
-        ),
-        url("https://whc.unesco.org/document/197586/t=xl");
+    min-height: 500px;
+    align-items: center;   
+    background: url("https://whc.unesco.org/document/197586/t=xl");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: white;
-    padding: 75px 13%;
+    overflow: hidden;
 }
 .hero-content {
-    max-width: 1100px;
-    margin: auto;
+    position: absolute;
+    top: 50%;
+    left: 7%;
+    transform: translateY(-50%);
+    max-width: 300px;
+    color: white;
 }
 .txt {
-    font-size: 14px;
+    font-size: 16px;
     margin-bottom: 18px;
     color: #eee;
+}
+.hero-content span{
+    margin-right: 10px;
 }
 .hero-content h1 {
     font-size: 45px;
     font-weight: bold;
-    margin-bottom: 12px;
+    margin-bottom: 3px;
 }
 .description {
     font-size: 16px;
     color: #eee;
+    line-height: 1.5;
+    margin-bottom: 35px;
 }
-.search-section {
-    width: 100%;
-    position: relative;
-    margin-top: -24px;
-    display: flex;
-    justify-content: center;
-    padding: 0 20px;
+.hero-btn {
+    display: inline-block;
+    padding: 9px 20px;
+    background: #2684ed;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #0866cc;
+    transform: translateY(-2px);
 }
 .search-box {
-    width: 100%;
-    max-width: 770px;
-    background: white;
-    padding: 12px;
+    position: absolute;
+    left: 50%;
+    bottom: -17px;
+    transform: translateX(-50%);
+    width: 410px;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px;
+    background: #eef4ff;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.search-input {
+    flex: 1;
+    min-width: 0;
     display: flex;
     align-items: center;
     gap: 10px;
-    border-radius: 12px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
-}
-.search-box input {
-    flex: 1;
-    min-width: 0;
-    padding: 13px 12px;
-    border: 1px solid #ddd;
-    border-radius: 7px;
-    outline: none;
-    font-size: 13px;
-}
-.search-box select {
-    padding: 13px 10px;
-    border: 1px solid #ddd;
-    border-radius: 7px;
+    padding: 0 12px;
+    height: 38px;
     background: white;
-    font-size: 13px;
-    color: #444;
+    border-radius: 6px;
 }
-.search-box button {
-    padding: 13px 20px;
-    background: #2563eb;
-    color: white;
+
+.search-input span {
+    color: #315b8e;
+    font-size: 22px;
+}
+
+.search-input input {
+    width: 100%;
+    min-width: 0;
     border: none;
-    border-radius: 7px;
-    font-size: 13px;
+    outline: none;
+    font-size: 11px;
+    color: #333;
+}
+
+.search-input input::placeholder {
+    color: #536174;
+}
+
+.category-select {
+    flex: 0 0 155px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 38px;
+    padding: 0 10px;
+    background: white;
+    border-radius: 6px;
+}
+
+.category-select span {
+    color: #315b8e;
+}
+
+.category-select select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #536174;
+    font-size: 11px;
     cursor: pointer;
 }
-.search-box button:hover {
-    background: #1d4ed8;
-}
-.tours-content {
-    max-width: 1100px;
-    margin: 60px auto;
-    padding: 0 20px;
-}
-.tours-content h2 {
-    font-size: 28px;
-    margin-bottom: 10px;
-}
+
 @media (max-width: 768px) {
+
     .tour-hero {
-        height: 280px;
-        padding: 60px 7%;
+        width: 100%;
+        height: 320px;
+    }
+
+    .hero-content {
+        left: 6%;
+        /* max-width: 280px; */
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .tour-hero {
+        width: 100%;
+        height: 350px;
+        background-position: center;
+    }
+
+    .hero-content {
+        left: 6%;
+        right: 6%;
+        max-width: 280px;
     }
     .hero-content h1 {
-        font-size: 32px;
+        font-size: 23px;
+    }
+
+    .description {
+        font-size: 12px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+    }
+
+    .hero-btn {
+        font-size: 12px;
+        padding: 9px 18px;
     }
     .search-box {
+        width: 90%;
+        bottom: -45px;
         flex-direction: column;
         align-items: stretch;
+        gap: 7px;
+        padding: 9px;
     }
-    .search-box input,
-    .search-box select,
-    .search-box button {
+    .search-input {
         width: 100%;
+        flex: none;
+    }
+    .category-select {
+        width: 100%;
+        flex: none;
     }
 }
