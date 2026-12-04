@@ -1,205 +1,193 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body {
-    font-family: Arial, sans-serif;
-    background: #fff;
-}
-.tour-hero {
+
+.hero-search {
     position: relative;
-    display: flex;
-    width: 100%;
-    min-height: 500px;
-    align-items: center;   
-    background: url("https://whc.unesco.org/document/197586/t=xl");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    overflow: hidden;
-}
-.hero-content {
-    position: absolute;
-    top: 50%;
-    left: 7%;
-    transform: translateY(-50%);
-    max-width: 300px;
-    color: white;
-}
-.txt {
-    font-size: 16px;
-    margin-bottom: 18px;
-    color: #eee;
-}
-.hero-content span{
-    margin-right: 10px;
-}
-.hero-content h1 {
-    font-size: 45px;
-    font-weight: bold;
-    margin-bottom: 3px;
-}
-.description {
-    font-size: 16px;
-    color: #eee;
-    line-height: 1.5;
-    margin-bottom: 35px;
-}
-.hero-btn {
-    display: inline-block;
-    padding: 9px 20px;
-    background: #2684ed;
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    border-radius: 30px;
-    transition: 0.3s;
+    z-index: 5;
+    width: 90%;
+    max-width: 700px;
+    margin: -38px auto 0;  
+    padding: 10px 12px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 10px;
+    background: #e4ebf7;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
 }
 
-.hero-btn:hover {
-    background: #0866cc;
-    transform: translateY(-2px);
-}
-.search-box {
-    position: absolute;
-    left: 50%;
-    bottom: -17px;
-    transform: translateX(-50%);
-    width: 410px;
-    min-height: 52px;
+.hero-search-input, .hero-category-select {
+    position: relative;
+    min-width: 0;
+    height: 52px;
     display: flex;
     align-items: center;
-    gap: 8px;
-    padding: 6px;
-    background: #eef4ff;
-    border-radius: 9px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    background: #fff;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: 0.2s ease;
 }
 
-.search-input {
+.hero-search-input:focus-within,
+.hero-category-select:focus-within {
+    border-color: #1685ff;
+    box-shadow: 0 0 0 3px rgba(22, 133, 255, 0.15);
+}
+
+.hero-search i {
+    color: #1d4e9e;
+    font-size: 17px;
+}
+
+.hero-search-input {
+    padding: 0 16px;
+    gap: 14px;
+}
+
+.hero-search-input input {
     flex: 1;
     min-width: 0;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 0 12px;
-    height: 38px;
-    background: white;
-    border-radius: 6px;
-}
-
-.search-input span {
-    color: #315b8e;
-    font-size: 22px;
-}
-
-.search-input input {
-    width: 100%;
-    min-width: 0;
-    border: none;
-    outline: none;
-    font-size: 11px;
-    color: #333;
-}
-
-.search-input input::placeholder {
-    color: #536174;
-}
-
-.category-select {
-    flex: 0 0 155px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    height: 38px;
-    padding: 0 10px;
-    background: white;
-    border-radius: 6px;
-}
-
-.category-select span {
-    color: #315b8e;
-}
-
-.category-select select {
-    width: 100%;
+    height: 100%;
     border: none;
     outline: none;
     background: transparent;
-    color: #536174;
-    font-size: 11px;
+    font-size: 15px;
+    color: #26364a;
+}
+
+.hero-search-input input::placeholder {
+    color: #475569;
+}
+
+.hero-category-select > i:first-child {
+    position: absolute;
+    left: 16px;
+    pointer-events: none;
+}
+
+.hero-category-select select {
+    width: 100%;
+    height: 100%;
+    padding: 0 40px 0 46px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: #26364a;
     cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
 }
 
+.hero-category-select .arrow {
+    position: absolute;
+    right: 16px;
+    font-size: 13px;
+    color: #334155;
+    pointer-events: none;
+}
+
+.hero-content {
+    width: 90%; 
+}
 @media (max-width: 768px) {
-
-    .tour-hero {
-        width: 100%;
-        height: 320px;
+    .hero {
+        min-height: 420px;
+    }
+    .hero h1 {
+        font-size: 40px;
     }
 
-    .hero-content {
-        left: 6%;
-        /* max-width: 280px; */
+    .hero-search {
+        grid-template-columns: 1fr 1fr;
     }
-
-    .hero-content h1 {
-        font-size: 25px;
-    }
-
-    .description {
-        font-size: 16px;
-    }
-
 }
-
-@media (max-width: 480px) {
-
-    .tour-hero {
-        width: 100%;
-        height: 350px;
-        background-position: center;
+/* phone */
+@media (max-width: 576px) {
+    .hero {
+        min-height: 380px;
     }
 
-    .hero-content {
-        left: 6%;
-        right: 6%;
-        max-width: 280px;
-    }
-    .hero-content h1 {
-        font-size: 23px;
+    .hero h1 {
+        font-size: 32px;
     }
 
-    .description {
+    .hero .eyebrow {
+        font-size: 13px;
+    }
+
+    .hero-description {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .hero-search {
+        width: 94%;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);  /* នៅជួរតែមួយ */
+        gap: 6px;
+        padding: 8px;
+        margin-top: -28px;
+        border-radius: 10px;
+    }
+
+    .hero-search-input,
+    .hero-category-select {
+        height: 40px;
+        border-radius: 6px;
+    }
+
+    .hero-search i {
+        font-size: 14px;
+    }
+
+    .hero-search-input {
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .hero-search-input input,
+    .hero-category-select select {
+        font-size: 13px;
+        text-overflow: ellipsis;
+    }
+
+    .hero-category-select > i:first-child {
+        left: 10px;
+    }
+
+    .hero-category-select select {
+        padding: 0 26px 0 32px;
+    }
+
+    .hero-category-select .arrow {
+        right: 10px;
+        font-size: 11px;
+    }
+}
+/* small phone */
+@media (max-width: 360px) {
+    .hero-search {
+        gap: 4px;
+        padding: 6px;
+    }
+
+    .hero-search-input input,
+    .hero-category-select select {
         font-size: 12px;
-        line-height: 1.6;
-        margin-bottom: 25px;
     }
 
-    .hero-subtitle {
-        font-size: 12px;
+    .hero-search-input {
+        padding: 0 8px;
+        gap: 6px;
     }
 
-    .hero-btn {
-        font-size: 12px;
-        padding: 9px 18px;
+    .hero-category-select > i:first-child {
+        left: 8px;
     }
-    .search-box {
-        width: 90%;
-        bottom: -45px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 7px;
-        padding: 9px;
+
+    .hero-category-select select {
+        padding: 0 20px 0 27px;
     }
-    .search-input {
-        width: 100%;
-        flex: none;
-    }
-    .category-select {
-        width: 100%;
-        flex: none;
+
+    .hero-category-select .arrow {
+        right: 7px;
     }
 }
