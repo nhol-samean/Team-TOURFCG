@@ -1,117 +1,193 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body {
-    font-family: Arial, sans-serif;
-    background: #fff;
-}
-.tour-hero {
-    width: 100%;
-    height: 300px;    
-    background:
-        linear-gradient(
-            rgba(10, 30, 75, 0.65),
-            rgba(10, 30, 75, 0.65)
-        ),
-        url("https://whc.unesco.org/document/197586/t=xl");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    color: white;
-    padding: 75px 13%;
-}
-.hero-content {
-    max-width: 1100px;
-    margin: auto;
-}
-.txt {
-    font-size: 14px;
-    margin-bottom: 18px;
-    color: #eee;
-}
-.hero-content h1 {
-    font-size: 45px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-.description {
-    font-size: 16px;
-    color: #eee;
-}
-.search-section {
-    width: 100%;
+
+.hero-search {
     position: relative;
-    margin-top: -24px;
-    display: flex;
-    justify-content: center;
-    padding: 0 20px;
+    z-index: 5;
+    width: 90%;
+    max-width: 700px;
+    margin: -38px auto 0;  
+    padding: 10px 12px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 10px;
+    background: #e4ebf7;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
 }
-.search-box {
-    width: 100%;
-    max-width: 770px;
-    background: white;
-    padding: 12px;
+
+.hero-search-input, .hero-category-select {
+    position: relative;
+    min-width: 0;
+    height: 52px;
     display: flex;
     align-items: center;
-    gap: 10px;
-    border-radius: 12px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    background: #fff;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: 0.2s ease;
 }
-.search-box input {
+
+.hero-search-input:focus-within,
+.hero-category-select:focus-within {
+    border-color: #1685ff;
+    box-shadow: 0 0 0 3px rgba(22, 133, 255, 0.15);
+}
+
+.hero-search i {
+    color: #1d4e9e;
+    font-size: 17px;
+}
+
+.hero-search-input {
+    padding: 0 16px;
+    gap: 14px;
+}
+
+.hero-search-input input {
     flex: 1;
     min-width: 0;
-    padding: 13px 12px;
-    border: 1px solid #ddd;
-    border-radius: 7px;
-    outline: none;
-    font-size: 13px;
-}
-.search-box select {
-    padding: 13px 10px;
-    border: 1px solid #ddd;
-    border-radius: 7px;
-    background: white;
-    font-size: 13px;
-    color: #444;
-}
-.search-box button {
-    padding: 13px 20px;
-    background: #2563eb;
-    color: white;
+    height: 100%;
     border: none;
-    border-radius: 7px;
-    font-size: 13px;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: #26364a;
+}
+
+.hero-search-input input::placeholder {
+    color: #475569;
+}
+
+.hero-category-select > i:first-child {
+    position: absolute;
+    left: 16px;
+    pointer-events: none;
+}
+
+.hero-category-select select {
+    width: 100%;
+    height: 100%;
+    padding: 0 40px 0 46px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: #26364a;
     cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
 }
-.search-box button:hover {
-    background: #1d4ed8;
+
+.hero-category-select .arrow {
+    position: absolute;
+    right: 16px;
+    font-size: 13px;
+    color: #334155;
+    pointer-events: none;
 }
-.tours-content {
-    max-width: 1100px;
-    margin: 60px auto;
-    padding: 0 20px;
-}
-.tours-content h2 {
-    font-size: 28px;
-    margin-bottom: 10px;
+
+.hero-content {
+    width: 90%; 
 }
 @media (max-width: 768px) {
-    .tour-hero {
-        height: 280px;
-        padding: 60px 7%;
+    .hero {
+        min-height: 420px;
     }
-    .hero-content h1 {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-search {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+/* phone */
+@media (max-width: 576px) {
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero h1 {
         font-size: 32px;
     }
-    .search-box {
-        flex-direction: column;
-        align-items: stretch;
+
+    .hero .eyebrow {
+        font-size: 13px;
     }
-    .search-box input,
-    .search-box select,
-    .search-box button {
-        width: 100%;
+
+    .hero-description {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .hero-search {
+        width: 94%;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);  /* នៅជួរតែមួយ */
+        gap: 6px;
+        padding: 8px;
+        margin-top: -28px;
+        border-radius: 10px;
+    }
+
+    .hero-search-input,
+    .hero-category-select {
+        height: 40px;
+        border-radius: 6px;
+    }
+
+    .hero-search i {
+        font-size: 14px;
+    }
+
+    .hero-search-input {
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .hero-search-input input,
+    .hero-category-select select {
+        font-size: 13px;
+        text-overflow: ellipsis;
+    }
+
+    .hero-category-select > i:first-child {
+        left: 10px;
+    }
+
+    .hero-category-select select {
+        padding: 0 26px 0 32px;
+    }
+
+    .hero-category-select .arrow {
+        right: 10px;
+        font-size: 11px;
+    }
+}
+/* small phone */
+@media (max-width: 360px) {
+    .hero-search {
+        gap: 4px;
+        padding: 6px;
+    }
+
+    .hero-search-input input,
+    .hero-category-select select {
+        font-size: 12px;
+    }
+
+    .hero-search-input {
+        padding: 0 8px;
+        gap: 6px;
+    }
+
+    .hero-category-select > i:first-child {
+        left: 8px;
+    }
+
+    .hero-category-select select {
+        padding: 0 20px 0 27px;
+    }
+
+    .hero-category-select .arrow {
+        right: 7px;
     }
 }

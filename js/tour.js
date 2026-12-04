@@ -369,7 +369,7 @@ and never board fishing boats without permission.
         duration: "2 Day",
         image: "",
         review: "(850 reviews)",
-        score: "4.8",
+        score: "5",
         description: `
 Tatai Waterfall is located in Koh Kong Province,
 Cambodia. It is a beautiful natural attraction
