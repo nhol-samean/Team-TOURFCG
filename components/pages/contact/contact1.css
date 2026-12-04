@@ -11,60 +11,6 @@ body {
     color: #111;
 }
 
-/* Navigation Bar */
-.navbar {
-    width: 90%;
-    margin: auto;
-    height: 75px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 12px;
-    font-weight: bold;
-    color: #d6a800;
-}
-
-.logo img {
-    width: 30px;
-    height: 30px;
-    object-fit: contain;
-}
-/* Navigation Menu */
-.navbar nav {
-    display: flex;
-    gap: 25px;
-}
-/* Navigation Links */
-.navbar nav a {
-    text-decoration: none;
-    color: #222;
-    font-size: 11px;
-}
-/* change color when put mouse on it */
-.navbar nav a:hover {
-    color: #1685ff;
-}
-/* Navigation Buttons */
-.nav-buttons {
-    display: flex;
-    gap: 8px;
-}
-/* Navigation Button Links */
-.nav-buttons a {
-    text-decoration: none;
-    font-size: 10px;
-    padding: 8px 12px;
-    border-radius: 20px;
-    color: white;
-    background: #2785ff;
-}
-
 /* Main Title */
 .page-title {
     text-align: center;
@@ -80,7 +26,6 @@ body {
     padding: 35px 45px 45px;
     border: 1px solid #aaa;
     border-radius: 15px;
-
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 45px;
@@ -89,12 +34,12 @@ body {
 
 /* Contact Form */
 .contact-form h3 {
-    font-size: 18px;
+    font-size: 16px;
     margin-bottom: 5px;
 }
 
 .contact-form p {
-    font-size: 12px;
+    font-size: 16px;
     margin-bottom: 20px;
     line-height: 1.5;
 }
@@ -105,7 +50,7 @@ body {
 }
 
 .contact-form label {
-    font-size: 12px;
+    font-size: 16px;
     margin-bottom: 8px;
 }
 
@@ -116,7 +61,7 @@ body {
     padding: 10px;
     border: 1px solid #aaa;
     outline: none;
-    font-size: 12px;
+    font-size: 16px;
     margin-bottom: 18px;
     background: white;
 }
@@ -126,7 +71,7 @@ body {
 }
 
 .contact-form textarea {
-    font: 12px Arial, sans-serif;
+    font: 16px Arial, sans-serif;
     min-height: 100px;
    resize: none;
    overflow: auto;
@@ -156,14 +101,14 @@ body {
 /* Contact Information Card */
 .contact-info {
     background: #b8e5ff;
-    border-radius: 12px;
+    border-radius: 16px;
     padding: 35px 40px;
     text-align: center;
     min-height: 390px;
 }
 
 .contact-info h4 {
-    font-size: 15px;
+    font-size: 16px;
     margin-bottom: 25px;
 }
 
@@ -174,12 +119,12 @@ body {
 }
 
 .info-box p {
-    font-size: 12px;
+    font-size: 16px;
     margin-bottom: 5px;
 }
 
 .info-box span {
-    font-size: 12px;
+    font-size: 16px;
 }
 
 .contact-info hr {
@@ -189,7 +134,7 @@ body {
 }
 
 .contact-info h5 {
-    font-size: 12px;
+    font-size: 16px;
 }
 /* Social Media */
 .social-media {
@@ -213,46 +158,6 @@ body {
     width: 100%;
     height: 100%;
     border: none;
-}
-
-/* under web part*/
-.footer {
-    width: 85%;
-    max-width: 1100px;
-    margin: 60px auto 40px;
-    padding: 30px 35px;
-    background: #170d70;
-    color: white;
-    border-radius: 12px;
-
-    display: grid;
-    grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
-    gap: 25px;
-}
-
-.footer h4 {
-    font-size: 13px;
-    margin-bottom: 15px;
-}
-
-.footer p,
-.footer a {
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-.footer-links {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer a {
-    text-decoration: none;
-    color: white;
-}
-
-.footer a:hover {
-    color: #72caff;
 }
 
 /* Responsive Design : changes layout based on screen size */
@@ -290,10 +195,6 @@ body {
         grid-column: 1;
         height: 250px;
     }
-
-    .footer {
-        grid-template-columns: 1fr 1fr;
-    }
 }
 
 @media (max-width: 480px) {
@@ -302,12 +203,6 @@ body {
         width: 94%;
         padding: 20px;
     }
-
-    .footer {
-        grid-template-columns: 1fr;
-        width: 90%;
-    }
-
     .nav-buttons {
         margin-left: auto;
     }
