@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+.tour-hero {
+    width: 100%;
+    height: 300px;    
+    background:
+        linear-gradient(
+            rgba(10, 30, 75, 0.65),
+            rgba(10, 30, 75, 0.65)
+        ),
+        url("https://whc.unesco.org/document/197586/t=xl");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 75px 13%;
+}
+.hero-content {
+    max-width: 1100px; 
+    margin: auto;
+}
+.txt {
+    font-size: 14px;
+    margin-bottom: 18px;
+    color: #eee;
+}
+.hero-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.description {
+    font-size: 16px;
+    color: #eee;
+}
+.search-section {
+    width: 100%;
+    position: relative;
+    margin-top: -24px;
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+}
+.search-box {
+    width: 100%;
+    max-width: 770px;
+    background: white;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+}
+.search-box select {
+    padding: 13px 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+    font-size: 13px;
+    color: #444;
+}
+.search-box button {
+    padding: 13px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    cursor: pointer;
+}
+.search-box button:hover {
+    background: #1d4ed8;
+}
+.tours-content {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+.tours-content h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+    .tour-hero {
+        height: 280px;
+        padding: 60px 7%;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .search-box {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .search-box input,
+    .search-box select,
+    .search-box button {
+        width: 100%;
+    }
+}

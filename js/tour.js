@@ -774,6 +774,7 @@ and avoid trekking during severe weather.
 `
     },
 
+    // ==================== MONDULKIRI ====================
     {
         id: 19,
         title: "Bou Sra Waterfall",
@@ -781,6 +782,7 @@ and avoid trekking during severe weather.
         booked: "800+",
         price: 150,
         duration: "2 Day",
+        image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLOodADenD_1fkfs6mowcG_iTQg5i4_bVJCq0AWvMvfHJxjqfOZ3noWqGdXoRh7yq472NK9V-TE75dejkC0zGGkhfRh_9XwJwoJ78jE3AhRxeyGDx3kXofcP-QABj4l0pHQWNF4O1xd8zsGRKlhHbS9JfNj6iY5ztPhn9sVWBP6UhkKspGnEGWpQtP/s1600-rw/Bousra%20Waterfall%201.webp",
         review: "(520 reviews)",
         score: "4.8",
         description: `
@@ -825,6 +827,7 @@ Safety: Always stay behind safety barriers near slippery rocks, swim only in des
         booked: "1,200+",
         price: 180,
         duration: "2 Day",
+        image: "https://www.mondulkiriproject.org/wp-content/uploads/2026/06/mondulkiri-project-elephants-river-jungle-1024x1024.jpg",
         review: "(890 reviews)",
         score: "4.9",
         description: `
@@ -869,6 +872,7 @@ Safety: Never ride elephants, maintain a respectful distance as instructed by ma
         booked: "650+",
         price: 140,
         duration: "2 Day",
+        image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/cb/94/73/caption.jpg?w=1200&h=900&s=1",
         review: "(410 reviews)",
         score: "4.7",
         description: `
@@ -913,6 +917,7 @@ Safety: Bring warm clothing as temperatures drop significantly at night and earl
         booked: "400+",
         price: 120,
         duration: "1 Day",
+        image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHwYFBBuK5N455kJ73V5Y9tUk5bysUmUfWufUDdswQCGAWBM6JyU7OTu-i92_h3qy97uX5i3IpShP5IDvaqPVpaHMQweNyUMcxn7UsH_zGH5du946T5iD3SUcGFSazebzJBaNf5blRXfgQGF8dNu7wdhR4grqFGwIKamGLYHBMKHfJELu6xUSh5P86hRQ/s1280/1.jpg",
         review: "(310 reviews)",
         score: "4.6",
         description: `
@@ -944,6 +949,7 @@ Safety: Wear non-slip sandals or water shoes when walking near wet rocks, keep v
         booked: "550+",
         price: 110,
         duration: "1 Day",
+        image: "https://d30rwgcdkx0urh.cloudfront.net/uploads/h2-the-bou-sraa-falls-658-1688115379.jpg",
         review: "(390 reviews)",
         score: "4.6",
         description: `
@@ -974,6 +980,7 @@ Safety: Supervise children closely near the water, avoid climbing wet boulders, 
         booked: "350+",
         price: 130,
         duration: "1 Day",
+        image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/49/b9/fd/the-waterfall-is-really.jpg?w=600&h=400&s=1",
         review: "(280 reviews)",
         score: "4.7",
         description: `
@@ -1004,6 +1011,7 @@ Safety: Travel with a local guide if visiting during the wet season, wear sturdy
         booked: "480+",
         price: 115,
         duration: "1 Day",
+        image: "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545621977.jpg?k=40e5126fa81d51038e1d0205620f500a6802459605c544ba783560e7da6edb45&o=&hp=1",
         review: "(340 reviews)",
         score: "4.8",
         description: `
@@ -1034,6 +1042,7 @@ Safety: Wear sun protection and comfortable walking shoes while touring the plan
         booked: "600+",
         price: 100,
         duration: "1 Day",
+        image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZ_MnqEulzHF0k0tERcYeXjU2QBKJazF4AM4v32Udah3chwQkWiK4g5ppJEtD1P1GicFyHpf1M73sSi5y2Yurg7PYCRPFdhzKgg1dMRPnIWAkrdayxCmBOTrnkYkNK14VsVw5n60FUlhDP1fNBVhsq5pzMdWVbntC7bh78R9TyyfNNnBy2mvpSKvW/s1440/5.jpg",
         review: "(450 reviews)",
         score: "4.7",
         description: `
@@ -1064,7 +1073,7 @@ Safety: Dress respectfully when visiting the sacred shrine, bring a light jacket
         booked: "520+",
         price: 105,
         duration: "1 Day",
-        
+        image: "https://naturelodgecambodia.com/assets/images/rubber-trees-6-2000x1125-800x600.jpg",
         review: "(380 reviews)",
         score: "4.7",
         description: `
@@ -1088,6 +1097,7 @@ Safety: Avoid lighting fires or smoking in the pine forest, stay on main walking
 `
     },
 
+    // ==================== BATTAMBANG ====================
     {
         id: 28,
         title: "Phnom Sampeau",
@@ -1095,7 +1105,7 @@ Safety: Avoid lighting fires or smoking in the pine forest, stay on main walking
         booked: "1,500+",
         price: 130,
         duration: "1 Day",
-        
+        image: "https://visitcambodia.com/uploads/0001/1516/2026/02/02/phnom-sampov1.jpg",
         review: "(1,120 reviews)",
         score: "4.9",
         description: `
@@ -1128,7 +1138,7 @@ Safety: Keep personal belongings secure around monkeys, wear comfortable shoes f
         booked: "1,800+",
         price: 110,
         duration: "1 Day",
-        
+        image: "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/933c7783b9e468977b61ad0dd3084e1c2fa34454ebbe1a90e57413d2ff36c3e6.png",
         review: "(1,350 reviews)",
         score: "4.8",
         description: `
@@ -1159,6 +1169,7 @@ Safety: Keep hands, feet, and loose items inside the bamboo platform while movin
         booked: "900+",
         price: 120,
         duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaJmxYiRIJhwctfR9cITuE87awY2V-rgXgNR9u0rPXJQjIGGKZUyXH0MQ&s=10",
         review: "(680 reviews)",
         score: "4.8",
         description: `
@@ -1188,7 +1199,7 @@ Safety: Take your time climbing the steep stone steps, bring plenty of water, an
         booked: "850+",
         price: 115,
         duration: "1 Day",
-        
+        image: "https://www.discoverimages.com/p/251/wat-ek-phnom-temple-ruins-battambang-province-19353997.jpg.webp",
         review: "(610 reviews)",
         score: "4.7",
         description: `
@@ -1211,14 +1222,14 @@ Safety: Watch your step around uneven ancient stones, dress modestly when enteri
 `
     },
 
-    {
+   {
         id: 32,
         title: "Bat Cave",
         location: "Battambang",
         booked: "1,400+",
         price: 100,
         duration: "1 Day",
-        image: "",
+        image: "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/5c/13/ab.jpg",
         review: "(980 reviews)",
         score: "4.9",
         description: `
@@ -1241,6 +1252,7 @@ Evening:
 Safety: Observe quietly without using bright flashlights or lasers toward the cave, keep a respectful distance, and bring insect repellent for dusk.
 `
     },
+
     {
         id: 33,
         title: "Battambang Colonial Buildings",
@@ -1248,7 +1260,7 @@ Safety: Observe quietly without using bright flashlights or lasers toward the ca
         booked: "750+",
         price: 95,
         duration: "1 Day",
-        image: "",
+        image: "https://i.pinimg.com/736x/64/62/12/6462129f59627e6e530a6c582b521707.jpg",
         review: "(540 reviews)",
         score: "4.7",
         description: `
@@ -1278,7 +1290,7 @@ Safety: Watch for traffic when crossing streets and taking photos, wear comforta
         booked: "500+",
         price: 100,
         duration: "1 Day",
-        image: "",
+        image: "https://www.cambotours.com/uploads/wat-samrong-knong.jpg",
         review: "(370 reviews)",
         score: "4.6",
         description: `
@@ -1308,7 +1320,7 @@ Safety: Dress modestly covering shoulders and knees, maintain a respectful and q
         booked: "1,600+",
         price: 125,
         duration: "1 Day",
-        image: "",
+        image: "https://phareps.org/wp-content/uploads/2025/06/IMG_0127-1-scaled.jpg",
         review: "(1,250 reviews)",
         score: "4.9",
         description: `
@@ -1339,7 +1351,7 @@ Safety: Arrive early to secure good seating, follow photography guidelines durin
         booked: "450+",
         price: 110,
         duration: "1 Day",
-        image: "",
+        image: "https://www.guidetrip.info/asset/img/gallery_generate/222_6090cdceb80df.jpeg",
         review: "(320 reviews)",
         score: "4.6",
         description: `
@@ -1362,5 +1374,5 @@ Evening:
 Safety: Swim only in shallow, calm areas of the river, supervise children near the water, and bring insect repellent and extra clothes.
 `
     }
-
+    
 ];
