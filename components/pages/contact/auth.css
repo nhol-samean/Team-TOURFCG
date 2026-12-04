@@ -40,13 +40,18 @@ body {
 
 .image-text h1 {
     font-family: Georgia, serif;
-    font-size: 45px;
+    font-size: 40px;
     margin-bottom: 12px;
-
     text-shadow: 0 2px 5px #0000004d;
+    position: absolute;
+    top: 70px;
+    left: 150px;
 }
 
 .image-text p {
+    position: absolute;
+    top: 130px;
+    left: 150px;
     font-size: 15px;
     letter-spacing: 1px;
 }
