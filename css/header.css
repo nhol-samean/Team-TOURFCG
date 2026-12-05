@@ -103,8 +103,8 @@ body {
 .profile-icon {
     width: 35px;
     height: 35px;
-    background-color: white;
-    color: #117fd3;
+    background-color: #0879c9;
+    color:white;
     border-radius: 50%;
     display: flex;
     align-items: center;
