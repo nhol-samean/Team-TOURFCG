@@ -54,4 +54,10 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 });
-
+Document.addEventListener("DOMContectLoaded", function(){
+    const savedPic = localStorage.getItem("profilePic");
+    const navPic = document.getElementById("navProfilePic");
+    if(savedPic && navPic){
+        navPic.src =savedPic;
+    }
+});
