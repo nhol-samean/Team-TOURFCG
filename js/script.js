@@ -1,5 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", async () => {
+<<<<<<< HEAD
 
     // LOAD NAVBAR PROFILE
     function loadNavbarProfile() {
@@ -48,6 +49,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         }
     }
 document.addEventListener("DOMContentLoaded", function () {
+=======
+>>>>>>> f391d326d06d30e33988b16650953213b5dbc27f
 
     const email = sessionStorage.getItem("tourfcg_user");
 
@@ -86,21 +89,40 @@ document.addEventListener("DOMContentLoaded", function () {
     // LOAD COMPONENTS
     const components = document.querySelectorAll("[data-component]");
 
-    await Promise.all(Array.from(components).map(async (element) => {
-        const name = element.dataset.component;
+    await Promise.all(
+        Array.from(components).map(async (element) => {
 
-        try {
-            const response = await fetch(`/components/${name}.html`);
-            if (!response.ok) throw new Error(`Cannot load ${name}`);
-            element.innerHTML = await response.text();
+            const name = element.dataset.component;
 
-            const href = `/css/${name.toLowerCase()}.css`;
-            if (!document.querySelector(`link[href="${href}"]`)) {
-                const link = document.createElement("link");
-                link.rel = "stylesheet";
-                link.href = href;
-                document.head.appendChild(link);
+            try {
+                const response = await fetch(`/components/${name}.html`);
+
+                if (!response.ok) {
+                    throw new Error(`Cannot load ${name}`);
+                }
+
+                const html = await response.text();
+                element.innerHTML = html;
+
+                // LOAD COMPONENT CSS
+                const href = `/css/${name.toLowerCase()}.css`;
+
+                if (!document.querySelector(`link[href="${href}"]`)) {
+                    const link = document.createElement("link");
+                    link.rel = "stylesheet";
+                    link.href = href;
+                    document.head.appendChild(link);
+                }
+
+                // SETUP ACCOUNT AFTER HEADER LOAD
+                if (name === "Header") {
+                    setupAccount();
+                }
+
+            } catch (error) {
+                console.error(error);
             }
+<<<<<<< HEAD
 
             const html = await response.text();
 
@@ -152,11 +174,64 @@ fetch("/components/header.html")
             if (linkPage === currentPage) {
                 link.classList.add("active");
             }
+=======
+        })
+    );
+
+});
+
+
+// SETUP USER ACCOUNT
+function setupAccount() {
+
+    const signInBtn =
+        document.getElementById("signInBtn") ||
+        document.querySelector(".sign-in-btn");
+
+    const profileLink = document.getElementById("profileLink");
+    const profileIcon = document.getElementById("profileIcon");
+    const navPic = document.getElementById("navProfilePic");
+
+    const email = sessionStorage.getItem("tourfcg_user");
+
+    const saved = email
+        ? localStorage.getItem("tourfcg_" + email)
+        : null;
+
+    let account = null;
+
+    try {
+        account = saved ? JSON.parse(saved) : null;
+    } catch (error) {
+        console.error("Profile error:", error);
+    }
+
+    // DEFAULT PROFILE ICON
+    if (navPic) navPic.hidden = true;
+    if (profileIcon) profileIcon.style.display = "block";
+
+    if (!account) return;
+
+    // LOGOUT
+    if (signInBtn) {
+
+        signInBtn.textContent = "Logout";
+        signInBtn.href = "#";
+
+        signInBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+
+            sessionStorage.removeItem("tourfcg_user");
+            sessionStorage.removeItem("booking");
+
+            location.reload();
+>>>>>>> f391d326d06d30e33988b16650953213b5dbc27f
         });
     })
     .catch(error => console.error(error));
     function setActiveLink(headerElement) {
 
+<<<<<<< HEAD
     const currentPage = window.location.pathname
         .replace(/\/+$/, "")
         .toLowerCase();
@@ -180,3 +255,29 @@ fetch("/components/header.html")
     });
 }
 
+=======
+    // PROFILE
+    if (!profileLink || !profileIcon || !navPic) return;
+
+    profileLink.href = "/components/pages/contact/profile.html";
+    profileLink.title = account.name || "My Profile";
+
+    const photo = account.photo || localStorage.getItem("profilePic");
+
+    if (photo) {
+
+        navPic.onload = () => {
+            navPic.hidden = false;
+            navPic.style.display = "block";
+            profileIcon.style.display = "none";
+        };
+
+        navPic.onerror = () => {
+            navPic.hidden = true;
+            profileIcon.style.display = "block";
+        };
+
+        navPic.src = photo;
+    }
+}
+>>>>>>> f391d326d06d30e33988b16650953213b5dbc27f
