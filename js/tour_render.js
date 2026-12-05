@@ -78,7 +78,7 @@ function createTourCard(tour, isTop = false) {
                 </div>
                 <div class="pkg-footer">
                     <div class="pkg-price">$${tour.price}<span>/person</span></div>
-                    <button type="button" class="pkg-book-btn" data-id="${tour.id}" data-list="${isTop ? "top" : "all"}">Booking Now</button>
+                    <button type="button" class="pkg-book-btn" data-id="${tour.id}">Booking Now</button>
                 </div>
 
             </div>
@@ -179,11 +179,6 @@ locationFilter.addEventListener("change", function() {
 
     renderTours();
 
-});
-document.addEventListener("click", e => {
-    const btn = e.target.closest(".pkg-book-btn");
-    if (!btn) return;
-    location.href = `../toursDetail/tourDetail.html?id=${btn.dataset.id}&list=${btn.dataset.list}`;
 });
 
 renderTopTour();
