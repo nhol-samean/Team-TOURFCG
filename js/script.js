@@ -30,3 +30,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+document.addEventListener("DOMContentLoaded", function () {
+
+    const email = sessionStorage.getItem("tourfcg_user");
+
+    const profileLink = document.getElementById("profileLink");
+    const profileIcon = document.getElementById("profileIcon");
+    const navPic = document.getElementById("navProfilePic");
+
+    if (!email || !profileLink || !profileIcon || !navPic) return;
+
+    const saved = localStorage.getItem("tourfcg_" + email);
+
+    if (saved) {
+        const account = JSON.parse(saved);
+
+        profileLink.href = "profile.html";
+
+        if (account.photo) {
+            navPic.src = account.photo;
+            navPic.hidden = false;
+            profileIcon.style.display = "none";
+        }
+    }
+});

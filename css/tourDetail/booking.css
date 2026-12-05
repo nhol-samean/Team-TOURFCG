@@ -1,0 +1,56 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+body { 
+    margin: 0; 
+    color: #172033; 
+    background: #f7f9fc; }
+a { 
+    color: #2b85ff; 
+    text-decoration: none; 
+}
+.top-nav { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 18px 6%; 
+    background: #fff; 
+    box-shadow: 0 2px 8px #0001; 
+}
+.brand { 
+    color: #b8900f; 
+    font-weight: bold; 
+}
+input, select { 
+    width: 100%; 
+    padding: 12px; 
+    border: 1px solid #ccd3df; 
+    border-radius: 8px; 
+    font: inherit; 
+}
+button { 
+    padding: 13px; 
+    border: 0; 
+    border-radius: 30px; 
+    background: #2b85ff; 
+    color: #fff; 
+    font: inherit; 
+    cursor: pointer; }
+#bookingBox { 
+    max-width: 460px; 
+    margin: 32px auto; 
+    padding: 0 16px; 
+}
+.card { 
+    display: grid; 
+    gap: 14px; 
+    padding: 24px; 
+    border-radius: 14px; 
+    background: #fff; 
+    box-shadow: 0 4px 18px #0001; 
+}
+.card h2, .card p { 
+    margin: 0; 
+    line-height: 1.8; 
+}
