@@ -52,7 +52,7 @@ function createTourCard(tour, isTop = false) {
     const image = tour.image || defaultImage;
 
     return `
-        <div class="top-card">
+        <div class="top-card" data-id="${tour.id}" data-list="${isTop ? "top" : "all"}" style="cursor:pointer">
             <div class="card-img">
                 <img src="${image}" alt="${tour.title}" loading="lazy" onerror="this.src='${defaultImage}'"> ${isTop && tour.rank_btn? `<span class="rank-btn">${tour.rank_btn}</span>`: ""}
             </div>
@@ -179,6 +179,12 @@ locationFilter.addEventListener("change", function() {
 
     renderTours();
 
+});
+document.addEventListener("click", function(e) {
+    const card = e.target.closest(".top-card");
+    if (!card) return;
+
+    location.href = `/components/pages/toursDetail/Tourdetail.html?id=${card.dataset.id}&list=${card.dataset.list}`;
 });
 
 renderTopTour();

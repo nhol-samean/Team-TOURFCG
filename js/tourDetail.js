@@ -43,7 +43,7 @@ if (!tour) {
         sessionStorage.setItem("booking", JSON.stringify({
             tourId: tour.id, list: listName, date: date.value, guests: Number(guests.value)
         }));
-        location.href = sessionStorage.getItem("florynahh_user")
+        location.href = sessionStorage.getItem("tourfcg_user")
             ? "Booking.html"
             : "../contact/login.html";
     });

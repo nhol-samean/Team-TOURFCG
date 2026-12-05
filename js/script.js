@@ -1,63 +1,67 @@
-document.addEventListener("DOMContentLoaded", () => {
-
+document.addEventListener("DOMContentLoaded", async () => {
     const components = document.querySelectorAll("[data-component]");
 
-    components.forEach(async (element) => {
-
+    await Promise.all(Array.from(components).map(async (element) => {
         const name = element.dataset.component;
 
         try {
             const response = await fetch(`/components/${name}.html`);
+            if (!response.ok) throw new Error(`Cannot load ${name}`);
+            element.innerHTML = await response.text();
 
-            if (!response.ok) {
-                throw new Error(`Cannot load ${name}`);
+            const href = `/css/${name.toLowerCase()}.css`;
+            if (!document.querySelector(`link[href="${href}"]`)) {
+                const link = document.createElement("link");
+                link.rel = "stylesheet";
+                link.href = href;
+                document.head.appendChild(link);
             }
-
-            const html = await response.text();
-
-            element.innerHTML = html;
-            const link = document.createElement("link");
-
-            link.rel = "stylesheet";
-            link.href = `/css/${name}.css`;
-
-            document.head.appendChild(link);
-
         } catch (error) {
             console.error(error);
         }
+    }));
 
-    });
-
+    // ដំណើរការក្រោយ Header ផ្ទុករួច
+    setupAccount();
 });
-document.addEventListener("DOMContentLoaded", function () {
 
-    const email = sessionStorage.getItem("tourfcg_user");
-
+function setupAccount() {
+    const signInBtn = document.getElementById("signInBtn")
+        || document.querySelector(".sign-in-btn");
     const profileLink = document.getElementById("profileLink");
     const profileIcon = document.getElementById("profileIcon");
     const navPic = document.getElementById("navProfilePic");
 
-    if (!email || !profileLink || !profileIcon || !navPic) return;
+    const email = sessionStorage.getItem("tourfcg_user");
+    const account = email
+        ? JSON.parse(localStorage.getItem("tourfcg_" + email) || "null")
+        : null;
 
-    const saved = localStorage.getItem("tourfcg_" + email);
+    if (!account) return;
 
-    if (saved) {
-        const account = JSON.parse(saved);
-
-        profileLink.href = "profile.html";
-
-        if (account.photo) {
-            navPic.src = account.photo;
-            navPic.hidden = false;
-            profileIcon.style.display = "none";
-        }
+    if (signInBtn) {
+        signInBtn.textContent = "Logout";
+        signInBtn.href = "#";
+        signInBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            sessionStorage.removeItem("tourfcg_user");
+            sessionStorage.removeItem("booking");
+            location.reload();
+        });
     }
-});
-Document.addEventListener("DOMContectLoaded", function(){
-    const savedPic = localStorage.getItem("profilePic");
-    const navPic = document.getElementById("navProfilePic");
-    if(savedPic && navPic){
-        navPic.src =savedPic;
+
+    if (!profileLink || !profileIcon || !navPic) return;
+
+    profileLink.href = "/components/pages/contact/profile.html";
+    profileLink.title = account.name;
+
+    // រូបពី account ឬ "profilePic" ដែលសមាជិកក្រុមប្រើ
+    const photo = account.photo || localStorage.getItem("profilePic");
+
+    if (photo) {
+        navPic.src = photo;
+        navPic.hidden = false;
+        navPic.style.display = "block";
+        profileIcon.style.display = "none";
     }
-});
+}

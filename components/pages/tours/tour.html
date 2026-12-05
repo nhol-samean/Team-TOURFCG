@@ -11,6 +11,7 @@
 </head>
 
 <body>
+  <div data-component="Header"></div>
   <header class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -26,38 +27,33 @@
   </header>
 
   <div class="hero-search" id="tours">
-  <div class="hero-search-input">
-    <i class="fa-solid fa-magnifying-glass"></i>
+    <div class="hero-search-input">
+      <i class="fa-solid fa-magnifying-glass"></i>
 
-    <input
-      type="text"
-      id="searchTour"
-      placeholder="Search destinations..."
-      aria-label="Search destinations"
-    >
+      <input type="text" id="searchTour" placeholder="Search destinations..." aria-label="Search destinations">
+    </div>
+
+    <div class="hero-category-select">
+      <i class="fa-solid fa-table-cells-large"></i>
+
+      <select id="locationFilter" aria-label="Category">
+        <option value="">All Category</option>
+        <option value="Phnom Penh">Phnom Penh</option>
+        <option value="Siem Reap">Siem Reap</option>
+        <option value="Kampot">Kampot</option>
+        <option value="Battambang">Battambang</option>
+        <option value="Kampong Speu">Kampong Speu</option>
+        <option value="Mondulkiri">Mondulkiri</option>
+        <option value="Preah Sihanouk">Preah Sihanouk</option>
+        <option value="Koh Kong">Koh Kong</option>
+        <option value="Kep">Kep</option>
+        <option value="Ratanakiri">Ratanakiri</option>
+      </select>
+
+      <i class="fa-solid fa-chevron-down arrow"></i>
+    </div>
+
   </div>
-
-  <div class="hero-category-select">
-    <i class="fa-solid fa-table-cells-large"></i>
-
-    <select id="locationFilter" aria-label="Category">
-      <option value="">All Category</option>
-      <option value="Phnom Penh">Phnom Penh</option>
-      <option value="Siem Reap">Siem Reap</option>
-      <option value="Kampot">Kampot</option>
-      <option value="Battambang">Battambang</option>
-      <option value="Kampong Speu">Kampong Speu</option>
-      <option value="Mondulkiri">Mondulkiri</option>
-      <option value="Preah Sihanouk">Preah Sihanouk</option>
-      <option value="Koh Kong">Koh Kong</option>
-      <option value="Kep">Kep</option>
-      <option value="Ratanakiri">Ratanakiri</option>
-    </select>
-
-    <i class="fa-solid fa-chevron-down arrow"></i>
-  </div>
-
-</div>
   <!-- Top Travel Destinations -->
   <section class="top-travel">
     <div class="container">
@@ -73,35 +69,42 @@
       </div>
 
       <div class="card-box" id="topTourContainer">
-        
+
       </div>
     </div>
   </section>
 
   <!-- Our Tour Packages -->
-  
+
   <section id="tour-packages" class="tour-packages">
-  <div class="container">
+    <div class="container">
 
-    <div class="header">
-      <div class="h-text">
-        <i class="fa-solid fa-suitcase-rolling star"></i>
-        <span>Our Tour Packages</span>
-        <p>Explore amazing tour packages across 10 province of Cambodia</p>
+      <div class="header">
+        <div class="h-text">
+          <i class="fa-solid fa-suitcase-rolling star"></i>
+          <span>Our Tour Packages</span>
+          <p>Explore amazing tour packages across 10 province of Cambodia</p>
+        </div>
       </div>
+
+      <div class="card-box" id="tourContainer">
+      </div>
+
+      <p id="noTourFound" style="display: none;">
+        No tours found. Please try another search.
+      </p>
+
     </div>
+  </section>
+  <div data-component="Review"></div>
+  <div data-component="Footer"></div>
 
-    <div class="card-box" id="tourContainer">
-    </div>
+  <script src="/js/script.js"></script>
+  <script src="/js/topTourData.js"></script>
+  <script src="/js/tourData.js"></script>
+  <script src="/js/tour_render.js"></script>
 
-    <p id="noTourFound" style="display: none;">
-      No tours found. Please try another search.
-    </p>
-
-  </div>
-</section>
-<script src="/js/topTourData.js"></script>
-<script src="/js/tourData.js"></script>
-<script src="/js/tour_render.js"></script>
+  <script src="/js/reviewData.js"></script>
+  <script src="/js/review.js"></script>
 </body>
 </html>

@@ -71,7 +71,6 @@ if (registerForm) {
         const name = nameInput.value.trim();
         const email = document.getElementById("registerEmail")
             .value.trim().toLowerCase();
-
         const password = document.getElementById("registerPassword").value;
         const confirm = document.getElementById("confirmPassword").value;
 
@@ -102,10 +101,7 @@ if (registerForm) {
         };
 
         try {
-            localStorage.setItem(
-                accountKey,
-                JSON.stringify(account)
-            );
+            localStorage.setItem(accountKey, JSON.stringify(account));
 
             alert("Account created successfully!");
 
@@ -129,7 +125,6 @@ if (loginForm) {
 
         const email = document.getElementById("loginEmail")
             .value.trim().toLowerCase();
-
         const password = document.getElementById("loginPassword").value;
 
         const saved = localStorage.getItem("tourfcg_" + email);
@@ -151,6 +146,9 @@ if (loginForm) {
 
         alert("Welcome back, " + account.name + "!");
 
-        window.location.href = "contact1.html";
+        // Resume a pending booking, otherwise open the account page
+        window.location.href = sessionStorage.getItem("booking")
+            ? "/components/pages/toursDetail/Booking.html"
+            : "contact1.html";
     });
 }
