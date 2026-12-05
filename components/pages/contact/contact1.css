@@ -134,15 +134,25 @@ body {
 }
 
 .contact-info h5 {
-    font-size: 16px;
+    font-size: 15px;
+    margin-bottom: 15px;
 }
 /* Social Media */
-.social-media {
-    display: auto;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-top: 25px;
-    padding: 5px 0;
+.footer-icon a i {
+    width: 38px;
+    height: 38px;
+    background: #0255fc;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: all .42s;
+}
+.footer-icon a i:hover {
+    background: #fc9802;
+    transform: translateY(-5px);
 }
 
 /* Google Map */
