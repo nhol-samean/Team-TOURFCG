@@ -220,7 +220,7 @@ and consider hiring an experienced local guide.
     booked: "250+",
     price: 30,
     duration: "1 Day",
-    image: "./../../assets/images/destinations/",
+    image: "https://www.tour-cambodia.com/_next/image?url=https%3A%2F%2Fnecvlggenujydiokngfg.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fnomadays-images%2Fphotos%2Fb54833bc-d1b3-4a2d-a82c-8a354fc363d8%2Fcontent%2F24067b83-9b23-4505-a4e9-ef46e7897c7f%2F5ce99d40-d8f3-45aa-9dda-6fdd68d2cee3.jpg&w=1920&q=75",
     review: "(300 reviews)",
     score: "4.4",
     description: `
@@ -258,7 +258,7 @@ of monks or religious ceremonies.
     booked: "200+",
     price: 35,
     duration: "1 Day",
-    image: "./../../assets/images/destinations/",
+    image: "https://www.gardenia.net/wp-content/uploads/2023/11/shutterstock_2151557609-Optimized.jpg",
     review: "(250 reviews)",
     score: "4.2",
     description: `
@@ -331,7 +331,7 @@ trusted local sources.
     booked: "400+",
     price: 45,
     duration: "1 Day",
-    image: "../../../assets/images/destinations/",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn8qmq3dB_kXEK6XHc_7Ddk7yZYrJlXTb11-5rlw83liPHphoebk8ld526&s=10",
     review: "(380 reviews)",
     score: "4.4",
     description: `
@@ -2920,7 +2920,7 @@ local residents, and keep personal belongings secure.
 // ==================== PREAH SIHANOUK ====================
 
 {
-    id: 83,
+    id: 82,
     title: "Koh Rong Island",
     location: "Preah Sihanouk",
     booked: "340+",
@@ -2974,7 +2974,7 @@ Safety: Wear a life jacket on boats, swim only in safe designated zones, apply r
 `
 },
 {
-    id: 84,
+    id: 83,
     title: "Koh Rong Sanloem",
     location: "Preah Sihanouk",
     booked: "1.8k+",
@@ -3026,7 +3026,7 @@ and avoid swimming in rough sea conditions.
 `
 },
 {
-    id: 85,
+    id: 84,
     title: "Otres Beach",
     location: "Preah Sihanouk",
     booked: "1.6k+",
@@ -3067,7 +3067,7 @@ and keep the beach clean.
 `
 },
 {
-    id: 86,
+    id: 85,
     title: "Ream National Park",
     location: "Preah Sihanouk",
     booked: "950+",
@@ -3108,7 +3108,7 @@ and bring drinking water and insect repellent.
 `
 },
 {
-    id: 87,
+    id: 86,
     title: "Kbal Chhay Waterfall",
     location: "Preah Sihanouk",
     booked: "1.1k+",
@@ -3148,7 +3148,7 @@ conditions, and keep the natural area clean.
 `
 },
 {
-    id: 88,
+    id: 87,
     title: "Independence Beach",
     location: "Preah Sihanouk",
     booked: "1.3k+",
@@ -3189,7 +3189,7 @@ and keep personal belongings secure.
 `
 },
 {
-    id: 89,
+    id: 88,
     title: "Ochheuteal Beach",
     location: "Preah Sihanouk",
     booked: "1.9k+",
@@ -3230,7 +3230,7 @@ sunscreen, and keep the beach clean.
 `
 },
 {
-    id: 90,
+    id: 89,
     title: "Wat Leu",
     location: "Preah Sihanouk",
     booked: "800+",
@@ -3271,5 +3271,49 @@ remove shoes where required, avoid disturbing
 worshippers, and respect religious customs.
 `
 },
+
+{
+id: 90,
+title: "Golden Lions Roundabout",
+location: "Sihanoukville",
+booked: "1k+",
+price: 40,
+duration: "1 Day",
+image: "../../../assets/images/destinations/golden lion.jpg",
+review: "(1.1k reviews)",
+score: "4.5",
+description: `
+Golden Lions Roundabout is one of the most
+recognizable landmarks in Sihanoukville, Cambodia.
+The golden lion statues have become a famous
+symbol of the city and a popular location for
+visitors to take photographs and explore the
+surrounding urban area.
+
+Day 1: City Landmark Exploration
+Morning:
+- Arrive at Golden Lions Roundabout.
+- Explore the surrounding city area.
+- Take photographs of the famous lion statues.
+- Discover nearby streets and shops.
+
+Afternoon:
+- Visit nearby restaurants and cafés.
+- Enjoy local Cambodian food.
+- Explore the surrounding shopping areas.
+- Take photographs of the city.
+
+Evening:
+- Enjoy the evening atmosphere around the city.
+- Visit nearby entertainment and dining areas.
+- Return to your accommodation.
+
+Safety: Use designated pedestrian crossings,
+avoid standing in the roundabout, and be careful
+of moving traffic when taking photographs.
+`
+},
+
+
 ];
   

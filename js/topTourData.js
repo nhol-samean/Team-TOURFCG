@@ -294,51 +294,43 @@ Evening:
 Safety: Always stay behind safety barriers near slippery rocks, swim only in designated safe zones, wear sturdy footwear, and follow local guide instructions during the rainy season.
 `
     },
+    
     {
-        id: 8,
-        rank_btn: "TOP RATED",
-        title: "Mondulkiri Project",
-        location: "Mondulkiri",
-        booked: "1,200+",
-        price: 180,
-        duration: "2 Day",
-        image: "https://www.mondulkiriproject.org/wp-content/uploads/2026/06/mondulkiri-project-elephants-river-jungle-1024x1024.jpg",
-        review: "(890 reviews)",
-        score: "4.8",
-        description: `
-The Mondulkiri Project is an ethical elephant sanctuary and forest conservation initiative where visitors can learn about elephant rescue and enjoy a meaningful wildlife experience in their natural habitat.
+    id: 8,
+    title: "Kep Butterfly Garden",
+    location: "Kep",
+    booked: "200+",
+    price: 35,
+    duration: "1 Day",
+    image: "https://www.gardenia.net/wp-content/uploads/2023/11/shutterstock_2151557609-Optimized.jpg",
+    review: "(250 reviews)",
+    score: "4.2",
+    description: `
+Kep Butterfly Garden is a nature-based attraction
+where visitors can discover the beauty of butterflies
+and learn about their life cycles and natural habitats.
 
-Day 1: Ethical Elephant Sanctuary Experience
+Day 1: Nature and Butterfly Discovery
 Morning:
-- Arrive at the Mondulkiri Project meeting point and transfer to the sanctuary.
-- Receive an introduction to elephant conservation and sanctuary rules.
-- Walk into the protected jungle to observe rescued elephants roaming freely.
+- Arrive at the butterfly garden.
+- Explore the garden and observe different butterflies.
+- Learn about butterfly species and their life cycles.
 
 Afternoon:
-- Prepare natural treats and feed the elephants under guide supervision.
-- Walk alongside the elephants down to the jungle river.
-- Watch the elephants bathe and play in the water.
+- Take photographs of the butterflies and flowers.
+- Discover the role of butterflies in the ecosystem.
+- Enjoy lunch at a nearby restaurant.
 
 Evening:
-- Stay overnight in a rustic jungle lodge or hammock camp.
-- Enjoy a communal dinner and learn about indigenous Bunong culture.
+- Explore the surrounding area.
+- Relax and prepare for departure.
 
-Day 2: Jungle Trekking and Waterfall Visit
-Morning:
-- Wake up to the sounds of the rainforest and enjoy breakfast.
-- Embark on a guided jungle trek through protected community forest.
-- Visit a secluded forest waterfall for a refreshing swim.
-
-Afternoon:
-- Return to the base camp for a local lunch.
-- Transfer back to Sen Monorom town.
-
-Evening:
-- Depart for your next destination.
-
-Safety: Never ride elephants, maintain a respectful distance as instructed by mahouts, bring insect repellent and trekking shoes, and carry sufficient drinking water.
+Safety: Follow garden guidelines, avoid touching or
+disturbing butterflies, stay on designated paths,
+and check opening hours before visiting.
 `
-    },
+},
+
     {
         id: 9,
         rank_btn: "POPULAR",
@@ -417,65 +409,62 @@ Evening:
 Safety: Keep personal belongings secure around monkeys, wear comfortable shoes for steep stairways, and avoid standing directly beneath the cave entrance.
 `
     },
+    
     {
-        id: 11,
-        rank_btn: "POPULAR",
-        title: "Wat Banan",
-        location: "Battambang",
-        booked: "900+",
-        price: 120,
-        duration: "1 Day",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaJmxYiRIJhwctfR9cITuE87awY2V-rgXgNR9u0rPXJQjIGGKZUyXH0MQ&s=10",
-        review: "(680 reviews)",
-        score: "4.4",
-        description: `
-Wat Banan is an atmospheric 11th-century Angkorian hilltop temple featuring five sandstone towers, stone stairways, and sweeping views over Battambang's countryside and Sangkae River.
+    id: 11,
+    title: "National Museum of Cambodia",
+    location: "Phnom Penh",
+    booked: "650+",
+    price: 50,
+    duration: "1 Day",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVBg_eMYCEn78YvjoZ88rXZog7JPBGYSp76TKjXAr2-2f0c82EUoGRaY8&s=10",
+    review: "(290 reviews)",
+    score: "4.6",
+    description: `
+    The National Museum of Cambodia is a cultural institution that preserves and displays Cambodia's rich historical and artistic heritage. It features an extensive collection of Khmer sculptures, ancient artifacts, and traditional artworks.
 
-Day 1: Ancient Hilltop Temple Exploration
+Day 1: A Journey Through Cambodian History
 Morning:
-- Travel along the scenic Sangkae River road from Battambang to Wat Banan.
-- Ascend the 358-step laterite staircase to the temple summit.
-- Explore the five ancient towers and intricate stone carvings.
+- Arrive at the museum and admire its traditional Khmer-style architecture.
+- Explore galleries featuring ancient Khmer sculptures and artifacts.
+- Discover historical objects from the Angkorian period.
 
 Afternoon:
-- Enjoy panoramic views of surrounding villages, vineyards, and green fields.
-- Relax in the shaded picnic area at the base of the hill and sample fresh local fruit.
+- Learn about Cambodia's artistic and cultural development.
+- Explore traditional religious sculptures and historical displays.
+- Relax in the beautiful central courtyard garden.
 
-Evening:
-- Return to Battambang city for sunset along the riverfront.
-
-Safety: Take your time climbing the steep stone steps, bring plenty of water, and wear sun protection and sturdy walking shoes.
+Safety: Follow museum photography rules, avoid touching exhibits, and keep personal belongings secure.
 `
-    },
-     {
-        id: 12,
-        rank_btn:"TOP CAVE",
-        title: "Bat Cave",
-        location: "Battambang",
-        booked: "1,400+",
-        price: 100,
-        duration: "1 Day",
-        image: "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/5c/13/ab.jpg",
-        review: "(980 reviews)",
-        score: "4.9",
-        description: `
-The Bat Cave at Phnom Sampeau offers one of Cambodia's most extraordinary natural wildlife spectacles, as millions of wrinkle-lipped bats pour into the evening sky at dusk.
+},
+    {
+    id: 12,
+    title: "Kirirom National Park",
+    location: "Kampong Speu",
+    booked: "1,200+",
+    price: 100,
+    duration: "1 Day",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMll7fgkP4RnS0SERcx9Ds6E9m4H7v3q70oq-QuXhCUbgywr7p6Vf7B4k0&s=10",
+    review: "(320 reviews)",
+    score: "4.8",
+    description: `
+Kirirom National Park is a beautiful natural destination in Kampong Speu Province, famous for its cool climate, pine forests, mountain scenery, and peaceful atmosphere. It is an ideal place for nature lovers and outdoor adventures.
 
-Day 1: Evening Bat Exodus Spectacle
+Day 1: Exploring Kirirom National Park
 Morning:
-- Explore Battambang's countryside villages and local craft markets.
-- Enjoy a relaxed local lunch in town.
+- Depart from Phnom Penh toward Kirirom National Park.
+- Enjoy scenic countryside and mountain views along the way.
+- Explore the beautiful pine forest and fresh mountain air.
 
 Afternoon:
-- Travel to the base of Phnom Sampeau in the late afternoon.
-- Settle into a comfortable viewing spot facing the cliffside cave mouth.
+- Walk along the natural trails and enjoy the surrounding scenery.
+- Visit nearby waterfalls and scenic viewpoints.
+- Enjoy a picnic surrounded by nature.
 
 Evening:
-- Watch thousands upon thousands of bats emerge in a continuous swirling stream for nearly an hour.
-- Capture dramatic silhouette photographs against the sunset sky.
-- Return to Battambang for dinner.
+- Relax at a nearby resort or return to Phnom Penh.
 
-Safety: Observe quietly without using bright flashlights or lasers toward the cave, keep a respectful distance, and bring insect repellent for dusk.
+Safety: Wear comfortable shoes, bring drinking water, follow marked trails, and avoid littering.
 `
-    },
+  },
 ];
