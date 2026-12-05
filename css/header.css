@@ -100,30 +100,35 @@ body {
 }
 
 /* Profile Icon */
-.profile-btn {
-    width: 30px;
-    height: 30px;
-    background-color: rgb(255, 255, 255);
-    color:#117fd3;
+.profile-icon {
+    width: 35px;
+    height: 35px;
+    background-color: white;
+    color: #117fd3;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    font-size: 23px;
+    font-size: 22px;
+    overflow: hidden;
     transition: 0.3s;
 }
 
-.profile-btn:hover {
+.profile-icon:hover {
     background-color: #f88706;
 }
 
 #navProfilePic {
-    width: 30px;
-    height: 30px;
+    width: 100%;
+    height: 100%;
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid white;
+}
+
+#navProfilePic[hidden] {
+    display: none;
 }
 
 .profile-container {
