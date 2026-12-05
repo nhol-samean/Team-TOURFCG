@@ -1,16 +1,17 @@
 
 const tours = [
-    {
-        id: 1,
-        title: "Kep National Park",
-        location: "Kep",
-        booked: "500+",
-        price: 100,
-        duration: "2 Day",
-        image: "",
-        review: "(1.1k reviews)",
-        score: "4.5",
-        description: `
+    
+{
+    id: 1,
+    title: "Kep National Park",
+    location: "Kep",
+    booked: "500+",
+    price: 100,
+    duration: "2 Day",
+    image: "../../../assets/images/destinations/kep_national_park.png",
+    review: "(1.1k reviews)",
+    score: "4.5",
+    description: `
 Kep National Park is located in Kep Municipality,
 Kep Province, Cambodia. It is a beautiful natural
 destination featuring green forests, mountain trails,
@@ -48,19 +49,19 @@ Safety: Follow designated hiking trails, wear comfortable
 shoes, bring drinking water, and avoid exploring unfamiliar
 areas alone. Check weather conditions before hiking.
 `
-    },
+},
 
-    {
-        id: 2,
-        title: "Rabbit Island (Koh Tonsay)",
-        location: "Kep",
-        booked: "800+",
-        price: 80,
-        duration: "2 Day",
-        image: "",
-        review: "(950 reviews)",
-        score: "4.7",
-        description: `
+{
+    id: 2,
+    title: "Rabbit Island (Koh Tonsay)",
+    location: "Kep",
+    booked: "800+",
+    price: 80,
+    duration: "2 Day",
+    image: "../../../assets/images/destinations/koh_Tonsay.png",
+    review: "(950 reviews)",
+    score: "4.7",
+    description: `
 Rabbit Island, locally known as Koh Tonsay, is located
 off the coast of Kep Municipality, Kep Province.
 It is famous for its peaceful beaches, beautiful ocean
@@ -99,19 +100,19 @@ Safety: Choose reputable boat operators, wear life jackets,
 check weather and sea conditions, and avoid swimming
 during rough seas. Keep personal belongings secure.
 `
-    },
+},
 
-    {
-        id: 3,
-        title: "Kep Crab Market",
-        location: "Kep",
-        booked: "1k+",
-        price: 50,
-        duration: "1 Day",
-        image: "",
-        review: "(1.3k reviews)",
-        score: "4.8",
-        description: `
+{
+    id: 3,
+    title: "Kep Crab Market",
+    location: "Kep",
+    booked: "1k+",
+    price: 50,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/kep_Crab_Market.png",
+    review: "(1.3k reviews)",
+    score: "4.8",
+    description: `
 Kep Crab Market is located in Kep Municipality,
 Kep Province, Cambodia. It is famous for fresh seafood,
 especially local crabs and the popular Cambodian crab
@@ -136,19 +137,19 @@ Safety: Choose restaurants with good hygiene, check food
 prices before ordering, keep personal belongings secure,
 and avoid consuming seafood that is not properly prepared.
 `
-    },
+},
 
-    {
-        id: 4,
-        title: "Kep Beach",
-        location: "Kep",
-        booked: "900+",
-        price: 60,
-        duration: "1 Day",
-        image: "",
-        review: "(1.2k reviews)",
-        score: "4.6",
-        description: `
+{
+    id: 4,
+    title: "Kep Beach",
+    location: "Kep",
+    booked: "900+",
+    price: 60,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/kep-beach.jpg",
+    review: "(1.2k reviews)",
+    score: "4.6",
+    description: `
 Kep Beach is located in Kep Municipality, Kep Province.
 It is a popular coastal destination featuring beautiful
 sea views, relaxing surroundings, and fresh seafood.
@@ -173,19 +174,19 @@ Safety: Check sea conditions before swimming, stay in
 safe swimming areas, supervise children, use sunscreen,
 and keep personal belongings secure.
 `
-    },
+},
 
-    {
-        id: 5,
-        title: "Kep Mountain Cave",
-        location: "Kep",
-        booked: "300+",
-        price: 45,
-        duration: "1 Day",
-        image: "",
-        review: "(450 reviews)",
-        score: "4.3",
-        description: `
+{
+    id: 5,
+    title: "Kep Mountain Cave",
+    location: "Kep",
+    booked: "300+",
+    price: 45,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/kep_Mountain_Cave.jpg",
+    review: "(450 reviews)",
+    score: "4.3",
+    description: `
 Kep Mountain Cave is a natural attraction in the
 mountainous area of Kep Province, Cambodia.
 The area offers opportunities to discover natural
@@ -210,19 +211,19 @@ Safety: Follow authorized paths, avoid entering unstable
 or restricted caves, wear suitable shoes, bring a flashlight,
 and consider hiring an experienced local guide.
 `
-    },
+},
 
-    {
-        id: 6,
-        title: "Samakki Reangsey Pagoda",
-        location: "Kep",
-        booked: "250+",
-        price: 30,
-        duration: "1 Day",
-        image: "",
-        review: "(300 reviews)",
-        score: "4.4",
-        description: `
+{
+    id: 6,
+    title: "Samakki Reangsey Pagoda",
+    location: "Kep",
+    booked: "250+",
+    price: 30,
+    duration: "1 Day",
+    image: "./../../assets/images/destinations/",
+    review: "(300 reviews)",
+    score: "4.4",
+    description: `
 Samakki Reangsey Pagoda is a cultural and religious
 attraction in Kep Province. It provides visitors with
 an opportunity to experience Cambodian Buddhist
@@ -248,19 +249,19 @@ atmosphere, follow temple rules, remove shoes where
 required, and ask permission before taking photographs
 of monks or religious ceremonies.
 `
-    },
+},
 
-    {
-        id: 7,
-        title: "Kep Butterfly Garden",
-        location: "Kep",
-        booked: "200+",
-        price: 35,
-        duration: "1 Day",
-        image: "",
-        review: "(250 reviews)",
-        score: "4.2",
-        description: `
+{
+    id: 7,
+    title: "Kep Butterfly Garden",
+    location: "Kep",
+    booked: "200+",
+    price: 35,
+    duration: "1 Day",
+    image: "./../../assets/images/destinations/",
+    review: "(250 reviews)",
+    score: "4.2",
+    description: `
 Kep Butterfly Garden is a nature-based attraction
 where visitors can discover the beauty of butterflies
 and learn about their life cycles and natural habitats.
@@ -284,19 +285,19 @@ Safety: Follow garden guidelines, avoid touching or
 disturbing butterflies, stay on designated paths,
 and check opening hours before visiting.
 `
-    },
+},
 
-    {
-        id: 8,
-        title: "Kep Pepper Farm",
-        location: "Kep",
-        booked: "350+",
-        price: 60,
-        duration: "1 Day",
-        image: "",
-        review: "(500 reviews)",
-        score: "4.5",
-        description: `
+{
+    id: 8,
+    title: "Kep Pepper Farm",
+    location: "Kep",
+    booked: "350+",
+    price: 60,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/pepper_farm.jpg",
+    review: "(500 reviews)",
+    score: "4.5",
+    description: `
 Pepper farms in the Kep and Kampot region offer
 visitors an opportunity to discover Cambodia's
 famous pepper-growing traditions.
@@ -321,19 +322,19 @@ agricultural equipment without permission, wear
 comfortable shoes, and purchase products from
 trusted local sources.
 `
-    },
+},
 
-    {
-        id: 9,
-        title: "Kep Fishing Village",
-        location: "Kep",
-        booked: "400+",
-        price: 45,
-        duration: "1 Day",
-        image: "",
-        review: "(380 reviews)",
-        score: "4.4",
-        description: `
+{
+    id: 9,
+    title: "Kep Fishing Village",
+    location: "Kep",
+    booked: "400+",
+    price: 45,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/",
+    review: "(380 reviews)",
+    score: "4.4",
+    description: `
 Kep Fishing Village is located along the coastal area
 of Kep Province. It offers visitors an opportunity
 to experience the traditional lifestyle of Cambodian
@@ -359,7 +360,8 @@ Safety: Respect local residents, ask permission before
 entering private working areas, avoid disturbing fishermen,
 and never board fishing boats without permission.
 `
-    },
+},
+
     {
         id: 10,
         title: "Tatai Waterfall",
@@ -367,7 +369,7 @@ and never board fishing boats without permission.
         booked: "700+",
         price: 100,
         duration: "2 Day",
-        image: "",
+        image: "https://i.pinimg.com/1200x/9e/d2/c5/9ed2c571cf38ebd5d01ce01f607f4def.jpg",
         review: "(850 reviews)",
         score: "5",
         description: `
@@ -418,7 +420,7 @@ Check weather conditions before water activities.
         booked: "450+",
         price: 70,
         duration: "1 Day",
-        image: "",
+        image: "https://i.pinimg.com/1200x/53/f3/30/53f3308e0157dfcdd79f9d367dbcc638.jpg",
         review: "(600 reviews)",
         score: "4.7",
         description: `
@@ -455,7 +457,7 @@ experienced boat operators.
         booked: "350+",
         price: 150,
         duration: "2 Day",
-        image: "",
+        image: "https://www.vivutravel.com/images/des-cambodia3/koh-kong-travel-guide.jpg",
         review: "(420 reviews)",
         score: "4.8",
         description: `
@@ -508,7 +510,7 @@ and basic first-aid supplies.
         booked: "600+",
         price: 180,
         duration: "2 Day",
-        image: "",
+        image: "https://i.pinimg.com/736x/10/90/34/109034f6518b556433314b164304b2b7.jpg",
         review: "(700 reviews)",
         score: "4.8",
         description: `
@@ -558,7 +560,7 @@ and confirm return transportation before departure.
         booked: "300+",
         price: 120,
         duration: "2 Day",
-        image: "",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKPH4ELWBDETFjCGOSgbQFNCU2D-B6BB9zduleXab6HFNcqGrmY8ZiU01q&s=10",
         review: "(400 reviews)",
         score: "4.6",
         description: `
@@ -607,7 +609,7 @@ follow local guidance during water activities.
         booked: "280+",
         price: 65,
         duration: "1 Day",
-        image: "",
+        image: "https://www.mekongdolphintours.com/userfiles/sang-sa-island.jpg",
         review: "(350 reviews)",
         score: "4.5",
         description: `
@@ -643,7 +645,7 @@ and follow instructions from local site managers.
         booked: "250+",
         price: 75,
         duration: "1 Day",
-        image: "",
+        image: "https://www.passionindochinatravel.com/uploads/thumbs/new-Kep%20Beach.jpg",
         review: "(320 reviews)",
         score: "4.4",
         description: `
@@ -679,7 +681,7 @@ companions, and bring enough drinking water.
         booked: "180+",
         price: 60,
         duration: "1 Day",
-        image: "",
+        image: "https://cdn.livingnomads.com/2023/07/05/Sner-beach-koh-rong3.jpeg",
         review: "(220 reviews)",
         score: "4.3",
         description: `
@@ -715,7 +717,7 @@ conditions and follow local safety advice.
         booked: "500+",
         price: 200,
         duration: "3 Day",
-        image: "",
+        image: "https://kampatour.com/pic/blog/3a410ca3-3180-42ca-93b0-bd7f6f2ad3b1.jpg",
         review: "(650 reviews)",
         score: "4.9",
         description: `
@@ -773,7 +775,6 @@ prepare sufficient water and first-aid supplies,
 and avoid trekking during severe weather.
 `
     },
-
     // ==================== MONDULKIRI ====================
     {
         id: 19,
@@ -1750,7 +1751,7 @@ Safety: Follow the site's instructions, stay within visitor areas, and check act
   {
     id: 50,
     title: "Kampong Speu Water Park",
-    location: "Chbar Mon, Kampong Speu",
+    location: " Kampong Speu",
     booked: "1,000+",
     price: 50,
     duration: "1 Day",
@@ -1781,7 +1782,7 @@ Safety: Follow swimming pool rules, supervise children, use appropriate swimming
   {
     id: 51,
     title: "Okorki Waterfall",
-    location: "Traeng Trayueng, Kampong Speu",
+    location: " Kampong Speu",
     booked: "500+",
     price: 130,
     duration: "1 Day",
@@ -1812,7 +1813,7 @@ Safety: Be careful around wet rocks, check water conditions before swimming, and
   {
     id: 52,
     title: "Chon Los Waterfall",
-    location: "Trapeang Chour, Kampong Speu",
+    location: "Kampong Speu",
     booked: "400+",
     price: 120,
     duration: "1 Day",
@@ -1874,7 +1875,7 @@ Safety: Respect cultural and religious objects, follow museum guidelines, and av
   {
     id: 54,
     title: "Phum Domnak Domrey Resort",
-    location: "Traeng Trayueng, Kampong Speu",
+    location: " Kampong Speu",
     booked: "550+",
     price: 120,
     duration: "1 Day",
@@ -1901,6 +1902,1374 @@ Evening:
 
 Safety: Follow resort regulations, supervise children during outdoor activities, and check activity fees and availability before visiting.
 `
-  }
-];
+  },
+    {
+        id: 55,
+        title: "Angkor Wat Temple",
+        location: "Siem Reap",
+        booked: "500+",
+        price: 85,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjTYO2zlaypwrxglYC_vll5p6peF2XoySNlquBfYxLrA&s=10",
+        review: "(4.8k reviews)",
+        score: "4.9",
+        description: `
+Angkor Wat Temple is located in Siem Reap Province,
+Cambodia. It is the iconic sandstone temple complex
+and UNESCO World Heritage Site famous for Khmer
+architecture, galleries, and sunrise views.
+
+Day 1: Sunrise and Temple Exploration
+Morning:
+- Arrive early for sunrise views over Angkor Wat.
+- Walk through the outer galleries and carved bas-reliefs.
+- Explore the central sanctuary and courtyards.
+
+Afternoon:
+- Enjoy lunch at a nearby local restaurant.
+- Rest in shaded areas during warmer midday hours.
+- Take photographs of the towers and reflection pools.
+
+Evening:
+- Watch late afternoon light across the temple grounds.
+- Return to Siem Reap town for dinner and rest.
+
+Safety: Dress modestly covering shoulders and knees,
+stay on designated paths, bring drinking water and
+sun protection, and follow temple guidelines.
+`
+    },
+    {
+        id: 56,
+        title: "Taprohm Temple",
+        location: "Siem Reap",
+        booked: "1.9k+",
+        price: 70,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmqKJCXAH_Jz5PhU6vTsOu-871Xork-SMC1kwwb0z-Fw&s=10",
+        review: "(2.2k reviews)",
+        score: "4.8",
+        description: `
+Ta Prohm Temple (spelled Taprom) is located within
+the Angkor archaeological park in Siem Reap Province.
+It is renowned for giant silk-cotton and strangler
+fig roots intertwined with ancient stone ruins.
+
+Day 1: Jungle Roots and Ancient Ruins
+Morning:
+- Visit Ta Prohm early to enjoy quieter pathways.
+- Observe giant tree roots wrapping around stone walls.
+- Walk through inner sanctuaries and courtyards.
+
+Afternoon:
+- Have lunch and rest during peak afternoon heat.
+- Visit nearby temple stops or rest in town.
+- Review photographs and explore local crafts.
+
+Evening:
+- Return to Siem Reap town for dinner.
+- Relax at your hotel or stroll through town.
+
+Safety: Watch your step on uneven stones and tree
+roots, stay behind rope barriers, wear sturdy shoes,
+and carry water and sun protection.
+`
+    },
+    {
+        id: 57,
+        title: "Bayon Temple",
+        location: "Siem Reap",
+        booked: "1.7k+",
+        price: 75,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCB5TL3y7TgiidyXjXo3wVHAN0z_fELT2raDRJQy1a7g&s=10",
+        review: "(1.9k reviews)",
+        score: "4.8",
+        description: `
+Bayon Temple stands at the center of Angkor Thom
+in Siem Reap Province, Cambodia. Built during the
+reign of King Jayavarman VII, it is famous for its
+serene smiling stone faces and bas-relief galleries.
+
+Day 1: Smiling Faces of Angkor Thom
+Morning:
+- Enter Angkor Thom and approach Bayon Temple.
+- Climb upper terraces to view the carved stone faces.
+- Explore the lower galleries depicting daily and historic life.
+
+Afternoon:
+- Walk around nearby Angkor Thom landmarks if desired.
+- Have lunch and rest during warm midday hours.
+- Take photographs of carvings and stone towers.
+
+Evening:
+- Head back to Siem Reap town as evening sets in.
+- Enjoy dinner and relax for the night.
+
+Safety: Use handrails on steep temple steps, wear
+comfortable non-slip footwear, dress modestly, and
+stay hydrated throughout the visit.
+`
+    },
+    {
+        id: 58,
+        title: "Bakheng Temple",
+        location: "Siem Reap",
+        booked: "1.2k+",
+        price: 65,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtLLQ5Se0DprfaU70CmFMaoHYGVmfi6ZFicYU9TEBBFw&s=10",
+        review: "(1.4k reviews)",
+        score: "4.5",
+        description: `
+Phnom Bakheng is a hilltop temple situated between
+Angkor Wat and Angkor Thom in Siem Reap Province.
+Elevated on a natural hill, it offers broad views
+of the surrounding forest and Angkor landscape.
+
+Day 1: Hilltop Temple and Scenery
+Morning:
+- Arrive in the morning for a cooler walk up the hill.
+- Explore the stepped pyramid structure and sanctuaries.
+- Enjoy views of the surrounding canopy.
+
+Afternoon:
+- Have lunch at a local restaurant and rest indoors.
+- Visit nearby attractions or relax at your accommodation.
+- Prepare for evening plans.
+
+Evening:
+- Follow current site rules and time limits if visiting
+  late in the day, then return to town for dinner.
+
+Safety: Follow site visitor limits and schedules,
+watch your footing on stone steps and slopes, carry
+water, and dress modestly.
+`
+    },
+    {
+        id: 59,
+        title: "Pub street",
+        location: "Siem Reap",
+        booked: "2.2k+",
+        price: 35,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSam3H2r6ovNOsv29ZQRwyMClKeXC2-LGosC9PO2Wq73A&s=10",
+        review: "(2.6k reviews)",
+        score: "4.5",
+        description: `
+Pub Street is a lively pedestrian lane in central
+Siem Reap surrounded by night markets, cafes,
+restaurants, and shops showcasing local food and
+evening street life.
+
+Day 1: Local Food and Evening Walk
+Morning:
+- Enjoy breakfast at a local cafe or market in Siem Reap.
+- Explore nearby streets and local shops at an easy pace.
+- Rest during hot midday hours.
+
+Afternoon:
+- Sample local snacks or visit artisan stalls.
+- Relax at your hotel before heading out for the evening.
+
+Evening:
+- Walk along Pub Street and browse nearby night markets.
+- Have dinner featuring Khmer dishes and street food.
+- Return safely to your hotel afterward.
+
+Safety: Keep bags zipped and secure in crowded areas,
+confirm prices before ordering or booking rides, and
+use reliable transport late in the evening.
+`
+    },
+    {
+        id: 60,
+        title: "Angkor zipline",
+        location: "Siem Reap",
+        booked: "900+",
+        price: 95,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7el54L9x-vXrDKdFf5zeXIeaO3-MdeUzFtBBYJqiySQ&s=10",
+        review: "(1.1k reviews)",
+        score: "4.8",
+        description: `
+Angkor Zipline offers an aerial forest canopy
+experience in the Siem Reap area, allowing visitors
+to move between platforms surrounded by mature
+trees and tropical greenery.
+
+Day 1: Canopy Adventure in the Forest
+Morning:
+- Arrive at the site and complete safety briefing and gear check.
+- Follow trained guides through the zipline platforms.
+- Enjoy forest canopy views along the course.
+
+Afternoon:
+- Finish the course and have lunch nearby.
+- Relax and rest after outdoor activity.
+- Return toward Siem Reap town.
+
+Evening:
+- Enjoy dinner and relax at your accommodation.
+
+Safety: Listen carefully to safety instructions, wear
+all provided harness equipment properly, follow weight
+and footwear rules, and stay with guides.
+`
+    },
+    {
+        id: 61,
+        title: "Apsara Theatre",
+        location: "Siem Reap",
+        booked: "750+",
+        price: 55,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa-vismLNwGH-9GwMkTlLodpj-QOJUz9WeyFJ2qYuXCA&s=10",
+        review: "(850 reviews)",
+        score: "4.6",
+        description: `
+Apsara Theatre in Siem Reap showcases traditional
+Cambodian classical dance, including Apsara
+performances, live music, and cultural storytelling.
+
+Day 1: Traditional Khmer Dance and Dinner
+Morning:
+- Enjoy a relaxed morning in Siem Reap town.
+- Visit a local cafe, museum, or market if desired.
+- Rest before afternoon activities.
+
+Afternoon:
+- Have lunch and spend quiet time at your hotel.
+- Prepare for the evening cultural show.
+
+Evening:
+- Attend the Apsara dance performance and dinner.
+- Learn about traditional costumes and classical movements.
+- Return comfortably to your hotel after the show.
+
+Safety: Arrive on time for seating and dining, follow
+venue guidelines, avoid flash photography during the
+show if restricted, and keep belongings secure.
+`
+    },
+    {
+        id: 62,
+        title: "Phnom Kulen",
+        location: "Siem Reap",
+        booked: "1.4k+",
+        price: 85,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGHlmAwrIs4DfBTdiHTJVOoVNoPqN6rqwS-3Erhbh_vg&s=10",
+        review: "(1.6k reviews)",
+        score: "4.7",
+        description: `
+Phnom Kulen is a sacred mountain plateau in Siem Reap
+Province featuring forest trails, river carvings,
+religious sites, and waterfall areas in a natural
+setting.
+
+Day 1: Mountain Plateau and Waterfall
+Morning:
+- Travel up Phnom Kulen with a local guide.
+- Visit river carvings and hilltop sacred sites.
+- Walk through shaded forest paths.
+
+Afternoon:
+- Relax near the waterfall in designated safe areas.
+- Enjoy lunch at a local stall or picnic spot.
+- Take photographs of the forest scenery.
+
+Evening:
+- Descend the mountain before dusk.
+- Return to Siem Reap town for dinner.
+
+Safety: Follow local guide advice, avoid slippery
+rocks near water, check water conditions, and wear
+sturdy shoes and modest clothing.
+`
+    },
+    {
+        id: 63,
+        title: "Kampong Phluk",
+        location: "Siem Reap",
+        booked: "1.8k+",
+        price: 75,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX9o8ZHfXk1vdP9W0U08gM-OfMPg0-SWTPMdVY4_uRXg&s=10",
+        review: "(2.1k reviews)",
+        score: "4.6",
+        description: `
+Kampong Phluk is a stilt-house and floating village
+community along the Tonle Sap Lake in Siem Reap
+Province, shaped by seasonal water levels and
+surrounded by flooded forest.
+
+Day 1: Tonle Sap Stilt Village and Flooded Forest
+Morning:
+- Travel from Siem Reap to the Kampong Phluk pier.
+- Ride a local boat past tall stilt houses and boats.
+- Observe lakeside community life and fishing activity.
+
+Afternoon:
+- Explore the flooded forest area by boat when accessible.
+- Have lunch locally and take photographs.
+- Learn how water levels change across seasons.
+
+Evening:
+- Head back toward Siem Reap town in the late afternoon.
+- Enjoy dinner and rest at your hotel.
+
+Safety: Wear a life jacket on every boat, use trusted
+operators, watch your step boarding boats, and carry
+drinking water and sun protection.
+`
+    },
+    {
+        id: 64,
+        title: "Yeak Laom Lake",
+        location: "Ratanakiri",
+        booked: "1.1k+",
+        price: 65,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb2lDlSNbgzoEV8pgl7aV4i9k4w3a86bXXWOm0NZDXBA&s=10",
+        review: "(1.3k reviews)",
+        score: "4.8",
+        description: `
+Yeak Laom Lake is a volcanic crater lake located
+near Banlung in Ratanakiri Province, Cambodia.
+Surrounded by green forest, it offers walking paths
+and calm water views.
+
+Day 1: Crater Lake Walk and Relaxation
+Morning:
+- Arrive at Yeak Laom Lake near Banlung.
+- Walk along the forest path encircling the crater lake.
+- Observe trees, birds, and quiet lake scenery.
+
+Afternoon:
+- Swim in designated safe swimming areas.
+- Enjoy lunch near the site and relax in the shade.
+- Take photographs along the shoreline.
+
+Evening:
+- Finish your walk before dark.
+- Return to Banlung town for dinner and rest.
+
+Safety: Swim only in designated safe zones, follow
+site rules, avoid littering, and do not walk alone
+on remote paths near dusk.
+`
+    },
+    {
+        id: 65,
+        title: "Tatai Rapids",
+        location: "Ratanakiri",
+        booked: "420+",
+        price: 70,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTapqsnol_JFITjgzg9WEEyAULkPENSB8sJ9Ih8whdetQ&s=10",
+        review: "(460 reviews)",
+        score: "4.5",
+        description: `
+Tat tai Rapids is a flowing river and rocky rapid area
+set within natural surroundings in Ratanakiri
+Province, offering forest views and outdoor
+exploration.
+
+Day 1: River Rapids and Forest Scenery
+Morning:
+- Travel toward the rapids area with a local guide.
+- Walk along natural paths and view the flowing water.
+- Take photographs of rocks and surrounding greenery.
+
+Afternoon:
+- Relax in shaded spots and enjoy a packed or local lunch.
+- Explore nearby surroundings carefully.
+- Prepare for the return trip.
+
+Evening:
+- Return toward town for dinner and rest.
+- Relax at your accommodation.
+
+Safety: Stay away from fast currents and slippery
+rocks, check water and weather conditions first, and
+wear sturdy footwear.
+`
+    },
+    {
+        id: 66,
+        title: "Indigenous village",
+        location: "Ratanakiri",
+        booked: "480+",
+        price: 90,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqnLETMFq-exE6wfLqH5NKbI35Kr510HIYQVH3W9c4fQ&s=10",
+        review: "(520 reviews)",
+        score: "4.7",
+        description: `
+Indigenous highland villages in Ratanakiri Province
+are home to communities such as Tampoun and Kreung
+peoples, preserving local traditions, crafts, and
+community life.
+
+Day 1: Cultural Visit and Community Heritage
+Morning:
+- Meet a local guide familiar with highland villages.
+- Visit the community and learn about local traditions.
+- Walk through nearby orchards or village paths.
+
+Afternoon:
+- Enjoy a local meal and learn about traditional crafts.
+- View handmade goods or community spaces respectfully.
+- Spend time in quiet cultural exchange.
+
+Evening:
+- Return to Banlung town before nightfall.
+- Enjoy dinner and rest for the evening.
+
+Safety: Always ask permission before photographing
+people or sacred areas, dress modestly, follow local
+guidance, and respect community customs.
+`
+    },
+    {
+        id: 67,
+        title: "Phnom Svay",
+        location: "Ratanakiri",
+        booked: "360+",
+        price: 60,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVyOz6S03fHG3EqA4ilCuZmW81-Q4HkXyNNma10RpyXw&s=10",
+        review: "(390 reviews)",
+        score: "4.4",
+        description: `
+Phnom Svay is a hill and local landmark in Ratanakiri
+Province offering elevated views over surrounding
+landscapes, forest areas, and nearby communities.
+
+Day 1: Hilltop Views and Local Exploration
+Morning:
+- Head to Phnom Svay in the cooler morning hours.
+- Walk up to viewpoints and enjoy highland scenery.
+- Take photographs of the surrounding landscape.
+
+Afternoon:
+- Have lunch at a local eatery and rest.
+- Visit nearby spots around town or rest at your lodge.
+- Prepare for evening plans.
+
+Evening:
+- Return to Banlung town for dinner.
+- Relax at your hotel or guesthouse.
+
+Safety: Watch your footing on uneven trails and slopes,
+bring drinking water and sun protection, and return
+before dark.
+`
+    },
+    {
+        id: 68,
+        title: "Katieng Waterfall",
+        location: "Ratanakiri",
+        booked: "550+",
+        price: 75,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJyZEBeF9IRZny7-zcnLAXLDzMf1PFaoqoTK_hbEdEsw&s=10",
+        review: "(610 reviews)",
+        score: "4.7",
+        description: `
+Katieng Waterfall is located in a forested area of
+Ratanakiri Province, featuring flowing water,
+natural rock formations, and peaceful forest
+surroundings.
+
+Day 1: Waterfall Visit and Forest Air
+Morning:
+- Drive from Banlung through red-earth highland roads.
+- Walk to Katieng Waterfall viewpoints and enjoy the falls.
+- Take photographs of the water and forest setting.
+
+Afternoon:
+- Relax in shaded areas and have lunch nearby.
+- Learn about local forest conservation.
+- Prepare for the return journey.
+
+Evening:
+- Return to Banlung town for dinner and rest.
+- Relax at your accommodation.
+
+Safety: Avoid climbing wet or slippery rocks near the
+falls, watch water levels during rainy weather, and
+wear sturdy shoes.
+`
+    },
+    {
+        id: 69,
+        title: "Kachanh Waterfall",
+        location: "Ratanakiri",
+        booked: "650+",
+        price: 55,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEFXZxnd3BfDWK8pwjCg2zxCoLt-ESoLk2jk-1i4uquw&s=10",
+        review: "(720 reviews)",
+        score: "4.6",
+        description: `
+Kachanh Waterfall is a natural cascade surrounded
+by greenery in Ratanakiri Province, offering a
+quiet forest setting and waterfall views.
+
+Day 1: Forest Waterfall and Nature Break
+Morning:
+- Travel from Banlung to Kachanh Waterfall.
+- Walk down to viewing spots and enjoy the cascade.
+- Take photographs of the surrounding trees and rocks.
+
+Afternoon:
+- Relax near shaded areas and enjoy lunch.
+- Explore nearby paths carefully.
+- Rest before heading back.
+
+Evening:
+- Return to Banlung town for dinner.
+- Relax at your accommodation.
+
+Safety: Do not climb wet rocks near the water, stay
+alert to water flow after rain, wear good footwear,
+and bring water.
+`
+    },
+    {
+        id: 70,
+        title: "Cha-ung Waterfall",
+        location: "Ratanakiri",
+        booked: "400+",
+        price: 70,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLL_flquEO1Fm1AX3lbJZi3XaH6Wjyho1BzUHKU_EAyA&s=10",
+        review: "(440 reviews)",
+        score: "4.6",
+        description: `
+Cha-ung Waterfall is a waterfall destination in
+Ratanakiri Province set within forested terrain,
+known for its natural cascade and quiet environment.
+
+Day 1: Cascade Exploration and Forest Scenery
+Morning:
+- Travel to the Cha-ung Waterfall area with a local guide.
+- Walk along the path to view the waterfall and rocks.
+- Enjoy the forest air and take photographs.
+
+Afternoon:
+- Have lunch and rest in shaded spots.
+- Observe local plants and natural surroundings.
+- Prepare to head back.
+
+Evening:
+- Return toward town for dinner and rest.
+- Relax at your accommodation.
+
+Safety: Watch for slippery rocks and uneven paths,
+avoid strong currents, wear sturdy shoes, and carry
+drinking water.
+`
+    },
+    {
+        id: 71,
+        title: "O'Sinlae Waterfall",
+        location: "Ratanakiri",
+        booked: "310+",
+        price: 65,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUBn-0MdJ5tZUbaaaGetDSRQPZ-B5-Gx6UmndIGAYybA&s=10",
+        review: "(340 reviews)",
+        score: "4.5",
+        description: `
+O'Sinlae Waterfall is a natural waterfall site in
+Ratanakiri Province surrounded by trees and rocks,
+offering a peaceful nature outing.
+
+Day 1: Waterfall Outing and Nature Walk
+Morning:
+- Travel to O'Sinlae Waterfall with local guidance.
+- Walk to the waterfall area and enjoy the scenery.
+- Take photographs of the natural surroundings.
+
+Afternoon:
+- Rest in the shade and enjoy a local or packed lunch.
+- Take care around rocky edges and paths.
+- Prepare for return travel.
+
+Evening:
+- Return toward Banlung for dinner and rest.
+- Relax at your accommodation.
+
+Safety: Avoid slippery rocks and deep or fast water,
+follow local advice on trail conditions, and wear
+comfortable walking shoes.
+`
+    },
+    {
+        id: 72,
+        title: "Lumphat Wildlife Sanctuary",
+        location: "Ratanakiri",
+        booked: "340+",
+        price: 110,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6GxGhtNmBsei--KmMZOIqndNalBZziFM08UauPc6tMA&s=10",
+        review: "(370 reviews)",
+        score: "4.6",
+        description: `
+Lumphat Wildlife Sanctuary is a protected forest
+and wildlife area extending across parts of
+Ratanakiri Province, featuring dry forests,
+grasslands, and biodiversity.
+
+Day 1: Protected Forest and Wildlife Observation
+Morning:
+- Head toward Lumphat Wildlife Sanctuary with a local guide.
+- Walk along permitted forest paths and observe habitats.
+- Watch for birds and wildlife from a respectful distance.
+
+Afternoon:
+- Have lunch and rest in shaded areas.
+- Learn about forest conservation and local ecology.
+- Prepare for the return trip.
+
+Evening:
+- Return to town for dinner and rest.
+- Relax at your accommodation.
+
+Safety: Travel with an experienced local guide, stay
+on approved routes, do not disturb wildlife, and
+bring plenty of water, sun protection, and first aid.
+`
+    },
     
+
+   // ==================== KAMPOT (9) ====================
+    {
+        id: 73,
+        title: "Bokor Mountain",
+        location: "Kampot",
+        booked: "500+",
+        price: 65,
+        duration: "2 Day",
+        image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/16/39/ea/amazing-view-from-bokor.jpg?w=1200&h=-1&s=1",
+        review: "(610 reviews)",
+        score: "4.6",
+        description: `
+Bokor Mountain (Preah Monivong National Park) in Kampot Province rises above the coast with cool mountain air, sweeping ocean and forest views, mist-covered landscapes, and historic landmarks.
+
+Day 1: Mountain Ascent and Scenic Viewpoints
+Morning:
+- Travel from Kampot town up the winding road to Bokor Mountain.
+- Stop at scenic viewpoints overlooking the forest and coastline.
+- Enjoy the cooler highland air along the plateau.
+
+Afternoon:
+- Visit key mountain landmarks, waterfalls, and lookout spots.
+- Have lunch near the plateau and rest in the cool breeze.
+
+Evening:
+- Watch sunset over the mountains and coast where weather permits.
+- Enjoy dinner and rest for the evening.
+
+Day 2: Mist, Nature, and Return to Kampot
+Morning:
+- Take a morning walk to enjoy fresh mountain mist and views.
+- Have breakfast and relax before descending.
+
+Afternoon:
+- Descend toward Kampot for lunch and local sightseeing.
+- Prepare for your onward journey.
+
+Evening:
+- Return to your accommodation or next destination.
+
+Safety: Bring a light jacket for cool and misty weather, drive carefully on winding roads, watch your footing on wet paths, and carry drinking water.
+`
+    },
+    {
+    id: 74,
+    title: "Phnom Damrei (Elephant Mountain)",
+    location: "Kampot",
+    booked: "600+",
+    price: 80,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/phnom_domrei.jpg",
+    review: "(850 reviews)",
+    score: "4.6",
+    description: `
+Phnom Damrei, meaning Elephant Mountain, is a natural
+attraction located in Kampong Trach District, Kampot
+Province, Cambodia. It is known for its mountain
+landscapes, peaceful countryside, and beautiful natural
+surroundings.
+
+Day 1: Nature and Mountain Exploration
+Morning:
+- Travel to Kampong Trach District.
+- Arrive at Phnom Damrei.
+- Explore the surrounding mountain scenery.
+- Enjoy the peaceful countryside atmosphere.
+
+Afternoon:
+- Walk around the natural surroundings.
+- Take photographs of the mountain landscape.
+- Enjoy a picnic with friends or family.
+- Discover nearby local villages.
+
+Evening:
+- Relax and enjoy the beautiful natural views.
+- Prepare for the journey back to Kampot town.
+
+Safety: Wear comfortable shoes, bring drinking water,
+avoid climbing dangerous areas, and respect the
+surrounding natural environment.
+`
+},
+{
+    id: 75,
+    title: "Kampot Riverside",
+    location: "Kampot",
+    booked: "2k+",
+    price: 50,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/kompot_riverside.jpg",
+    review: "(2.1k reviews)",
+    score: "4.9",
+    description: `
+Kampot Riverside is one of the most beautiful and
+relaxing public spaces in Kampot, Cambodia. Located
+along the Preaek Tuek Chhu River, it is famous for its
+peaceful atmosphere, colonial-era architecture, cafés,
+restaurants, and beautiful sunset views.
+
+Day 1: Riverside Exploration
+Morning:
+- Arrive in Kampot town.
+- Take a relaxing walk along the riverside.
+- Explore the surrounding streets and old buildings.
+- Visit nearby cafés and enjoy breakfast.
+
+Afternoon:
+- Enjoy lunch at a riverside restaurant.
+- Watch local fishing and excursion boats.
+- Explore the nearby local shops.
+- Take photographs of the river and town.
+
+Evening:
+- Enjoy the beautiful sunset along the river.
+- Relax at a riverside café.
+- Experience Kampot's peaceful nightlife.
+- Enjoy dinner with river views.
+
+Safety: Stay aware of traffic when walking near
+the riverside, avoid swimming in unfamiliar areas,
+and keep personal belongings secure.
+`
+},
+{
+    id: 76,
+    title: "La Plantation Pepper Farm",
+    location: "Kampot",
+    booked: "1.5k+",
+    price: 90,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/pepper_farm.jpg",
+    review: "(1.3k reviews)",
+    score: "4.8",
+    description: `
+La Plantation is a famous pepper farm in Kampot,
+Cambodia. It offers visitors an opportunity to discover
+the traditional cultivation of Kampot pepper, learn about
+local agriculture, and experience the unique flavors
+of one of Cambodia's most famous agricultural products.
+
+Day 1: Pepper Farm Experience
+Morning:
+- Travel to La Plantation.
+- Explore the beautiful pepper plantations.
+- Learn about the history of Kampot pepper.
+- Discover how pepper plants are cultivated.
+
+Afternoon:
+- Join a guided farm tour.
+- Learn about pepper harvesting and processing.
+- Experience different varieties of Kampot pepper.
+- Enjoy a pepper tasting experience.
+
+Evening:
+- Visit the farm shop.
+- Purchase local pepper products and souvenirs.
+- Take photographs of the countryside.
+- Return to Kampot town.
+
+Safety: Follow the farm's visitor instructions,
+wear comfortable shoes, stay on designated paths,
+and respect the agricultural environment.
+`
+},
+{
+    id: 77,
+    title: "Popokvil Waterfall",
+    location: "Kampot",
+    booked: "900+",
+    price: 100,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/popovill_waterfall.jpg",
+    review: "(1.1k reviews)",
+    score: "4.7",
+    description: `
+Popokvil Waterfall is a beautiful natural attraction
+located within Preah Monivong Bokor National Park
+in Kampot Province. Surrounded by green forests and
+mountain landscapes, the waterfall is a peaceful place
+to enjoy nature and fresh mountain air.
+
+Day 1: Waterfall and Nature Adventure
+Morning:
+- Travel to Bokor National Park.
+- Arrive at Popokvil Waterfall.
+- Explore the surrounding forest.
+- Enjoy the natural mountain scenery.
+
+Afternoon:
+- Walk around the waterfall area.
+- Take photographs of the flowing water.
+- Enjoy a picnic in designated areas.
+- Relax and appreciate the peaceful environment.
+
+Evening:
+- Enjoy the mountain atmosphere.
+- Explore nearby scenic viewpoints if conditions allow.
+- Return to Kampot town.
+
+Safety: Be careful on slippery rocks, avoid entering
+strong water currents, and follow park regulations.
+Check the weather before visiting.
+`
+},
+{
+    id: 78,
+    title: "Kampot Salt Fields",
+    location: "Kampot",
+    booked: "700+",
+    price: 60,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/salt_field.jpg",
+    review: "(780 reviews)",
+    score: "4.6",
+    description: `
+Kampot Salt Fields are an important agricultural
+attraction in Kampot Province, Cambodia. The fields
+are known for traditional salt production, large
+reflective surfaces, and beautiful countryside scenery.
+They offer visitors a chance to discover local
+livelihoods and traditional Cambodian salt farming.
+
+Day 1: Salt Field Exploration
+Morning:
+- Travel to the Kampot salt fields.
+- Explore the traditional salt production areas.
+- Learn about the local salt-making process.
+- Observe the salt harvesting activities.
+
+Afternoon:
+- Take photographs of the reflective salt fields.
+- Discover how seawater is used in salt production.
+- Learn about the importance of salt farming
+to local communities.
+- Explore the surrounding countryside.
+
+Evening:
+- Enjoy the peaceful rural atmosphere.
+- Watch the changing colors of the sunset.
+- Return to Kampot town.
+
+Safety: Respect workers and private working areas.
+Wear sun protection, bring drinking water, and visit
+during the salt production season for the best experience.
+`
+},
+{
+    id: 79,
+    title: "Phnom Chhngok Cave Temple",
+    location: "Kampot",
+    booked: "850+",
+    price: 75,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/phnom chhngok cave_temple.jpg",
+    review: "(950 reviews)",
+    score: "4.8",
+    description: `
+Phnom Chhngok Cave Temple is a unique historical
+and religious attraction in Kampot Province, Cambodia.
+Located inside a limestone cave, it features an ancient
+brick Hindu sanctuary, natural rock formations, and
+a sacred Shiva linga. It is an important place for
+discovering Cambodia's ancient history and culture.
+
+Day 1: Historical and Cultural Exploration
+Morning:
+- Travel to Phnom Chhngok Cave Temple.
+- Explore the surrounding limestone landscape.
+- Enter the cave with a local guide if available.
+- Discover the ancient brick temple.
+
+Afternoon:
+- Learn about the temple's historical background.
+- Observe the natural cave formations.
+- Explore the religious and cultural features.
+- Take photographs of the surrounding scenery.
+
+Evening:
+- Enjoy the peaceful countryside atmosphere.
+- Visit nearby local villages if time allows.
+- Return to Kampot town.
+
+Safety: Wear shoes with good grip, watch your
+steps inside the cave, respect religious sites,
+and avoid touching or damaging ancient structures.
+`
+},
+{
+    id: 80,
+    title: "Teuk Chhou Rapids",
+    location: "Kampot",
+    booked: "1.1k+",
+    price: 85,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/tuek chhou_rapids.jpg",
+    review: "(1.2k reviews)",
+    score: "4.7",
+    description: `
+Teuk Chhou Rapids is a popular riverside recreation
+destination located approximately 8–9 km north of
+Kampot town. It is famous for its flowing water,
+natural pools, rocky river channels, and green
+surroundings. It is a favorite destination for local
+families and visitors who enjoy outdoor activities.
+
+Day 1: Riverside Adventure
+Morning:
+- Travel to Teuk Chhou Rapids.
+- Explore the beautiful riverside area.
+- Enjoy the fresh air and natural scenery.
+- Find a suitable place to relax.
+
+Afternoon:
+- Enjoy a picnic beside the river.
+- Spend time with friends or family.
+- Explore the surrounding natural environment.
+- Enjoy swimming only in designated safe areas.
+
+Evening:
+- Relax beside the flowing river.
+- Take photographs of the beautiful scenery.
+- Clean up your picnic area.
+- Return to Kampot town.
+
+Safety: Check water conditions before swimming,
+avoid slippery rocks and strong currents, supervise
+children, and keep the riverside clean.
+`
+},
+{
+    id: 81,
+    title: "Kampot Old Town",
+    location: "Kampot",
+    booked: "1.3k+",
+    price: 65,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/kompot old_town.jpg",
+    review: "(1.4k reviews)",
+    score: "4.8",
+    description: `
+Kampot Old Town is a charming historical area in
+Kampot, Cambodia. It is well known for its French-colonial
+architecture, traditional shophouses, local markets,
+cafés, and peaceful streets. It offers visitors an
+opportunity to experience the town's history,
+architecture, and local culture.
+
+Day 1: Historical Town Exploration
+Morning:
+- Arrive in Kampot Old Town.
+- Walk through the historic streets.
+- Explore French-colonial architecture.
+- Visit local markets and traditional shops.
+
+Afternoon:
+- Enjoy Cambodian food at a local restaurant.
+- Visit interesting cafés and small shops.
+- Learn about Kampot's historical background.
+- Take photographs of the old buildings.
+
+Evening:
+- Walk toward the riverside.
+- Enjoy the sunset and peaceful atmosphere.
+- Have dinner at a local restaurant.
+
+Safety: Be careful when crossing roads, respect
+local residents, and keep personal belongings secure.
+`
+},
+
+// ==================== PREAH SIHANOUK ====================
+
+{
+    id: 83,
+    title: "Koh Rong Island",
+    location: "Preah Sihanouk",
+    booked: "340+",
+    price: 150,
+    duration: "3 Day",
+    image: "../../../assets/images/destinations/koh rong.jpg",
+    review: "(722 reviews)",
+    score: "4.7",
+    description: `
+Koh Rong Island off the coast of Preah Sihanouk is known for white sandy beaches, clear turquoise waters, tropical forest trails, and relaxed island evenings.
+
+Day 1: Boat Transfer and Beach Arrival
+Morning:
+- Depart from Sihanoukville pier by boat to Koh Rong Island.
+- Arrive at the beach and check in to your resort or bungalow.
+- Enjoy a relaxed walk along the shoreline.
+
+Afternoon:
+- Swim in designated areas and lounge on the beach.
+- Have lunch at a beachfront restaurant and rest from the sun.
+
+Evening:
+- Watch the sunset over the water and enjoy fresh seafood for dinner.
+- Take a calm evening stroll near your accommodation.
+
+Day 2: Island Exploration and Water Activities
+Morning:
+- Enjoy breakfast by the beach and take in the morning sea breeze.
+- Explore nearby coves, trails, or optional boat/snorkeling trips.
+
+Afternoon:
+- Have lunch and rest during the warmest hours of the day.
+- Relax by the water or read in the shade.
+
+Evening:
+- Enjoy dinner by the beach and unwind for the night.
+
+Day 3: Morning Leisure and Return Boat
+Morning:
+- Enjoy a final morning swim or beach walk and have breakfast.
+- Pack up and prepare for departure.
+
+Afternoon:
+- Board the return boat back to Sihanoukville pier.
+- Continue to your next destination.
+
+Evening:
+- Arrive at your onward stop for dinner and rest.
+
+Safety: Wear a life jacket on boats, swim only in safe designated zones, apply reef-safe sunscreen and stay hydrated, and follow local marine and weather advisories.
+`
+},
+{
+    id: 84,
+    title: "Koh Rong Sanloem",
+    location: "Preah Sihanouk",
+    booked: "1.8k+",
+    price: 140,
+    duration: "2 Day",
+    image: "../../../assets/images/destinations/koh rong saloen.jpg",
+    review: "(1.7k reviews)",
+    score: "4.9",
+    description: `
+Koh Rong Sanloem is a beautiful tropical island
+located near Sihanoukville, Cambodia. It is famous
+for its peaceful atmosphere, soft white sand, clear
+water, and beautiful coastal bays. The island is
+perfect for travelers looking for relaxation and
+natural scenery.
+
+Day 1: Tropical Island Experience
+Morning:
+- Travel to Sihanoukville and take a ferry to Koh Rong Sanloem.
+- Arrive at the island and check in.
+- Explore the beautiful beaches and coastal areas.
+- Enjoy the peaceful island atmosphere.
+
+Afternoon:
+- Swim in the clear water.
+- Relax on the soft sandy beach.
+- Take photographs of the tropical scenery.
+- Explore the nearby coastline.
+
+Evening:
+- Enjoy dinner at a beachfront restaurant.
+- Watch the sunset over the ocean.
+- Relax and enjoy the quiet island environment.
+
+Day 2: Nature and Relaxation
+Morning:
+- Enjoy breakfast with a sea view.
+- Explore nearby bays and beaches.
+- Enjoy optional snorkeling activities.
+
+Afternoon:
+- Relax by the beach.
+- Enjoy local food and refreshments.
+- Prepare for the ferry journey back.
+
+Safety: Check ferry schedules, follow local boat
+instructions, protect yourself from the sun,
+and avoid swimming in rough sea conditions.
+`
+},
+{
+    id: 85,
+    title: "Otres Beach",
+    location: "Preah Sihanouk",
+    booked: "1.6k+",
+    price: 70,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/otres_beach.jpg",
+    review: "(1.4k reviews)",
+    score: "4.7",
+    description: `
+Otres Beach is a popular coastal destination in
+Sihanoukville, Preah Sihanouk Province, Cambodia.
+It is known for its sandy shoreline, ocean views,
+relaxing atmosphere, and beautiful sunsets. It is
+a wonderful place for visitors who want to enjoy
+a peaceful beach day.
+
+Day 1: Beach Relaxation
+Morning:
+- Arrive at Otres Beach.
+- Walk along the beautiful sandy shoreline.
+- Enjoy the fresh sea breeze.
+- Relax and enjoy the ocean scenery.
+
+Afternoon:
+- Swim in designated safe areas.
+- Enjoy lunch at a nearby beach restaurant.
+- Take photographs of the coastline.
+- Spend time with friends or family.
+
+Evening:
+- Watch the beautiful sunset over the ocean.
+- Enjoy dinner near the beach.
+- Relax and enjoy the coastal atmosphere.
+
+Safety: Follow beach safety signs, avoid swimming
+during rough sea conditions, use sunscreen,
+and keep the beach clean.
+`
+},
+{
+    id: 86,
+    title: "Ream National Park",
+    location: "Preah Sihanouk",
+    booked: "950+",
+    price: 110,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/rean national_park.jpg",
+    review: "(1.2k reviews)",
+    score: "4.8",
+    description: `
+Ream National Park is a beautiful protected natural
+area located in Preah Sihanouk Province, Cambodia.
+It is famous for its mangrove forests, coastal
+ecosystems, wildlife, rivers, and natural beaches.
+The park offers visitors an opportunity to explore
+Cambodia's biodiversity and enjoy outdoor adventures.
+
+Day 1: Nature and Wildlife Exploration
+Morning:
+- Travel to Ream National Park.
+- Explore the beautiful natural surroundings.
+- Discover the mangrove forest ecosystem.
+- Enjoy birdwatching and observe local wildlife.
+
+Afternoon:
+- Take an optional guided boat trip.
+- Explore coastal scenery and nearby natural areas.
+- Learn about the importance of protecting wildlife.
+- Enjoy the peaceful environment.
+
+Evening:
+- Relax and enjoy the natural landscape.
+- Take photographs of the surrounding scenery.
+- Return to Sihanoukville.
+
+Safety: Follow park regulations, avoid disturbing
+wildlife, use a local guide for boat activities,
+and bring drinking water and insect repellent.
+`
+},
+{
+    id: 87,
+    title: "Kbal Chhay Waterfall",
+    location: "Preah Sihanouk",
+    booked: "1.1k+",
+    price: 85,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/kbal chhay waterfall.jpg",
+    review: "(1.3k reviews)",
+    score: "4.7",
+    description: `
+Kbal Chhay Waterfall is a natural attraction located
+near Sihanoukville, Preah Sihanouk Province, Cambodia.
+Surrounded by green forests and beautiful natural
+landscapes, it is a popular destination for visitors
+who enjoy nature, picnics, and outdoor relaxation.
+
+Day 1: Waterfall and Nature Adventure
+Morning:
+- Travel to Kbal Chhay Waterfall.
+- Explore the surrounding forest.
+- Enjoy the beautiful flowing water.
+- Discover the natural environment.
+
+Afternoon:
+- Find a suitable place for a picnic.
+- Enjoy time with friends or family.
+- Take photographs of the waterfall.
+- Relax and appreciate the natural scenery.
+
+Evening:
+- Enjoy the peaceful countryside atmosphere.
+- Clean up the picnic area.
+- Return to Sihanoukville.
+
+Safety: Be careful around slippery rocks, avoid
+swimming during strong water flow, check weather
+conditions, and keep the natural area clean.
+`
+},
+{
+    id: 88,
+    title: "Independence Beach",
+    location: "Preah Sihanouk",
+    booked: "1.3k+",
+    price: 65,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/independence beach.jpg",
+    review: "(1.1k reviews)",
+    score: "4.6",
+    description: `
+Independence Beach is a coastal attraction in
+Sihanoukville, Preah Sihanouk Province, Cambodia.
+It is known for its ocean views, sandy shoreline,
+and relaxing coastal environment. It is a suitable
+place for visitors who enjoy spending time by the sea.
+
+Day 1: Coastal Relaxation
+Morning:
+- Arrive at Independence Beach.
+- Enjoy a relaxing walk along the coastline.
+- Explore the beach surroundings.
+- Take photographs of the sea views.
+
+Afternoon:
+- Enjoy lunch at a nearby restaurant.
+- Relax with friends or family.
+- Enjoy the ocean breeze.
+- Explore nearby coastal areas.
+
+Evening:
+- Enjoy the beautiful coastal sunset.
+- Take memorable photographs.
+- Have dinner near the beach.
+- Return to your accommodation.
+
+Safety: Follow beach regulations, avoid swimming
+in unsafe areas, protect yourself from the sun,
+and keep personal belongings secure.
+`
+},
+{
+    id: 89,
+    title: "Ochheuteal Beach",
+    location: "Preah Sihanouk",
+    booked: "1.9k+",
+    price: 75,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/ochheuteal_beach.jpg",
+    review: "(1.6k reviews)",
+    score: "4.7",
+    description: `
+Ochheuteal Beach is one of the best-known urban
+beaches in Sihanoukville, Cambodia. It features
+a long sandy coastline, beautiful ocean views,
+restaurants, and places to relax. It is a popular
+destination for visitors who enjoy beach activities
+and local seafood.
+
+Day 1: Beach and Ocean Experience
+Morning:
+- Arrive at Ochheuteal Beach.
+- Walk along the sandy shoreline.
+- Enjoy the beautiful coastal scenery.
+- Relax and take photographs.
+
+Afternoon:
+- Enjoy swimming in designated safe areas.
+- Have lunch at a nearby restaurant.
+- Explore the surrounding beach area.
+- Spend time with friends and family.
+
+Evening:
+- Watch the sunset over the ocean.
+- Enjoy fresh seafood at a local restaurant.
+- Relax and enjoy the beach atmosphere.
+
+Safety: Check swimming conditions, follow
+lifeguard instructions where available, use
+sunscreen, and keep the beach clean.
+`
+},
+{
+    id: 90,
+    title: "Wat Leu",
+    location: "Preah Sihanouk",
+    booked: "800+",
+    price: 55,
+    duration: "1 Day",
+    image: "../../../assets/images/destinations/wat lue.jpg",
+    review: "(950 reviews)",
+    score: "4.8",
+    description: `
+Wat Leu is a Buddhist temple located on a hill
+in Sihanoukville, Preah Sihanouk Province, Cambodia.
+It is known for its traditional Khmer religious
+architecture, peaceful surroundings, and beautiful
+views of the city and surrounding coastline.
+It is an excellent place to explore Cambodian
+culture and religious traditions.
+
+Day 1: Cultural and Religious Exploration
+Morning:
+- Travel to Wat Leu.
+- Explore the temple grounds.
+- Appreciate traditional Khmer architecture.
+- Learn about Cambodian Buddhist traditions.
+
+Afternoon:
+- Explore the temple surroundings.
+- Enjoy the panoramic views of Sihanoukville.
+- Take photographs of the beautiful landscape.
+- Spend time enjoying the peaceful atmosphere.
+
+Evening:
+- Enjoy the city views from the hill.
+- Prepare for the journey back.
+- Explore nearby local restaurants if time allows.
+
+Safety: Dress respectfully when visiting the temple,
+remove shoes where required, avoid disturbing
+worshippers, and respect religious customs.
+`
+},
+];
+  
