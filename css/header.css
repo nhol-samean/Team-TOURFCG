@@ -100,7 +100,6 @@ body {
 }
 
 /* Profile Icon */
-/* Profile Icon */
 .profile-btn {
     width: 30px;
     height: 30px;
@@ -116,7 +115,7 @@ body {
 }
 
 .profile-btn:hover {
-    background-color: #005fa8;
+    background-color: #f88706;
 }
 
 #navProfilePic {
@@ -163,16 +162,6 @@ body {
 .profile-info p {
     padding: 12px;
     border-bottom: 1px solid #eee;
-}
-
-.back-btn {
-    display: inline-block;
-    background: #0879c9;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 30px;
-    margin-top: 20px;
 }
 
 #menu-toggle {
