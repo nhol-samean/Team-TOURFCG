@@ -1,6 +1,7 @@
 const box = document.getElementById("bookingBox");
 const data = JSON.parse(sessionStorage.getItem("booking") || "null");
-const user = sessionStorage.getItem("florynahh_user");
+const user = sessionStorage.getItem("tourfcg_user");
+const account = JSON.parse(localStorage.getItem("tourfcg_" + user) || "null");
 const tour = data && (data.list === "top" ? topTour : tours).find(t => t.id === data.tourId);
 
 if (!tour) {
@@ -23,7 +24,7 @@ if (!tour) {
             </select>
             <button type="submit">Confirm Booking</button>
         </form>`;
-    document.getElementById("name").value = user;
+    document.getElementById("name").value = account ? account.name : "";
 
     document.getElementById("confirmForm").addEventListener("submit", e => {
         e.preventDefault();
