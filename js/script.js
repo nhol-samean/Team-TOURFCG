@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", async () => {
 
     // LOAD NAVBAR PROFILE
     function loadNavbarProfile() {
@@ -30,28 +29,61 @@ document.addEventListener("DOMContentLoaded", () => {
                 "/components/pages/contact/profile.html";
 
             if (account.photo) {
-                navPic.onload = () => {
-                    navPic.hidden = false;
-                    profileIcon.style.display = "none";
-                };
+    navPic.onload = () => {
+        navPic.hidden = false;
+        profileIcon.style.display = "none";
+    };
 
-                navPic.onerror = () => {
-                    navPic.hidden = true;
-                    profileIcon.style.display = "block";
-                };
+    navPic.onerror = () => {
+        navPic.hidden = true;
+        profileIcon.style.display = "block";
+        console.error("Profile image failed to load");
+    };
 
-                navPic.src = account.photo;
-            }
+    navPic.src = account.photo;
+}
 
         } catch (error) {
             console.error("Profile error:", error);
         }
     }
+document.addEventListener("DOMContentLoaded", function () {
 
+    const email = sessionStorage.getItem("tourfcg_user");
+
+    const signInBtn = document.querySelector(".sign-in-btn");
+    const navPic = document.getElementById("navProfilePic");
+    const profileIcon = document.getElementById("profileIcon");
+
+    if (!email) return;
+
+    const savedAccount = localStorage.getItem("tourfcg_" + email);
+
+    if (!savedAccount) return;
+
+    const account = JSON.parse(savedAccount);
+
+    if (signInBtn) {
+        signInBtn.style.display = "none";
+    }
+
+    if (account.photo && navPic && profileIcon) {
+
+        navPic.onload = function () {
+            navPic.style.display = "block";
+            profileIcon.style.display = "none";
+        };
+
+        navPic.onerror = function () {
+            navPic.style.display = "none";
+            profileIcon.style.display = "inline-block";
+        };
+
+        navPic.src = account.photo;
+    }
+
+});
     // LOAD COMPONENTS
-=======
-document.addEventListener("DOMContentLoaded", async () => {
->>>>>>> de37fbdc5e4511574aa8bcbb2c09c1dd1229bfa8
     const components = document.querySelectorAll("[data-component]");
 
     await Promise.all(Array.from(components).map(async (element) => {
@@ -69,7 +101,6 @@ document.addEventListener("DOMContentLoaded", async () => {
                 link.href = href;
                 document.head.appendChild(link);
             }
-<<<<<<< HEAD
 
             const html = await response.text();
 
@@ -83,63 +114,69 @@ document.addEventListener("DOMContentLoaded", async () => {
             // Update profile after component loads
             loadNavbarProfile();
 
-=======
->>>>>>> de37fbdc5e4511574aa8bcbb2c09c1dd1229bfa8
         } catch (error) {
             console.error(error);
         }
     }));
 
-<<<<<<< HEAD
     });
+fetch("/components/header.html")
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById("header").innerHTML = data;
+    })
+    .catch(error => console.error("Header loading error:", error));
+fetch("/components/header.html")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Header not found");
+        }
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById("header").innerHTML = data;
 
-    // Also check if navbar already exists
-    loadNavbarProfile();
+        const currentPage = window.location.pathname
+            .split("/")
+            .pop()
+            .toLowerCase();
 
-});
-=======
-    // ដំណើរការក្រោយ Header ផ្ទុករួច
-    setupAccount();
-});
+        const links = document.querySelectorAll(".header li a");
 
-function setupAccount() {
-    const signInBtn = document.getElementById("signInBtn")
-        || document.querySelector(".sign-in-btn");
-    const profileLink = document.getElementById("profileLink");
-    const profileIcon = document.getElementById("profileIcon");
-    const navPic = document.getElementById("navProfilePic");
+        links.forEach(link => {
+            const linkPage = new URL(
+                link.href,
+                window.location.href
+            ).pathname.split("/").pop().toLowerCase();
 
-    const email = sessionStorage.getItem("tourfcg_user");
-    const account = email
-        ? JSON.parse(localStorage.getItem("tourfcg_" + email) || "null")
-        : null;
-
-    if (!account) return;
-
-    if (signInBtn) {
-        signInBtn.textContent = "Logout";
-        signInBtn.href = "#";
-        signInBtn.addEventListener("click", (e) => {
-            e.preventDefault();
-            sessionStorage.removeItem("tourfcg_user");
-            sessionStorage.removeItem("booking");
-            location.reload();
+            if (linkPage === currentPage) {
+                link.classList.add("active");
+            }
         });
-    }
+    })
+    .catch(error => console.error(error));
+    function setActiveLink(headerElement) {
 
-    if (!profileLink || !profileIcon || !navPic) return;
+    const currentPage = window.location.pathname
+        .replace(/\/+$/, "")
+        .toLowerCase();
 
-    profileLink.href = "/components/pages/contact/profile.html";
-    profileLink.title = account.name;
+    const links = headerElement.querySelectorAll(
+        ".head a, .mobile-menu a"
+    );
 
-    // រូបពី account ឬ "profilePic" ដែលសមាជិកក្រុមប្រើ
-    const photo = account.photo || localStorage.getItem("profilePic");
+    links.forEach(link => {
 
-    if (photo) {
-        navPic.src = photo;
-        navPic.hidden = false;
-        navPic.style.display = "block";
-        profileIcon.style.display = "none";
-    }
+        const linkPage = new URL(
+            link.getAttribute("href"),
+            window.location.href
+        ).pathname.replace(/\/+$/, "").toLowerCase();
+
+        link.classList.toggle(
+            "active",
+            linkPage === currentPage
+        );
+
+    });
 }
->>>>>>> de37fbdc5e4511574aa8bcbb2c09c1dd1229bfa8
+

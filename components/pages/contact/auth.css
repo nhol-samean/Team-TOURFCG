@@ -15,67 +15,97 @@ body {
 }
 
 .auth-container {
+    position: relative;
     display: flex;
     max-width: 1100px;
     min-height: 680px;
     margin: 50px auto;
-    background: white;
     border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 10px 40px #00000012;
+    background: transparent;
+    box-shadow: 0 10px 40px #00000030;
+    isolation: isolate;
+
+}
+
+/* Background image */
+.auth-container::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    background: url("pic1.jpg") center/cover no-repeat;
 }
 
 .auth-image {
     width: 45%;
-    background:
-        linear-gradient(#4c302833, #4c302855),
-        url("pic1.jpg")no-repeat;
-    background-size: cover;
-    background-position: center;
+    background: transparent;
     display: flex;
-    align-items: end;
+    align-items: center;
+    justify-content: center;
     padding: 45px;
     color: white;
+}
+
+.image-text{
+    position: absolute;
+    color:#f08b06;
+    z-index: 2;
+    top:30px;
 }
 
 .image-text h1 {
     font-family: Georgia, serif;
     font-size: 45px;
-    margin-bottom: 12px;
-
+    margin-bottom: 10px;
+    margin-top: 30px;
+    margin-left:50px ;
     text-shadow: 0 2px 5px #0000004d;
 }
 
 .image-text p {
     font-size: 15px;
     letter-spacing: 1px;
+    color:#fdfcfc;
+    margin-left:60px;
 }
 
 .auth-form {
     width: 55%;
     padding: 55px 65px;
-}
+   
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
 
+    border-left: 1px solid rgba(255,255,255,0.5);
+}
 .back {
     display: inline-block;
+    padding: 7px 20px;
+    background:blue;
     color:white;
-    background:rgb(8, 8, 167);
-    border-radius: 50px;
-    padding: 5px 15px;
+    border-radius: 30px;
     text-decoration: none;
-    margin-bottom: 45px;
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    margin-right:300px;
+}
+
+.back:hover {
+    background: #f08b06;
+    color: white;
+    transform: translateX(-1px);
 }
 
 .auth-form h2 {
     font-family: Georgia, serif;
     font-size: 34px;
     margin-bottom: 10px;
-    color: #0911ab;
+    color: blue;
 }
 
 .subtitle {
-    color: #999;
+    color: #484747;
     margin-bottom: 30px;
     font-size: 14px;
 }
@@ -96,7 +126,7 @@ body {
 }
 
 .auth-form input:focus {
-    border-color: #210a96;
+    border-color: blue;
 }
 
 .password-box {
@@ -114,7 +144,7 @@ body {
     transform: translateY(-50%);
     border: none;
     background: none;
-    color: #3f20dc;
+    color: blue;
     cursor: pointer;
 }
 
@@ -136,7 +166,7 @@ body {
 
 .form-options a,
 .switch a {
-    color: #1b078a;
+    color: blue;
     text-decoration: none;
 }
 
@@ -147,7 +177,7 @@ body {
 .auth-btn {
     width: 100%;
     padding: 15px;
-    background: #1f0456;
+    background: blue;
     border: none;
     border-radius: 7px;
     color: white;
@@ -158,13 +188,14 @@ body {
 }
 
 .auth-btn:hover {
-    background: #1e0257;
+    background: #f08b06;
 }
 
 .switch {
     text-align: center;
     margin-top: 25px;
     font-size: 13px;
+
 }
 
 .footer-text {
@@ -205,17 +236,20 @@ body {
 
 .upload-btn {
     display: inline-block;
-    color: rgb(12, 12, 12);
+    color: rgb(255, 253, 253);
     padding: 10px 18px;
     border-radius: 20px;
     cursor: pointer;
     font-size: 13px;
     text-decoration: none;
-    background: #c2cadc;
+    background: blue;
+}
+.upload-btn:hover {
+    background-color: #f08b06;
 }
 
 .profile-upload p {
-    color: #040404;
+    color:blue ;
     font-size: 12px;
     margin-top: 8px;
 }
@@ -224,7 +258,7 @@ body {
     align-items: center;
     gap: 10px;
     padding: 10px 20px;
-    background: #0879c9;
+    background: blue;
     color: white;
     text-decoration: none;
     border-radius: 50px;
@@ -233,7 +267,7 @@ body {
 }
 
 .account-box:hover {
-    background: #005fa8;
+    background: blue;
 }
 
 .account-box img {
