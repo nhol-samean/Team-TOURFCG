@@ -63,7 +63,10 @@ body {
 
 .back {
     display: inline-block;
-    color: #5149df;
+    color: #f8f8fa;
+    background: rgb(7, 7, 105);
+    border-radius: 50px;
+    padding: 8px 20px;
     text-decoration: none;
     margin-bottom: 45px;
     font-size: 14px;
