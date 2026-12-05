@@ -1,0 +1,118 @@
+.invoice { 
+    color: #172033; 
+}
+.inv-head { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 12px; 
+    flex-wrap: wrap; 
+    border-bottom: 2px solid #2b85ff; 
+    padding-bottom: 12px; 
+}
+.inv-head h2, .inv-head p { 
+    margin: 4px 0; 
+}
+.status { 
+    padding: 8px 18px; 
+    border-radius: 30px; 
+    font-weight: bold; 
+}
+.status.pending { 
+    background: #fff3cd; 
+    color: #8a6100; 
+}
+.status.cancelled { 
+    background: #fde2e2; 
+    color: #a61b1b; 
+}
+.invoice table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin: 14px 0; 
+}
+.invoice th, .invoice td { 
+    padding: 12px 6px; 
+    border-bottom: 1px solid #e5e9f0; 
+    text-align: left; 
+    overflow-wrap: anywhere; 
+}
+.invoice td { 
+    text-align: right; 
+}
+.invoice .total { 
+    font-size: 1.3em; 
+}
+#bookingBox .invoice { 
+    display: block; 
+}
+#bookingBox:has(.invoice) { 
+    max-width: 760px; 
+}
+.actions { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 14px; 
+    align-items: center; 
+}
+.invoice .danger, .invoice .cancel-btn { 
+    background: #d93636; 
+    color: #fff; 
+    border: 0; 
+    border-radius: 30px; 
+    padding: 12px 20px; 
+    cursor: pointer; 
+}
+.history-item { 
+    padding: 18px 0 26px; 
+}
+@media print { 
+    .actions, .note, nav, .cancel-btn { 
+        display: none !important; 
+    } 
+}
+#bookingHistory .history-item {
+    border: 1px solid #e5e9f0;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    padding: 0;
+}
+#bookingHistory summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    cursor: pointer;
+    list-style: none;
+}
+#bookingHistory summary::-webkit-details-marker { 
+    display: none; 
+}
+#bookingHistory summary::after { 
+    content: "▼"; 
+    font-size: 12px; 
+    color: #888; 
+}
+#bookingHistory details[open] summary::after { 
+    content: "▲"; 
+}
+#bookingHistory .h-info { 
+    flex: 1; 
+    display: grid; 
+    gap: 4px; 
+}
+#bookingHistory .h-info small { 
+    color: #777; 
+}
+#bookingHistory .status { 
+    padding: 5px 12px; 
+    font-size: 13px; 
+}
+#bookingHistory details .invoice { 
+    padding: 16px; 
+    border-top: 1px solid #e5e9f0; 
+}
+#bookingHistory .invoice th, #bookingHistory .invoice td { 
+    padding: 8px 4px; 
+}

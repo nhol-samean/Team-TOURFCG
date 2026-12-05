@@ -1,22 +1,33 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us</title>
     <link rel="stylesheet" href="contact1.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        [data-component="Header"] {
+            min-height: 80px;
+        }
+
+        @view-transition {
+            navigation: auto;
+        }
+    </style>
 </head>
+
 <body>
     <div data-component="Header"></div>
-    <!-- Main Contact Section -->
     <main>
         <h2 class="page-title">Contact Information</h2>
 
         <section class="contact-container">
 
-            <!-- Contact Form -->
             <div class="contact-form">
                 <h3>Sent us a message</h3>
 
@@ -26,31 +37,27 @@
                     Feel free to contact us.
                 </p>
 
-                <form>
+                <form id="contactForm">
                     <label for="name">Name:</label>
-                    <input type="text" id="name"
-                        placeholder="Enter your name..." required>
+                    <input type="text" id="name" placeholder="Enter your name..." maxlength="80" required>
 
                     <label for="email">Email:</label>
-                    <input type="email" id="email"
-                        placeholder="Enter your email..." required>
+                    <input type="email" id="email" placeholder="Enter your email..." maxlength="100" required>
 
                     <label for="message">Message:</label>
-                    <textarea id="message"
-                        placeholder="Enter your message..."
-                        required></textarea>
+                    <textarea id="message" placeholder="Enter your message..." maxlength="700" required></textarea>
 
                     <button type="submit">Send Message</button>
+                    <p id="formStatus" role="status"></p>
                 </form>
             </div>
 
-            <!-- Contact Information -->
             <div class="contact-info">
                 <h4>We are always here for you!</h4>
 
                 <div class="info-box">
                     <p>Phone Number</p>
-                    <span><a href="tel:+85595987228">+855 95 987 228</a></span>
+                    <span><a href="tel:+855967888226">+855 96 7888 226</a></span>
                 </div>
 
                 <div class="info-box">
@@ -62,8 +69,8 @@
                     <p>Locations</p>
                     <span><a href="https://maps.google.com/maps?q=Phnom+Penh" target="_blank">Phnom Penh</a></span>
                 </div>
-                 <!-- Social Media -->
-                 <div class="social-media">
+                <!-- Social Media -->
+                <div class="social-media">
                     <h5>Stay updated with our latest news:</h5>
                     <div class="social-links">
                         <a href="https://www.facebook.com/tourtgc" target="_blank" class="social-btn">
@@ -76,24 +83,25 @@
                             <i class="fa-brands fa-tiktok"></i>
                         </a>
                     </div>
-                 </div>
+                </div>
             </div>
 
             <!-- Google Map -->
             <div class="map">
                 <iframe
                     src="https://maps.google.com/maps?q=Royal%20University%20of%20Phnom%20Penh&t=&z=14&ie=UTF8&iwloc=&output=embed"
-                    loading="lazy"
-                    allowfullscreen>
+                    loading="lazy" allowfullscreen>
                 </iframe>
             </div>
 
         </section>
     </main>
-     <div data-component="Review"></div>
     <div data-component="Footer"></div>
     <script src="/js/script.js"></script>
     <script src="/js/reviewData.js"></script>
     <script src="/js/review.js"></script>
+    <script src="/js/bookingStore.js"></script>
+    <script src="./contact.js"></script>
 </body>
+
 </html>

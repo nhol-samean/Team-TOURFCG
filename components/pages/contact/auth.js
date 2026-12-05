@@ -1,4 +1,4 @@
-// SHOW / HIDE PASSWORD
+
 function togglePassword(id, button) {
     const input = document.getElementById(id);
 
@@ -10,7 +10,6 @@ function togglePassword(id, button) {
         button.textContent = "Show";
     }
 }
-
 
 // REGISTRATION
 const registerForm = document.getElementById("registerForm");

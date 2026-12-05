@@ -202,6 +202,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="/css/tourDetail/invoice.css">
 </head>
 
 <body>
@@ -215,7 +216,7 @@
 
     <h1 style="margin:25px 0;">My Account</h1>
 
-    <!-- PERSONAL INFORMATION -->
+     <!-- PERSONAL INFORMATION  -->
 
     <div class="account-card">
 
@@ -296,9 +297,7 @@
             Booking History
         </h2>
 
-        <div id="bookingList">
-            <p class="empty">You haven't made any bookings yet.</p>
-        </div>
+        <div id="bookingHistory"></div>
 
     </div>
 
@@ -390,8 +389,6 @@
         alert("Profile updated successfully!");
     });
     
-
-    // CANCEL EDIT
     document.getElementById("cancelBtn").onclick = function() {
         loadProfile();
         finishEditing();
@@ -407,7 +404,6 @@
         document.getElementById("cancelBtn").hidden = true;
     }
 
-    // CHANGE PROFILE PHOTO
     document.getElementById("changePhoto")
     .addEventListener("change", function() {
 
@@ -433,59 +429,15 @@
         reader.readAsDataURL(file);
     });
 
-    // BOOKING HISTORY
-    function loadBookings() {
-
-        const allBookings = JSON.parse(
-            localStorage.getItem("tourfcg_bookings") || "{}"
-        );
-
-        const bookings = allBookings[currentEmail] || [];
-
-        const list = document.getElementById("bookingList");
-        list.replaceChildren();
-
-        if (bookings.length === 0) {
-            const empty = document.createElement("p");
-            empty.className = "empty";
-            empty.textContent = "You haven't made any bookings yet.";
-            list.appendChild(empty);
-            return;
-        }
-
-        bookings.forEach(booking => {
-
-            const card = document.createElement("div");
-            card.className = "booking-item";
-
-            const title = document.createElement("h3");
-            title.textContent = booking.destination;
-
-            const date = document.createElement("p");
-            date.textContent = "Travel Date: " + booking.date;
-
-            const people = document.createElement("p");
-            people.textContent = "People: " + booking.people;
-
-            const price = document.createElement("p");
-            price.textContent = "Total: $" + booking.price;
-
-            const status = document.createElement("p");
-            status.textContent = "Status: " + booking.status;
-
-            card.append(title, date, people, price, status);
-            list.appendChild(card);
-        });
-    }
-
-    // LOGOUT
     function logout() {
         sessionStorage.removeItem("tourfcg_user");
         window.location.href = "login.html";
     }
     loadProfile();
-    loadBookings();
 </script>
+
+<script src="/js/bookingStore.js"></script>
+<script src="/js/history.js"></script>
 
 </body>
 </html>
