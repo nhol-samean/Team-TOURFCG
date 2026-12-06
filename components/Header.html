@@ -4,40 +4,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Header</title>
   <link rel="stylesheet" href="/css/header.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="logo">
-            <img src="/assets/images/logo/logo.png" alt="">
-            <span>TOURFCG</span>
-        </div>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="/assets/images/logo/logo.png" alt="TOURFCG logo" width="48" height="48">
+      <span>TOURFCG</span>
+    </div>
 
-        <ul class="head">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Tours</a></li>
-            <li><a href="#">Tours Detail</a></li>
-            <li><a href="/components/pages/about/About.html">About</a></li>
-            <li><a href="/components/pages/contact/contact1.html">Contact</a></li>
-        </ul>
+    <ul class="head">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/components/pages/tours/tour.html">Tours</a></li>
+      <li><a href="/components/pages/toursDetail/TourDetail.html?id=19&list=all">Tours Detail</a></li>
+      <li><a href="/components/pages/about/About.html">About</a></li>
+      <li><a href="/components/pages/contact/contact1.html">Contact</a></li>
+    </ul>
 
-        <div class="button">
-            <a href="/components/pages/contact/login.html" class="login">Register</a>
-            <a href="/components/pages/contact/register.html" class="register">Booking Now</a>
-        </div>
+       <div class="account-area">
+    <a href="/components/pages/contact/login.html"
+       class="sign-in-btn">Sign In</a>
+
+    <a href="/components/pages/contact/profile.html"
+       class="profile-icon" id="profileLink">
+
+        <i class="fa-solid fa-user" id="profileIcon"></i>
+
+        <img id="navProfilePic"
+             src=""
+             alt="Profile Picture" hidden>
+    </a>
+</div>
         <input type="checkbox" id="menu-toggle">
         <label for="menu-toggle" class="menu-icon">☰</label>
         <div class="mobile-menu">
-            <a href="#">Home</a>
-            <a href="#">Tours</a>
-            <a href="#">Tours Detail</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-        </div>
-    </header>
+          <a href="/index.html">Home</a>
+          <a href="/components/pages/tours/tour.html">Tours</a>
+          <a href="/components/pages/toursDetail/TourDetail.html?id=19&list=all">Tours Detail</a>
+          <a href="/components/pages/about/About.html">About</a>
+          <a href="/components/pages/contact/contact1.html">Contact</a>
+  </div>
     </nav>
+    <script src="/js/script.js"></script>  
 </body>
 
 </html>

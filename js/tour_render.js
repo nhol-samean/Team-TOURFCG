@@ -12,7 +12,7 @@ const locationFilter = document.getElementById("locationFilter");
 const noTourFound = document.getElementById("noTourFound");
 
 const TOP_LIMIT = 6;
-const TOUR_LIMIT = 18;
+const TOUR_LIMIT = 15;
 
 let showAllTopTours = false;
 const defaultImage ="https://placehold.co/600x400?text=Tour+Destination";
@@ -52,7 +52,7 @@ function createTourCard(tour, isTop = false) {
     const image = tour.image || defaultImage;
 
     return `
-        <div class="top-card">
+        <div class="top-card" data-id="${tour.id}" data-list="${isTop ? "top" : "all"}" style="cursor:pointer">
             <div class="card-img">
                 <img src="${image}" alt="${tour.title}" loading="lazy" onerror="this.src='${defaultImage}'"> ${isTop && tour.rank_btn? `<span class="rank-btn">${tour.rank_btn}</span>`: ""}
             </div>
@@ -60,7 +60,7 @@ function createTourCard(tour, isTop = false) {
                 <div class="card-head-row">
                     <h2 class="title">${tour.title}</h2>
                 </div>
-                <div class="rating"
+                <div class="rating">
                     <div class="star-rating"> ${generateStars(tour.score)}</div>
                     <span class="score">${tour.score}</span>
                     <span class="review">${tour.review || "(No reviews)"}</span>
@@ -89,24 +89,35 @@ function createTourCard(tour, isTop = false) {
 }
 
 function renderTopTour() {
-    let displayTours;
-    if (showAllTopTours) {
-        displayTours = topTour;
 
+    const searchValue = searchTour.value.trim().toLowerCase();
+
+    const filteredTours = topTour.filter(tour =>
+        tour.title.toLowerCase().includes(searchValue)
+    );
+
+    let displayTours;
+
+    if (searchValue !== "") {
+        displayTours = filteredTours;
+    } else if (showAllTopTours) {
+        displayTours = topTour;
     } else {
         displayTours = topTour.slice(0, TOP_LIMIT);
     }
 
-
     topTourContainer.innerHTML = displayTours
         .map(tour => createTourCard(tour, true))
         .join("");
-    if (showAllTopTours) {
-        topViewMore.innerHTML = "View less &uarr;";
-    } else {
-        topViewMore.innerHTML = "View more &rarr;";
-    }
 
+    if (searchValue !== "") {
+        topViewMore.style.display = "none";
+    } else {
+        topViewMore.style.display = "inline-block";
+        topViewMore.innerHTML = showAllTopTours
+            ? "View less &uarr;"
+            : "View more &rarr;";
+    }
 }
 
 topViewMore.addEventListener("click", function(event) {
@@ -116,31 +127,42 @@ topViewMore.addEventListener("click", function(event) {
 
 });
 
-function renderLocationOptions() {
-    const locations = [...new Set(
-        tours.map(tour => tour.location)
-    )];
-    locationFilter.innerHTML = `<option value="">All Locations</option>${locations.map(location => `<option value="${location}">${location}</option>`).join("")}`;
+// function renderLocationOptions() {
+//     const locations = [...new Set(
+//         tours.map(tour => tour.location)
+//     )];
+//     locationFilter.innerHTML = `<option value="">All Locations</option>${locations.map(location => `<option value="${location}">${location}</option>`).join("")}`;
 
-}
-
+// }
 function renderTours() {
 
-    const searchValue = searchTour.value
-        .trim()
-        .toLowerCase();
+    const searchValue = searchTour.value.trim().toLowerCase();
 
     const selectedLocation = locationFilter.value;
+
     const filteredTours = tours.filter(tour => {
-        const matchSearch =tour.title.toLowerCase().includes(searchValue) ||tour.location.toLowerCase().includes(searchValue);
-        const matchLocation =selectedLocation === "" ||tour.location === selectedLocation;
+
+        const matchSearch = tour.title.toLowerCase().includes(searchValue);
+
+        const matchLocation =
+            selectedLocation === "" ||
+            tour.location === selectedLocation ||
+            tour.location.endsWith(", " + selectedLocation);
+
         return matchSearch && matchLocation;
 
     });
 
-    const isFiltering =searchValue !== "" || selectedLocation !== "";
-    const displayTours = isFiltering? filteredTours: filteredTours.slice(0, TOUR_LIMIT);
-    tourContainer.innerHTML = displayTours.map(tour => createTourCard(tour)).join("");
+    const isFiltering = searchValue !== "" || selectedLocation !== "";
+
+    const displayTours = isFiltering
+        ? filteredTours
+        : filteredTours.slice(0, TOUR_LIMIT);
+
+    tourContainer.innerHTML = displayTours
+        .map(tour => createTourCard(tour))
+        .join("");
+
     if (displayTours.length === 0) {
         noTourFound.style.display = "block";
     } else {
@@ -148,18 +170,25 @@ function renderTours() {
     }
 
 }
+
 searchTour.addEventListener("input", function() {
+    renderTopTour();
     renderTours();
 });
-
 locationFilter.addEventListener("change", function() {
 
     renderTours();
 
 });
+document.addEventListener("click", function(e) {
+    const card = e.target.closest(".top-card");
+    if (!card) return;
+
+    location.href = `/components/pages/toursDetail/Tourdetail.html?id=${card.dataset.id}&list=${card.dataset.list}`;
+});
 
 renderTopTour();
 
-renderLocationOptions();
+
 
 renderTours();

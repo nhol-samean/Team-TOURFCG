@@ -1,0 +1,90 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+body { 
+    margin: 0; 
+    color: #172033; 
+    background: #f7f9fc; }
+a { 
+    color: #2b85ff; 
+    text-decoration: none; 
+}
+.top-nav { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 18px 6%; 
+    background: #fff; 
+    box-shadow: 0 2px 8px #0001; }
+.brand { 
+    color: #b8900f; 
+    font-weight: bold; 
+}
+input, select { 
+    width: 100%; 
+    padding: 12px; 
+    border: 1px solid #ccd3df; 
+    border-radius: 8px; 
+    font: inherit; 
+}
+button { 
+    padding: 13px; 
+    border: 0; 
+    border-radius: 30px; 
+    background: #2b85ff; 
+    color: #fff; 
+    font: inherit; 
+    cursor: pointer; 
+}
+.detail-hero { 
+    min-height: 420px; 
+    margin: 24px 6%; 
+    padding: 36px; 
+    border-radius: 16px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: flex-end; 
+    color: #fff; 
+    background: #345 center / cover; 
+    text-shadow: 0 2px 8px #000; 
+}
+.detail-hero h1 { 
+    margin: 0; 
+    font-size: clamp(28px, 5vw, 52px); 
+}
+.detail-layout { 
+    display: grid; 
+    grid-template-columns: 2fr 1fr; 
+    gap: 28px; 
+    padding: 0 6% 40px; 
+}
+.about, .book-box { 
+    padding: 24px; 
+    border-radius: 14px; 
+    background: #fff; 
+    box-shadow: 0 4px 18px #0001; 
+}
+.desc { 
+    white-space: pre-line; 
+    line-height: 1.8; 
+}
+.book-box { 
+    align-self: start; 
+    position: sticky; 
+    top: 20px; 
+    display: grid; 
+    gap: 14px; 
+}
+.book-box h3, .book-box p { 
+    margin: 0; 
+}
+.empty { 
+    text-align: center; 
+    padding: 60px 20px; 
+}
+@media (max-width: 768px) { 
+    .detail-layout { grid-template-columns: 1fr; } 
+    .book-box { position: static; } 
+    .detail-hero { min-height: 300px; padding: 22px; } 
+}

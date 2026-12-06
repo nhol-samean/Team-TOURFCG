@@ -54,6 +54,10 @@ body {
 .head li a:hover {
     color: #fc9802;
 }
+.head li a.active{
+    color:#fc9802 !important;
+    font-weight:bold;
+}
 
 .button {
     display: flex;
@@ -76,6 +80,57 @@ body {
 .button a:hover {
     background: white;
     color: #0D0264;
+}
+.account-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Sign In Button */
+.sign-in-btn {
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 7px 15px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sign-in-btn:hover {
+    background-color: #f08b06;
+    transform: translateY(1px);
+}
+
+/* Profile Icon */
+.profile-icon {
+    width: 35px;
+    height: 35px;
+    background-color:blue;
+    color:white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 22px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.profile-icon:hover {
+    background-color: #f88706;
+    transform: translateY(1px);
+}
+
+#navProfilePic {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
 }
 
 
@@ -115,6 +170,13 @@ body {
 .mobile-menu a:hover {
     background: #f1f1f1;
     color: #fc9802;
+}
+.mobile-menu a.active{
+    color:#fc9802 !important;
+    background: #f1f1f1;
+    font-weight: bold;
+
+
 }
 
 #menu-toggle:checked ~ .mobile-menu {
@@ -188,5 +250,11 @@ body {
         top: 58px;
         right: 12px;
         width: 150px;
+    }
+    /* Active page color */
+    .navbar a.active,
+    .mobile-menu a.active {
+        color: #ed8a09 !important;
+        font-weight: bold;
     }
 }
