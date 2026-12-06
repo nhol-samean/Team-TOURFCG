@@ -10,7 +10,7 @@
 </head>
 
 <body>
-    <div data-compo=""></div>
+    <div data-component="Header"></div>
     <!-- Hero -->
     <section class="hero">
         <img src="/assets/images/cardhome/hero.png" alt="cambodia" class="hero-bg">
@@ -96,53 +96,53 @@
                     charming towns.
                 </p>
             </div>
-            <div class="destinations-grid">
+            <div class="destinations-grid" data-location="Phnom Penh">
                 <div class="destination-card">
                     <span class="destination-title">Phnom Penh</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_4phwZqO2qJ0lELg37k1MT_0CaNpd7H1MFFTMOoZWLw&s=10"
                         alt="Phnom Penh">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Koh Kong">
                     <span class="destination-title">Koh Kong</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjHNhk1RVz5YrMp4-8y-fjWpzV7qzdjMZJyZSoacTYlg&s=10"
                         alt="Koh Kong">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Kep">
                     <span class="destination-title">Kep</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuHYHvq1brRI3_GHz-reSWgPtesdCVTfTmEF0Olg_xsg&s=10"
                         alt="Kep">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Siem Reap">
                     <span class="destination-title">Siem Reap</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKsz-iyPya2UkasS1BAi_Mx7uHd2dP1r5cjo6NcI8FMw&s=10"
                         alt="Siem Reap">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Ratanakiri">
                     <span class="destination-title">Ratanakiri</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5es67ZOTBYVhS2vDibl6eaU9T5kHg6IroVxhQFSdepQ&s=10"
                         alt="Ratanakiri">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Battambang">
                     <span class="destination-title">Battambang</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmVQ9U8sNib1d28e8axJ0jkYegtGt13iR5bxgQmwaF9w&s=10"
                         alt="Battambang">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Kampot">
                     <span class="destination-title">Kampot</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsjWBUttrA3vHqg4c8370HXGfUd-Z8Yt7Sl6USAfCbvQ&s=10"
                         alt="Kampot">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Mondulkiri">
                     <span class="destination-title">Mondulkiri</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzmNNMci5OavLUWlvSdedyj08zqkfw9y96mCuBjti58A&s=10"
                         alt="Mondulkiri">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Preah Sihanouk">
                     <span class="destination-title">Preah Sihanouk</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiaercgZ-2ZchIAIpNTERTUsharBb_1gDjycoHVRJKzg&s=10"
                         alt="Preah Sihanouk">
                 </div>
-                <div class="destination-card">
+                <div class="destination-card" data-location="Kampong Speu">
                     <span class="destination-title">Kampong Speu</span>
                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR93t67N5QJ7GMEzWp78ez-nC5YXqdRGg-RRK5cRSEmw&s=10"
                         alt="Kampong Speu">
@@ -157,9 +157,9 @@
                 <span> - TOP ATTRACTIONS</span>
             </div>
 
-            <h2>Discover the Best Places in Koh Kong</h2>
+            <h2 id="attractions-title">Discover the Best Places</h2>
         </div>
-        <div class="attractions-grid">
+        <div class="attractions-grid" id="attractions-grid"​​​>
 
             <div class="attraction-card">
                 <img src="/assets/images/destinations/kep_national_park.png" alt="Kep National Park">
@@ -291,6 +291,9 @@
             </section>
         </main>
     </div>
+     <div data-component="Footer"></div>
+    <script src="/js/script.js"></script>
+    
 </body>
 
 </html>

@@ -1903,4 +1903,5 @@ Safety: Follow resort regulations, supervise children during outdoor activities,
 `
   }
 ];
+export default tours;
     
