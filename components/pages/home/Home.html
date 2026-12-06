@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>HOME</title>
     <link rel="stylesheet" href="/css/home/home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/loader.css">
+    <script src="/js/loader.js"></script>
 </head>
 
 <body>
@@ -37,28 +39,6 @@
                     <option>Koh Kong</option>
                     <option>Kep</option>
                     <option>Ratanakiri</option>
-                </select>
-            </div>
-            <div class="divider"></div>
-            <div class="search-item">
-                <i class="fa-regular fa-calendar icon-left date-icon"></i>
-                <select name="date" class="custom-select">
-                    <option value="" disabled selected>Travel Date</option>
-                    <option value="today">Today</option>
-                    <option value="tomorrow">Tomorrow</option>
-                    <option value="this-weekend">This Weekend</option>
-                    <option value="pick-date">Select Custom Date</option>
-                </select>
-            </div>
-            <div class="divider"></div>
-            <div class="search-item">
-                <i class="fa-solid fa-user-group icon-left guest-icon"></i>
-                <select name="guests" class="custom-select">
-                    <option value="" disabled selected>Guest</option>
-                    <option value="1">1 Guest</option>
-                    <option value="2">2 Guests</option>
-                    <option value="3">3-5 Guests</option>
-                    <option value="6">6+ Guests</option>
                 </select>
             </div>
 
@@ -149,25 +129,25 @@
             </div>
         </div>
     </div>
-   <!-- Top attraction -->
+    <!-- Top attraction -->
 
-<section class="attractions">
-    <div class="section-header">
+    <section class="attractions">
+        <div class="section-header">
 
-        <div class="breadcrumb">
-            <a href="#" id="selected-destination">Phnom Penh</a>
-            <span> - TOP ATTRACTIONS</span>
+            <div class="breadcrumb">
+                <a href="#" id="selected-destination">Phnom Penh</a>
+                <span> - TOP ATTRACTIONS</span>
+            </div>
+
+            <h2 id="attractions-title">
+                Discover the Best Places in Phnom Penh
+            </h2>
+
+            <div class="attractions-grid" id="attractions-grid">
+            </div>
+
         </div>
-
-        <h2 id="attractions-title">
-            Discover the Best Places in Phnom Penh
-        </h2>
-
-        <div class="attractions-grid" id="attractions-grid">
-        </div>
-
-    </div>
-</section>
+    </section>
     <!-- /Culture -->
     <div class="culture">
         <main class="travel-info">
@@ -252,9 +232,8 @@
     </div>
     <div data-component="Footer"></div>
     <script src="/js/script.js"></script>
-   <script type="module" src="/js/home.js"></script>
-   <script src="/js/tourData.js"></script>
-
+    <script src="/js/tourData.js"></script>
+    <script src="/js/home.js"></script>
 </body>
 
 </html>

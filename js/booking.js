@@ -38,7 +38,7 @@ if (!tour) {
             <p>${escapeHtml(tour.title)}<br>Date: ${escapeHtml(data.date)}<br>Guests: ${Number(data.guests)}<br><b>Total: $${total}</b></p>
             <input id="name" placeholder="Full name" required>
             <input id="phone" type="tel" placeholder="Phone number" required>
-            <select id="payment"><option>Pay on arrival</option><option>KHQR (Demo)</option></select>
+            <select id="payment"><option>Pay on arrival</option><option>KHQR</option></select>
             <button type="submit">Confirm Booking</button>
         </form>`;
     document.getElementById("name").value = account?.name || "";

@@ -74,7 +74,7 @@ html {
     padding: 9px 17px;
     border-radius: 30px;
     color: white;
-    background: #0877ed;
+    background: #0879c9;
     text-decoration: none;
     font-size: 16px;
     font-weight: 600;
@@ -82,7 +82,7 @@ html {
 }
 
 .primary-button:hover {
-    background: #005fc5;
+    background: #f08b06;
     transform: translateY(-2px);
 }
 
@@ -117,6 +117,7 @@ html {
 .h-text span {
     font-size: 26px;
     font-weight: 600;
+    color: #2563eb;
 }
 
 .star {

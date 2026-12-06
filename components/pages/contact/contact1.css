@@ -16,6 +16,7 @@ body {
     text-align: center;
     font-size: 25px;
     margin: 35px 0 30px;
+    color: #2563eb;
 }
 
 /* Contact Container */
@@ -86,7 +87,7 @@ body {
     padding: 10px 18px;
     border: none;
     border-radius: 20px;
-    background:#b6e5ff;
+    background:#b6d7ff;
     color: #111;
     font-weight: bold;
     font-size: 16px;
@@ -94,7 +95,7 @@ body {
 }
 
 .contact-form button:hover {
-    background: blue;
+    background: #f08b06;
     color: white;
 }
 

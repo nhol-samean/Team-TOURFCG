@@ -89,7 +89,7 @@ body {
 
 /* Sign In Button */
 .sign-in-btn {
-    background-color: blue;
+    background-color: #2563eb;
     color: white;
     text-decoration: none;
     padding: 7px 15px;
@@ -108,7 +108,7 @@ body {
 .profile-icon {
     width: 35px;
     height: 35px;
-    background-color:blue;
+    background-color:#2563eb;
     color:white;
     border-radius: 50%;
     display: flex;

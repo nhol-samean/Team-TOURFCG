@@ -4,7 +4,6 @@
   padding: 0;
 }
 body {
-  font-family: Arial, Helvetica, sans-serif;
   color: #20252b;
   background: white;
 }
@@ -27,6 +26,7 @@ body {
   color: white;
   max-width: 600px;
   padding: 30px;
+  padding-left: 120px;
 }
 
 .hero-content p {
@@ -50,12 +50,12 @@ body {
 }
 
 span {
-  color: rgb(232, 190, 24);
+  color: #f08b06;
 }
 .search-box {
   position: absolute;
-  top: 30%;
-  left: 390px;
+  top: 33%;
+  left: 220px;
   transform: translateX(-50%);
   z-index: 10;
   display: flex;
@@ -100,7 +100,7 @@ span {
 .loc-icon,
 .date-icon,
 .guest-icon {
-  color: #3b82f6;
+  color: #1f1790;
 }
 .list-card {
   display: flex;
@@ -181,7 +181,7 @@ span {
 
 .section-subtitle {
   color: #2563eb;
-  font-size: 0.95rem;
+  font-size: 25px;
   font-weight: 600;
   margin-bottom: 8px;
   text-transform: uppercase;
@@ -189,7 +189,7 @@ span {
 }
 
 .section-title {
-  font-size: 2rem;
+  font-size: 25px;
   font-weight: 700;
   color: #111827;
   margin-bottom: 0;
@@ -197,7 +197,7 @@ span {
 
 .section-description {
   color: #4b5563;
-  font-size: 1rem;
+  font-size: 16px;
   max-width: 600px;
   line-height: 1.5;
   margin: 0;
@@ -261,23 +261,26 @@ span {
 }
 
 .breadcrumb {
-    font-size: 11px;
+    font-size: 25px;
     margin-bottom: 2px;
+    font-weight: 600;
 }
 
 .breadcrumb a {
-    color: #1685d5;
+    color: #2563eb;
     text-decoration: none;
-    font-size: 20px;
+    font-size: 25px;
+    font-weight: 600;
 }
 
 .breadcrumb span {
-    color: #1685d5;
-    font-size: 20px;
+    color: #2563eb;
+    font-size: 25px;
+    font-weight: 600;
 }
 
 .section-header h2 {
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 600;
     color: #222;
 }
@@ -376,7 +379,7 @@ span {
 
 .eyebrow {
   color: #5796e1;
-  font-size: 14px;
+  font-size: 16px;
   margin-bottom: 3px;
 }
 
@@ -387,7 +390,7 @@ h2 {
 }
 
 .intro {
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.45;
   color: #42484e;
 }
@@ -406,6 +409,9 @@ h2 {
   justify-content: center;
   padding: 4px 5px;
   min-width: 0;
+  & span{
+    color: #404040;
+  }
 }
 
 .feature + .feature {
@@ -413,7 +419,7 @@ h2 {
 }
 
 .feature i {
-  color: #3889e9;
+  color: #1f1790;
   font-size: 27px;
   margin-bottom: 8px;
 }
@@ -421,7 +427,7 @@ h2 {
 .feature strong,
 .feature span,
 .feature small {
-  font-size: 11px;
+  font-size: 16px;
   line-height: 1.4;
 }
 

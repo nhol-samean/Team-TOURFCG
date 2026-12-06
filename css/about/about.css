@@ -27,7 +27,7 @@ img {
 }
 
 h2 {
-    color: #0877ed;
+    color: #2563eb;
     font-size: 25px;
     font-weight: 700;
 }
@@ -46,13 +46,6 @@ h2 {
     overflow: hidden;
 }
 
-/* .hero-video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;   
-} */
 .hero-overlay {
     z-index: 1;
     position: absolute;
@@ -114,7 +107,7 @@ h2 {
 }
 
 .primary-button:hover {
-    background: #005fc5;
+    background: #f08b06;
     transform: translateY(-2px);
 }
 

@@ -11,12 +11,29 @@ a {
     color: #2b85ff; 
     text-decoration: none; 
 }
-.top-nav { 
-    display: flex; 
-    justify-content: space-between; 
-    padding: 18px 6%; 
-    background: #fff; 
-    box-shadow: 0 2px 8px #0001; }
+.top-nav {
+    display: flex;
+    justify-content: flex-start;
+    padding: 14px 6%;
+    background: #fff;
+    box-shadow: 0 2px 8px #0001;
+}
+.back {
+    display: inline-block;
+    padding: 7px 20px;
+    background: #0879c9;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;     
+    transition: 0.3s ease;
+}
+
+.back:hover {
+    background-color: #f08b06;
+}
 .brand { 
     color: #b8900f; 
     font-weight: bold; 
@@ -65,6 +82,9 @@ button {
     background: #fff; 
     box-shadow: 0 4px 18px #0001; 
 }
+.about h2{
+    color: #2563eb;
+}
 .desc { 
     white-space: pre-line; 
     line-height: 1.8; 
@@ -84,7 +104,14 @@ button {
     padding: 60px 20px; 
 }
 @media (max-width: 768px) { 
-    .detail-layout { grid-template-columns: 1fr; } 
-    .book-box { position: static; } 
-    .detail-hero { min-height: 300px; padding: 22px; } 
+    .detail-layout { 
+        grid-template-columns: 1fr; 
+    } 
+    .book-box { 
+        position: static; 
+    } 
+    .detail-hero { 
+        min-height: 300px; 
+        padding: 22px; 
+    } 
 }

@@ -148,6 +148,6 @@ if (loginForm) {
         // Resume a pending booking, otherwise open the account page
         window.location.href = sessionStorage.getItem("booking")
             ? "/components/pages/toursDetail/Booking.html"
-            : "contact1.html";
+            : "/components/pages/home/Home.html";
     });
 }
