@@ -260,6 +260,13 @@ h2 {
     background: #f0f8ff;
     border-radius: 10px;
 }
+.features {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 10px;
+    border-radius: 10px;
+}
 
 .feature-icon {
     color: #1f1790;
@@ -277,6 +284,11 @@ h2 {
     color: #68788b;
     font-size: 16px;
     line-height: 1.6;
+}
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
 }
 
 .section {
@@ -411,13 +423,23 @@ h2 {
     position: relative;
     min-height: 300px;
     overflow: hidden;
-    background: #17212c;
+    background: #e3f3f8;          /* ដូចផ្ទៃអក្សរ ជំនួសពណ៌ខ្មៅ */
     box-shadow: 0 5px 16px rgba(20, 40, 60, .12);
+    display: flex;
+    flex-direction: column;
+}
+
+.team-card>img {
+    flex-shrink: 0;
+}
+
+.team-info {
+    flex: 1;                      /* ពង្រីកបំពេញចន្លោះដែលសល់ */
 }
 
 .team-card>img {
     height: 370px;
-    object-position: center top;
+    object-position: center 15%;
     transition: transform .4s;
 }
 
@@ -426,13 +448,8 @@ h2 {
 }
 
 .team-info {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
     padding: 12px;
-    background: rgba(218, 245, 249, .88);
-    backdrop-filter: blur(5px);
+    background: #e3f3f8;
 }
 
 .team-info h3 {
@@ -525,17 +542,29 @@ h2 {
         gap: 12px;
     }
 
-    .team-card,
-    .team-card>img {
-        min-height: 230px;
-        height: 230px;
+    .team-card {
+        min-height: 0;
+        height: auto;        
     }
 
-    .team-info {
+    .team-card>img {
+        height: 230px;       
+    }
+
+        .team-info {
         padding: 8px;
     }
 
     .team-info h3 {
+        font-size: 13px;
+    }
+
+    .team-info span {
         font-size: 12px;
+    }
+
+    .team-info p {
+        font-size: 11px;
+        line-height: 1.4;
     }
 }

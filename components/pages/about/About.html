@@ -5,26 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | TOURFCG</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="/css/about/about.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="/css/header.css">
     <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <style>
-        [data-component="Header"] {
-            min-height: 80px;
-        }
-
-        @view-transition {
-            navigation: auto;
-        }
-    </style>
+    <link rel="stylesheet" href="/css/review.css">
 </head>
 
 <body>
-    <div data-component="header"></div>
+    <div data-component="Header"></div>
     <div class="hero-wrapper">
         <header class="hero">
             <div class="hero-overlay"></div>
@@ -83,7 +72,12 @@
             </div>
 
             <div class="about-content">
-                <h2>About Our Company</h2>
+                <article class="features">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h2>About Our Company</h2>
+                </article>
 
                 <p>
                     Welcome to TourFCG, your trusted partner for exploring the beauty of Cambodia. We provide exciting
@@ -127,7 +121,12 @@
         <section class="section">
 
             <div class="section-heading">
-                <h2>Our Services</h2>
+                <article class="features">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h2>Our Services</h2>
+                </article>
                 <p>Discover Cambodia with services designed around your journey.</p>
             </div>
 
@@ -153,7 +152,9 @@
                 <article class="service-card">
                     <img src="/assets/images/hero/customized.png" alt="Customized Tour">
                     <div class="service-info">
-                        <span class="service-icon">◇</span>
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
                         <div>
                             <h3>Customized Tour</h3>
                             <p>
@@ -167,8 +168,9 @@
                 <article class="service-card">
                     <img src="/assets/images/hero/package.png" alt="Tour Packages">
                     <div class="service-info">
-                        <span class="service-icon">▣</span>
-
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-suitcase-rolling"></i>
+                        </div>
                         <div>
                             <h3>Tour Packages</h3>
                             <p>
@@ -184,7 +186,12 @@
         <section class="section why-section">
 
             <div class="section-heading">
-                <h2>Why Choose Us?</h2>
+                <article class="features">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h2>Why Choose Us?</h2>
+                </article>
                 <p>
                     We make every trip comfortable, easy, and memorable.
                 </p>
@@ -194,7 +201,7 @@
 
                 <div class="benefit">
                     <div class="feature-icon">
-                        <i class="fa-solid fa-hands-holding-child"></i>
+                        <i class="fa-solid fa-shield-halved"></i>
                     </div>
                     <h3>Safe Travel</h3>
                 </div>
@@ -208,14 +215,14 @@
 
                 <div class="benefit">
                     <div class="feature-icon">
-                        <i class="fa-solid fa-headphones"></i>
+                        <i class="fa-solid fa-user-tie"></i>
                     </div>
                     <h3>Professional Guides</h3>
                 </div>
 
                 <div class="benefit">
                     <div class="feature-icon">
-                        <i class="fa-solid fa-heart"></i>
+                        <i class="fa-solid fa-calendar-check"></i>
                     </div>
                     <h3>Easy Booking</h3>
                 </div>
@@ -226,7 +233,12 @@
         <section class="section team-section">
 
             <div class="section-heading">
-                <h2>Our Team</h2>
+                <article class="features">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h2>Our Team</h2>
+                </article>
                 <p>
                     The passionate people behind TOURFCG, dedicated to
                     making your journey in Cambodia memorable.

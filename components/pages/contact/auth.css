@@ -297,3 +297,29 @@ body {
         margin-bottom: 35px;
     }
 }
+/* ផ្នែក form ផ្ទៃសច្បាស់ គ្មាន blur */
+.auth-form {
+    position: relative;
+    z-index: 1;              /* ឲ្យ form នៅពីលើរូប */
+    background: #fff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+/* ពណ៌ទន់ជាងមុន */
+.auth-form h2 { color: #0b5e99; }
+.auth-form a,
+.show-pass,
+.profile-upload p { color: #0879c9; }
+.auth-btn,
+.back,
+.upload-btn,
+.account-box { background: #0879c9; color: #fff; }
+.auth-form a.back,
+.auth-form a.upload-btn { color: #fff; }
+.auth-form input:focus { border-color: #0879c9; }
+.footer-text { color: #777; }
+
+.auth-btn:hover,
+.back:hover,
+.upload-btn:hover { background: #f08b06; }

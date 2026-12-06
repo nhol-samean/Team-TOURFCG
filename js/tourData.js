@@ -1,4 +1,3 @@
-
 const tours = [
     
 {
@@ -1751,7 +1750,7 @@ Safety: Follow the site's instructions, stay within visitor areas, and check act
   {
     id: 50,
     title: "Kampong Speu Water Park",
-    location: " Kampong Speu",
+    location: "Kampong Speu",
     booked: "1,000+",
     price: 50,
     duration: "1 Day",
@@ -1782,7 +1781,7 @@ Safety: Follow swimming pool rules, supervise children, use appropriate swimming
   {
     id: 51,
     title: "Okorki Waterfall",
-    location: " Kampong Speu",
+    location: "Kampong Speu",
     booked: "500+",
     price: 130,
     duration: "1 Day",
@@ -1875,7 +1874,7 @@ Safety: Respect cultural and religious objects, follow museum guidelines, and av
   {
     id: 54,
     title: "Phum Domnak Domrey Resort",
-    location: " Kampong Speu",
+    location: "Kampong Speu",
     booked: "550+",
     price: 120,
     duration: "1 Day",
@@ -1902,11 +1901,6 @@ Evening:
 
 Safety: Follow resort regulations, supervise children during outdoor activities, and check activity fees and availability before visiting.
 `
-<<<<<<< HEAD:js/tour.js
-  }
-];
-export default tours;
-=======
   },
     {
         id: 55,
@@ -2550,7 +2544,6 @@ on approved routes, do not disturb wildlife, and
 bring plenty of water, sun protection, and first aid.
 `
     },
->>>>>>> 7e322ff3170881ba2cd2dbf3540802e6afe993c1:js/tourData.js
     
 
    // ==================== KAMPOT (9) ====================
@@ -3281,7 +3274,7 @@ worshippers, and respect religious customs.
 {
 id: 90,
 title: "Golden Lions Roundabout",
-location: "Sihanoukville",
+location: "Preah Sihanouk",
 booked: "1k+",
 price: 40,
 duration: "1 Day",
@@ -3322,4 +3315,3 @@ of moving traffic when taking photographs.
 
 
 ];
-  

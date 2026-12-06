@@ -27,7 +27,7 @@ body {
 
 .subtitle {
     color: #3984cf;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 500;
 }
 
@@ -44,10 +44,9 @@ body {
 
 .view-more {
     color: #3984cf;
-    font-size: 13px;
+    font-size: 16px;
     text-decoration: none;
     white-space: nowrap;
-    /* margin-top: 12px; */
     top: 4px;
     align-self: flex-end;
     position: relative;
