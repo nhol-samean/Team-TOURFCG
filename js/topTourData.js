@@ -297,6 +297,7 @@ Safety: Always stay behind safety barriers near slippery rocks, swim only in des
     
     {
     id: 8,
+    rank_btn: "POPULAR",
     title: "Kep Butterfly Garden",
     location: "Kep",
     booked: "200+",
@@ -412,6 +413,7 @@ Safety: Keep personal belongings secure around monkeys, wear comfortable shoes f
     
     {
     id: 11,
+    rank_btn: "MOST POPULAR",
     title: "National Museum of Cambodia",
     location: "Phnom Penh",
     booked: "650+",
@@ -439,6 +441,7 @@ Safety: Follow museum photography rules, avoid touching exhibits, and keep perso
 },
     {
     id: 12,
+    rank_btn: "TOP RATED",
     title: "Kirirom National Park",
     location: "Kampong Speu",
     booked: "1,200+",

@@ -88,17 +88,28 @@ function createTourCard(tour, isTop = false) {
     `;
 }
 
+
 function renderTopTour() {
 
     const searchValue = searchTour.value.trim().toLowerCase();
+    const selectedLocation = locationFilter.value;
 
-    const filteredTours = topTour.filter(tour =>
-        tour.title.toLowerCase().includes(searchValue)
-    );
+    const filteredTours = topTour.filter(tour => {
+
+        const matchSearch =
+            tour.title.toLowerCase().includes(searchValue);
+
+        const matchLocation =
+            selectedLocation === "" ||
+            tour.location === selectedLocation ||
+            tour.location.endsWith(", " + selectedLocation);
+
+        return matchSearch && matchLocation;
+    });
 
     let displayTours;
 
-    if (searchValue !== "") {
+    if (searchValue !== "" || selectedLocation !== "") {
         displayTours = filteredTours;
     } else if (showAllTopTours) {
         displayTours = topTour;
@@ -110,7 +121,7 @@ function renderTopTour() {
         .map(tour => createTourCard(tour, true))
         .join("");
 
-    if (searchValue !== "") {
+    if (searchValue !== "" || selectedLocation !== "") {
         topViewMore.style.display = "none";
     } else {
         topViewMore.style.display = "inline-block";
@@ -119,6 +130,7 @@ function renderTopTour() {
             : "View more &rarr;";
     }
 }
+
 
 topViewMore.addEventListener("click", function(event) {
     event.preventDefault();
@@ -178,6 +190,7 @@ searchTour.addEventListener("input", function() {
 locationFilter.addEventListener("change", function() {
 
     renderTours();
+    renderTopTour();
 
 });
 document.addEventListener("click", function(e) {
