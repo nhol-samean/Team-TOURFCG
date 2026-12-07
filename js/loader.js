@@ -2,7 +2,7 @@
     var root = document.documentElement;
     var done = false;
 
-    root.classList.add("page-loading");          // បង្ហាញ spinner ភ្លាមៗ
+    root.classList.add("page-loading");          
 
     function hide() {
         if (done) return;
@@ -26,10 +26,10 @@
         }, 50);
     });
 
-    setTimeout(hide, 4000);                       // ការពារមិនឲ្យជាប់ជារៀងរហូត
+    setTimeout(hide, 4000);                       
 
     window.addEventListener("pageshow", function (e) {
-        if (e.persisted) hide();                  // ចុច Back
+        if (e.persisted) hide();                  
     });
     document.addEventListener("click", function (e) {
         var a = e.target.closest && e.target.closest("a[href]");
