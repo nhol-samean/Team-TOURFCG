@@ -40,6 +40,12 @@ if (!tour) {
 
     document.getElementById("bookForm").addEventListener("submit", e => {
         e.preventDefault();
+        const currentUser = sessionStorage.getItem("tourfcg_user");
+        const clash = currentUser && findActiveBookingOnDate(currentUser, date.value);
+        if (clash) {
+            alert(`You already have a booking on ${date.value} (${clash.tour}). Cancel it in Booking History first.`);
+            return;
+        }
         sessionStorage.setItem("booking", JSON.stringify({
             tourId: tour.id, list: listName, date: date.value, guests: Number(guests.value)
         }));

@@ -27,9 +27,11 @@ if (!tour) {
     box.innerHTML = `<div class="card"><p>No booking selected.</p><a href="/components/pages/tours/tour.html">View tours</a></div>`;
 } else if (!user) {
     location.href = "/components/pages/contact/login.html";
-} else if (findActiveBooking(user, tour.title, data.date)) {
-    showInvoice(findActiveBooking(user, tour.title, data.date).code,
-        "You already booked this tour for this date. Cancel it before booking again.");
+} else if (findActiveBookingOnDate(user, data.date)) {
+    const existing = findActiveBookingOnDate(user, data.date);
+    showInvoice(existing.code, existing.tour === tour.title
+        ? "You already booked this tour for this date. Cancel it before booking again."
+        : `You already have a booking on this date (${existing.tour}). Cancel it before booking another tour.`);
 } else {
     const total = (Number(tour.price) || 0) * data.guests;
     box.innerHTML = `
@@ -48,9 +50,8 @@ if (!tour) {
         e.preventDefault();
         if (e.submitter) e.submitter.disabled = true;
 
-        const active = findActiveBooking(user, tour.title, data.date);
-        if (active) return showInvoice(active.code, "This tour is already booked for this date.");
-
+        const active = findActiveBookingOnDate(user, data.date);
+        if (active) return showInvoice(active.code, "You already have a booking on this date. Cancel it first.");
         const booking = {
             code: "TFCG-" + Date.now().toString().slice(-8),
             user, tour: tour.title, date: data.date, guests: data.guests, total,

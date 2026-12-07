@@ -1,5 +1,5 @@
 
-const TELEGRAM_URL = "https://script.google.com/macros/s/AKfycbwFrGY8IJi3j4lHahAGkb425j4TtTUgru5KzrihV6Btzt9MSZhbv3mXlFUSqadJfgbrBA/exec"; 
+const TELEGRAM_URL = "https://script.google.com/macros/s/AKfycbzJwS9zOsaL_3dtMZMmjB1wLKNqu3HT5eR1LQsd7GRjOpC1c1LgPpzNoIhG7saKYotZqA/exec"; 
 const BOOKING_KEY = "tourfcg_bookings";
 
 const getBookings = () => JSON.parse(localStorage.getItem(BOOKING_KEY) || "[]");
@@ -7,6 +7,9 @@ const saveBookings = list => localStorage.setItem(BOOKING_KEY, JSON.stringify(li
 
 const findActiveBooking = (user, title, date) => getBookings().find(b =>
     b.user === user && b.tour === title && b.date === date && b.status !== "Cancelled");
+
+const findActiveBookingOnDate = (user, date) => getBookings().find(b =>
+    b.user === user && b.date === date && b.status !== "Cancelled");
 
 const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g,
     c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
