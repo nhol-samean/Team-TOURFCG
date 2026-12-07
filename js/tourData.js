@@ -3315,3 +3315,4 @@ of moving traffic when taking photographs.
 
 
 ];
+export default tours;
