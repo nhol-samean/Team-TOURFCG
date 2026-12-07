@@ -1,6 +1,4 @@
-
-import tours from "./tourData.js";
-
+const tours = window.tours;
 const destinationCards = document.querySelectorAll(".destination-card");
 const destinationSelect = document.querySelector('select[name="destination"]');
 const attractionsGrid = document.getElementById("attractions-grid");
@@ -53,27 +51,31 @@ function showAttractions(location) {
         return;
     }
 
-    filteredTours.forEach(tour => {
-        const card = document.createElement("div");
-        card.className = "attraction-card";
+    
+filteredTours.forEach(tour => {
+    const card = document.createElement("div");
+    card.className = "attraction-card";
+    card.style.cursor = "pointer";
 
-        const img = document.createElement("img");
-        img.src = getImagePath(tour.image);
-        img.alt = tour.title || "Attraction";
+    const img = document.createElement("img");
+    img.src = getImagePath(tour.image);
+    img.alt = tour.title || "Attraction";
 
-        img.onerror = function () {
-            this.onerror = null;
-            this.src = "/assets/images/no-image.png";
-        };
+    const title = document.createElement("h3");
+    title.textContent = tour.title;
 
-        const title = document.createElement("h3");
-        title.textContent = tour.title;
+    card.appendChild(img);
+    card.appendChild(title);
 
-        card.appendChild(img);
-        card.appendChild(title);
-
-        attractionsGrid.appendChild(card);
+    // Open Tour Detail Page
+    card.addEventListener("click", () => {
+        window.location.href =
+            `/toursDetail/TourDetail.html?id=${tour.id}&list=all`;
     });
+
+    attractionsGrid.appendChild(card);
+});
+
 }
 
 destinationCards.forEach(card => {
