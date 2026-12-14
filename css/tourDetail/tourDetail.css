@@ -99,6 +99,41 @@ button {
 .book-box h3, .book-box p { 
     margin: 0; 
 }
+/* ===== Location / Map ===== */
+.map-title {
+    margin-top: 28px;
+    margin-bottom: 12px;
+    color: #2563eb;
+}
+
+.map {
+    height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e3eaf2;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.map-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 9px 20px;
+    background: #0879c9;
+    color: #fff;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.map-btn:hover {
+    background: #f08b06;
+}
 .empty { 
     text-align: center; 
     padding: 60px 20px; 
@@ -114,4 +149,7 @@ button {
         min-height: 300px; 
         padding: 22px; 
     } 
+    .map{
+        height: 240px;
+    }
 }

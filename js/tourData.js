@@ -1,16 +1,16 @@
 const tours = [
-    
-{
-    id: 1,
-    title: "Kep National Park",
-    location: "Kep",
-    booked: "500+",
-    price: 100,
-    duration: "2 Day",
-    image: "../../../assets/images/destinations/kep_national_park.png",
-    review: "(1.1k reviews)",
-    score: "4.5",
-    description: `
+
+    {
+        id: 1,
+        title: "Kep National Park",
+        location: "Kep",
+        booked: "500+",
+        price: 100,
+        duration: "2 Day",
+        image: "../../../assets/images/destinations/kep_national_park.png",
+        review: "(1.1k reviews)",
+        score: "4.5",
+        description: `
 Kep National Park is located in Kep Municipality,
 Kep Province, Cambodia. It is a beautiful natural
 destination featuring green forests, mountain trails,
@@ -48,19 +48,19 @@ Safety: Follow designated hiking trails, wear comfortable
 shoes, bring drinking water, and avoid exploring unfamiliar
 areas alone. Check weather conditions before hiking.
 `
-},
+    },
 
-{
-    id: 2,
-    title: "Rabbit Island (Koh Tonsay)",
-    location: "Kep",
-    booked: "800+",
-    price: 80,
-    duration: "2 Day",
-    image: "../../../assets/images/destinations/koh_Tonsay.png",
-    review: "(950 reviews)",
-    score: "4.7",
-    description: `
+    {
+        id: 2,
+        title: "Rabbit Island (Koh Tonsay)",
+        location: "Kep",
+        booked: "800+",
+        price: 80,
+        duration: "2 Day",
+        image: "../../../assets/images/destinations/koh_Tonsay.png",
+        review: "(950 reviews)",
+        score: "4.7",
+        description: `
 Rabbit Island, locally known as Koh Tonsay, is located
 off the coast of Kep Municipality, Kep Province.
 It is famous for its peaceful beaches, beautiful ocean
@@ -99,19 +99,19 @@ Safety: Choose reputable boat operators, wear life jackets,
 check weather and sea conditions, and avoid swimming
 during rough seas. Keep personal belongings secure.
 `
-},
+    },
 
-{
-    id: 3,
-    title: "Kep Crab Market",
-    location: "Kep",
-    booked: "1k+",
-    price: 50,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/kep_Crab_Market.png",
-    review: "(1.3k reviews)",
-    score: "4.8",
-    description: `
+    {
+        id: 3,
+        title: "Kep Crab Market",
+        location: "Kep",
+        booked: "1k+",
+        price: 50,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/kep_Crab_Market.png",
+        review: "(1.3k reviews)",
+        score: "4.8",
+        description: `
 Kep Crab Market is located in Kep Municipality,
 Kep Province, Cambodia. It is famous for fresh seafood,
 especially local crabs and the popular Cambodian crab
@@ -136,19 +136,19 @@ Safety: Choose restaurants with good hygiene, check food
 prices before ordering, keep personal belongings secure,
 and avoid consuming seafood that is not properly prepared.
 `
-},
+    },
 
-{
-    id: 4,
-    title: "Kep Beach",
-    location: "Kep",
-    booked: "900+",
-    price: 60,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/kep-beach.jpg",
-    review: "(1.2k reviews)",
-    score: "4.6",
-    description: `
+    {
+        id: 4,
+        title: "Kep Beach",
+        location: "Kep",
+        booked: "900+",
+        price: 60,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/kep-beach.jpg",
+        review: "(1.2k reviews)",
+        score: "4.6",
+        description: `
 Kep Beach is located in Kep Municipality, Kep Province.
 It is a popular coastal destination featuring beautiful
 sea views, relaxing surroundings, and fresh seafood.
@@ -173,19 +173,19 @@ Safety: Check sea conditions before swimming, stay in
 safe swimming areas, supervise children, use sunscreen,
 and keep personal belongings secure.
 `
-},
+    },
 
-{
-    id: 5,
-    title: "Kep Mountain Cave",
-    location: "Kep",
-    booked: "300+",
-    price: 45,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/kep_Mountain_Cave.jpg",
-    review: "(450 reviews)",
-    score: "4.3",
-    description: `
+    {
+        id: 5,
+        title: "Kep Mountain Cave",
+        location: "Kep",
+        booked: "300+",
+        price: 45,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/kep_Mountain_Cave.jpg",
+        review: "(450 reviews)",
+        score: "4.3",
+        description: `
 Kep Mountain Cave is a natural attraction in the
 mountainous area of Kep Province, Cambodia.
 The area offers opportunities to discover natural
@@ -210,19 +210,19 @@ Safety: Follow authorized paths, avoid entering unstable
 or restricted caves, wear suitable shoes, bring a flashlight,
 and consider hiring an experienced local guide.
 `
-},
+    },
 
-{
-    id: 6,
-    title: "Samakki Reangsey Pagoda",
-    location: "Kep",
-    booked: "250+",
-    price: 30,
-    duration: "1 Day",
-    image: "https://www.tour-cambodia.com/_next/image?url=https%3A%2F%2Fnecvlggenujydiokngfg.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fnomadays-images%2Fphotos%2Fb54833bc-d1b3-4a2d-a82c-8a354fc363d8%2Fcontent%2F24067b83-9b23-4505-a4e9-ef46e7897c7f%2F5ce99d40-d8f3-45aa-9dda-6fdd68d2cee3.jpg&w=1920&q=75",
-    review: "(300 reviews)",
-    score: "4.4",
-    description: `
+    {
+        id: 6,
+        title: "Samakki Reangsey Pagoda",
+        location: "Kep",
+        booked: "250+",
+        price: 30,
+        duration: "1 Day",
+        image: "https://www.tour-cambodia.com/_next/image?url=https%3A%2F%2Fnecvlggenujydiokngfg.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fnomadays-images%2Fphotos%2Fb54833bc-d1b3-4a2d-a82c-8a354fc363d8%2Fcontent%2F24067b83-9b23-4505-a4e9-ef46e7897c7f%2F5ce99d40-d8f3-45aa-9dda-6fdd68d2cee3.jpg&w=1920&q=75",
+        review: "(300 reviews)",
+        score: "4.4",
+        description: `
 Samakki Reangsey Pagoda is a cultural and religious
 attraction in Kep Province. It provides visitors with
 an opportunity to experience Cambodian Buddhist
@@ -248,19 +248,19 @@ atmosphere, follow temple rules, remove shoes where
 required, and ask permission before taking photographs
 of monks or religious ceremonies.
 `
-},
+    },
 
-{
-    id: 7,
-    title: "Kep Butterfly Garden",
-    location: "Kep",
-    booked: "200+",
-    price: 35,
-    duration: "1 Day",
-    image: "https://www.gardenia.net/wp-content/uploads/2023/11/shutterstock_2151557609-Optimized.jpg",
-    review: "(250 reviews)",
-    score: "4.2",
-    description: `
+    {
+        id: 7,
+        title: "Kep Butterfly Garden",
+        location: "Kep",
+        booked: "200+",
+        price: 35,
+        duration: "1 Day",
+        image: "https://www.gardenia.net/wp-content/uploads/2023/11/shutterstock_2151557609-Optimized.jpg",
+        review: "(250 reviews)",
+        score: "4.2",
+        description: `
 Kep Butterfly Garden is a nature-based attraction
 where visitors can discover the beauty of butterflies
 and learn about their life cycles and natural habitats.
@@ -284,19 +284,19 @@ Safety: Follow garden guidelines, avoid touching or
 disturbing butterflies, stay on designated paths,
 and check opening hours before visiting.
 `
-},
+    },
 
-{
-    id: 8,
-    title: "Kep Pepper Farm",
-    location: "Kep",
-    booked: "350+",
-    price: 60,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/pepper_farm.jpg",
-    review: "(500 reviews)",
-    score: "4.5",
-    description: `
+    {
+        id: 8,
+        title: "Kep Pepper Farm",
+        location: "Kep",
+        booked: "350+",
+        price: 60,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/pepper_farm.jpg",
+        review: "(500 reviews)",
+        score: "4.5",
+        description: `
 Pepper farms in the Kep and Kampot region offer
 visitors an opportunity to discover Cambodia's
 famous pepper-growing traditions.
@@ -321,19 +321,19 @@ agricultural equipment without permission, wear
 comfortable shoes, and purchase products from
 trusted local sources.
 `
-},
+    },
 
-{
-    id: 9,
-    title: "Kep Fishing Village",
-    location: "Kep",
-    booked: "400+",
-    price: 45,
-    duration: "1 Day",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn8qmq3dB_kXEK6XHc_7Ddk7yZYrJlXTb11-5rlw83liPHphoebk8ld526&s=10",
-    review: "(380 reviews)",
-    score: "4.4",
-    description: `
+    {
+        id: 9,
+        title: "Kep Fishing Village",
+        location: "Kep",
+        booked: "400+",
+        price: 45,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn8qmq3dB_kXEK6XHc_7Ddk7yZYrJlXTb11-5rlw83liPHphoebk8ld526&s=10",
+        review: "(380 reviews)",
+        score: "4.4",
+        description: `
 Kep Fishing Village is located along the coastal area
 of Kep Province. It offers visitors an opportunity
 to experience the traditional lifestyle of Cambodian
@@ -359,7 +359,7 @@ Safety: Respect local residents, ask permission before
 entering private working areas, avoid disturbing fishermen,
 and never board fishing boats without permission.
 `
-},
+    },
 
     {
         id: 10,
@@ -1222,7 +1222,7 @@ Safety: Watch your step around uneven ancient stones, dress modestly when enteri
 `
     },
 
-   {
+    {
         id: 32,
         title: "Bat Cave",
         location: "Battambang",
@@ -1374,17 +1374,17 @@ Evening:
 Safety: Swim only in shallow, calm areas of the river, supervise children near the water, and bring insect repellent and extra clothes.
 `
     },
-{
-  id: 37,
-  title: "Royal Palace",
-  location: "Phnom Penh",
-  booked: "900+",
-  price: 75,
-  duration: "1 Day",
-  image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/e4/ce/b1/20171006-093816-01-largejpg.jpg?w=900&h=-1&s=1",
-  review: "(450 reviews)",
-  score: "4.8",
-  description: `
+    {
+        id: 37,
+        title: "Royal Palace",
+        location: "Phnom Penh",
+        booked: "900+",
+        price: 75,
+        duration: "1 Day",
+        image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/e4/ce/b1/20171006-093816-01-largejpg.jpg?w=900&h=-1&s=1",
+        review: "(450 reviews)",
+        score: "4.8",
+        description: `
 The Royal Palace is one of Phnom Penh's most famous landmarks, serving as the official residence of the King of Cambodia. It features beautiful Khmer architecture, golden rooftops, and peaceful gardens.
 
 Day 1: Exploring the Royal Palace
@@ -1400,18 +1400,18 @@ Afternoon:
 
 Safety: Follow palace dress codes, wear appropriate clothing, respect restricted areas, and avoid touching historical objects.
 `
-},
-{
-  id: 38,
-  title: "Silver Pagoda",
-  location: "Phnom Penh",
-  booked: "750+",
-  price: 80,
-  duration: "1 Day",
-  image: "https://christinairtours.com/userfiles/thumbs/the-silver-pagoda-phnom-penh.jpg",
-  review: "(380 reviews)",
-  score: "4.7",
-  description: `
+    },
+    {
+        id: 38,
+        title: "Silver Pagoda",
+        location: "Phnom Penh",
+        booked: "750+",
+        price: 80,
+        duration: "1 Day",
+        image: "https://christinairtours.com/userfiles/thumbs/the-silver-pagoda-phnom-penh.jpg",
+        review: "(380 reviews)",
+        score: "4.7",
+        description: `
 The Silver Pagoda is an important Buddhist temple located within the Royal Palace complex. It is famous for its silver-tiled floor, beautiful Buddha statues, and valuable religious treasures.
 
 Day 1: Discovering the Silver Pagoda
@@ -1427,18 +1427,18 @@ Afternoon:
 
 Safety: Dress modestly, remove your shoes when required, respect religious customs, and avoid disturbing worshippers.
 `
-},
-{
-  id: 39,
-  title: "National Museum of Cambodia",
-  location: "Phnom Penh",
-  booked: "650+",
-  price: 50,
-  duration: "1 Day",
-  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVBg_eMYCEn78YvjoZ88rXZog7JPBGYSp76TKjXAr2-2f0c82EUoGRaY8&s=10",
-  review: "(290 reviews)",
-  score: "4.6",
-  description: `
+    },
+    {
+        id: 39,
+        title: "National Museum of Cambodia",
+        location: "Phnom Penh",
+        booked: "650+",
+        price: 50,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVBg_eMYCEn78YvjoZ88rXZog7JPBGYSp76TKjXAr2-2f0c82EUoGRaY8&s=10",
+        review: "(290 reviews)",
+        score: "4.6",
+        description: `
 The National Museum of Cambodia is a cultural institution that preserves and displays Cambodia's rich historical and artistic heritage. It features an extensive collection of Khmer sculptures, ancient artifacts, and traditional artworks.
 
 Day 1: A Journey Through Cambodian History
@@ -1454,18 +1454,18 @@ Afternoon:
 
 Safety: Follow museum photography rules, avoid touching exhibits, and keep personal belongings secure.
 `
-},
-{
-  id: 40,
-  title: "Wat Phnom",
-  location: "Phnom Penh",
-  booked: "800+",
-  price: 70,
-  duration: "1 Day",
-  image: "https://www.mingliangtravel.com/wp-content/uploads/2016/10/WatPhnom_PhnomPenh_2005_2.jpg",
-  review: "(350 reviews)",
-  score: "4.7",
-  description: `
+    },
+    {
+        id: 40,
+        title: "Wat Phnom",
+        location: "Phnom Penh",
+        booked: "800+",
+        price: 70,
+        duration: "1 Day",
+        image: "https://www.mingliangtravel.com/wp-content/uploads/2016/10/WatPhnom_PhnomPenh_2005_2.jpg",
+        review: "(350 reviews)",
+        score: "4.7",
+        description: `
 Wat Phnom is a historic Buddhist temple situated on a small hill in the center of Phnom Penh. It is closely connected to the city's founding legend and offers visitors an opportunity to experience Cambodian religious traditions.
 
 Day 1: Visiting Wat Phnom
@@ -1481,18 +1481,18 @@ Afternoon:
 
 Safety: Wear comfortable shoes, dress modestly, and be careful on the stairs.
 `
-},
-{
-  id: 41,
-  title: "Central Market",
-  location: "Phnom Penh",
-  booked: "1,000+",
-  price: 40,
-  duration: "1 Day",
-  image: "https://img.harbor-property.com/bkcontent/2024/05/17/134900011.jpg",
-  review: "(500 reviews)",
-  score: "4.6",
-  description: `
+    },
+    {
+        id: 41,
+        title: "Central Market",
+        location: "Phnom Penh",
+        booked: "1,000+",
+        price: 40,
+        duration: "1 Day",
+        image: "https://img.harbor-property.com/bkcontent/2024/05/17/134900011.jpg",
+        review: "(500 reviews)",
+        score: "4.6",
+        description: `
 Central Market, also known as Phsar Thmey, is one of Phnom Penh's most recognizable landmarks. Its impressive Art Deco architecture and large yellow dome make it a popular destination for shopping and sightseeing.
 
 Day 1: Shopping and Exploring Central Market
@@ -1508,18 +1508,18 @@ Afternoon:
 
 Safety: Keep your valuables secure, check prices before purchasing, and be aware of crowded areas.
 `
-},
-{
-  id: 42,
-  title: "Tuol Sleng Genocide Museum",
-  location: "Phnom Penh",
-  booked: "550+",
-  price: 40,
-  duration: "1 Day",
-  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihAhCD18VqHE5YZwxx7CUkwUANypm6vM9gcKiKNP8yENXHj8QogpHUqmb&s=10",
-  review: "(270 reviews)",
-  score: "4.8",
-  description: `
+    },
+    {
+        id: 42,
+        title: "Tuol Sleng Genocide Museum",
+        location: "Phnom Penh",
+        booked: "550+",
+        price: 40,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihAhCD18VqHE5YZwxx7CUkwUANypm6vM9gcKiKNP8yENXHj8QogpHUqmb&s=10",
+        review: "(270 reviews)",
+        score: "4.8",
+        description: `
 Tuol Sleng Genocide Museum is a historical memorial site that documents the tragic history of Cambodia under the Khmer Rouge regime. Formerly known as Security Prison 21 (S-21), it preserves important historical evidence and memories of the victims.
 
 Day 1: Learning About Cambodia's History
@@ -1535,18 +1535,18 @@ Afternoon:
 
 Safety: This is a memorial site. Maintain respectful behavior, follow museum guidelines, and be mindful that some exhibits may be emotionally difficult.
 `
-},
-{
-  id: 43,
-  title: "Choeung Ek Genocidal Center",
-  location: "Phnom Penh",
-  booked: "450+",
-  price: 50,
-  duration: "1 Day",
-  image: "https://whc.unesco.org/uploads/thumbs/site_1748_0012-1200-630-20250616145242-q70.webp",
-  review: "(240 reviews)",
-  score: "4.8",
-  description: `
+    },
+    {
+        id: 43,
+        title: "Choeung Ek Genocidal Center",
+        location: "Phnom Penh",
+        booked: "450+",
+        price: 50,
+        duration: "1 Day",
+        image: "https://whc.unesco.org/uploads/thumbs/site_1748_0012-1200-630-20250616145242-q70.webp",
+        review: "(240 reviews)",
+        score: "4.8",
+        description: `
 Choeung Ek Genocidal Center is an important memorial site located outside central Phnom Penh. It preserves the memory of victims who suffered during the Khmer Rouge regime and provides historical education about Cambodia's tragic past.
 
 Day 1: Remembering Cambodia's History
@@ -1562,18 +1562,18 @@ Afternoon:
 
 Safety: Maintain silence and respectful behavior, follow designated walking paths, and avoid disturbing memorial objects.
 `
-},
-{
-  id: 44,
-  title: "Sisowath Quay / Riverside",
-  location: "Phnom Penh",
-  booked: "1,200+",
-  price: 60,
-  duration: "1 Day",
-  image: "https://thumbs.dreamstime.com/b/busy-boulevard-sisowath-quay-along-phnom-penh-s-popular-riverside-area-cambodia-december-rd-alongside-tonle-sap-river-272947819.jpg",
-  review: "(520 reviews)",
-  score: "4.7",
-  description: `
+    },
+    {
+        id: 44,
+        title: "Sisowath Quay / Riverside",
+        location: "Phnom Penh",
+        booked: "1,200+",
+        price: 60,
+        duration: "1 Day",
+        image: "https://thumbs.dreamstime.com/b/busy-boulevard-sisowath-quay-along-phnom-penh-s-popular-riverside-area-cambodia-december-rd-alongside-tonle-sap-river-272947819.jpg",
+        review: "(520 reviews)",
+        score: "4.7",
+        description: `
 Sisowath Quay, commonly known as Phnom Penh Riverside, is a popular waterfront destination along the Tonle Sap and Mekong Rivers. It offers beautiful river views, relaxing walking paths, restaurants, and lively local activities.
 
 Day 1: Relaxing at Phnom Penh Riverside
@@ -1593,18 +1593,18 @@ Evening:
 
 Safety: Keep personal belongings secure, stay away from the river's edge, and use pedestrian crossings when walking near traffic.
 `
-},
-{
-  id: 45,
-  title: "Koh Pich",
-  location: "Phnom Penh",
-  booked: "900+",
-  price: 80,
-  duration: "1 Day",
-  image: "https://img.harbor-property.com/bkcontent/2023/10/20/105800001.jpg",
-  review: "(310 reviews)",
-  score: "4.6",
-  description: `
+    },
+    {
+        id: 45,
+        title: "Koh Pich",
+        location: "Phnom Penh",
+        booked: "900+",
+        price: 80,
+        duration: "1 Day",
+        image: "https://img.harbor-property.com/bkcontent/2023/10/20/105800001.jpg",
+        review: "(310 reviews)",
+        score: "4.6",
+        description: `
 Koh Pich, also known as Diamond Island, is a popular urban destination in Phnom Penh. It is known for its modern buildings, entertainment venues, restaurants, shopping areas, and open spaces.
 
 Day 1: Exploring Diamond Island
@@ -1624,18 +1624,18 @@ Evening:
 
 Safety: Stay aware of traffic, keep personal belongings secure, and check opening hours of entertainment venues before visiting.
 `
-},
-{
-    id: 46,
-    title: "Kirirom National Park",
-    location: "Kampong Speu",
-    booked: "1,200+",
-    price: 100,
-    duration: "1 Day",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMll7fgkP4RnS0SERcx9Ds6E9m4H7v3q70oq-QuXhCUbgywr7p6Vf7B4k0&s=10",
-    review: "(320 reviews)",
-    score: "4.8",
-    description: `
+    },
+    {
+        id: 46,
+        title: "Kirirom National Park",
+        location: "Kampong Speu",
+        booked: "1,200+",
+        price: 100,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMll7fgkP4RnS0SERcx9Ds6E9m4H7v3q70oq-QuXhCUbgywr7p6Vf7B4k0&s=10",
+        review: "(320 reviews)",
+        score: "4.8",
+        description: `
 Kirirom National Park is a beautiful natural destination in Kampong Speu Province, famous for its cool climate, pine forests, mountain scenery, and peaceful atmosphere. It is an ideal place for nature lovers and outdoor adventures.
 
 Day 1: Exploring Kirirom National Park
@@ -1654,18 +1654,18 @@ Evening:
 
 Safety: Wear comfortable shoes, bring drinking water, follow marked trails, and avoid littering.
 `
-  },
-  {
-    id: 47,
-    title: "Chambok Community-Based Ecotourism",
-    location: "Kampong Speu",
-    booked: "750+",
-    price: 105,
-    duration: "1 Day",
-    image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/aa/cb/90/photo1jpg.jpg?w=1200&h=-1&s=1",
-    review: "(280 reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 47,
+        title: "Chambok Community-Based Ecotourism",
+        location: "Kampong Speu",
+        booked: "750+",
+        price: 105,
+        duration: "1 Day",
+        image: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/aa/cb/90/photo1jpg.jpg?w=1200&h=-1&s=1",
+        review: "(280 reviews)",
+        score: "4.7",
+        description: `
 Chambok Community-Based Ecotourism is a nature destination managed by the local community near Kirirom National Park. It offers beautiful forests, waterfalls, mountain scenery, and opportunities to experience traditional Cambodian rural life.
 
 Day 1: Nature and Community Adventure
@@ -1684,18 +1684,18 @@ Evening:
 
 Safety: Follow local guides, wear suitable hiking shoes, bring insect repellent, and avoid swimming in unsafe water.
 `
-  },
-  {
-    id: 48,
-    title: "Chreav Waterfall",
-    location: "Kampong Speu",
-    booked: "600+",
-    price: 110,
-    duration: "1 Day",
-    image: "https://file.cata.org.kh/getfile/cta_images/aaoHkySnBlNQQJRYIQxpYwOHfrII3CoLVyIDq1OM.jpg",
-    review: "(320 reviews)",
-    score: "4.6",
-    description: `
+    },
+    {
+        id: 48,
+        title: "Chreav Waterfall",
+        location: "Kampong Speu",
+        booked: "600+",
+        price: 110,
+        duration: "1 Day",
+        image: "https://file.cata.org.kh/getfile/cta_images/aaoHkySnBlNQQJRYIQxpYwOHfrII3CoLVyIDq1OM.jpg",
+        review: "(320 reviews)",
+        score: "4.6",
+        description: `
 Chreav Waterfall is a natural attraction in the mountainous area of Kampong Speu. It features multiple levels of flowing water, rocky landscapes, and green forests, making it a wonderful destination for outdoor activities and relaxation.
 
 Day 1: Waterfall Adventure
@@ -1715,18 +1715,18 @@ Evening:
 
 Safety: Wear non-slip footwear, avoid slippery rocks, and swim only in safe and calm areas.
 `
-  },
-  {
-    id: 49,
-    title: "Mong Reththy Sen Chey Agri-Tourism",
-    location: "Kampong Speu",
-    booked: "850+",
-    price: 120,
-    duration: "1 Day",
-    image: "https://propertyarea.asia/wp-content/uploads/2023/08/3-45.jpg",
-    review: "(300 reviews)",
-    score: "4.6",
-    description: `
+    },
+    {
+        id: 49,
+        title: "Mong Reththy Sen Chey Agri-Tourism",
+        location: "Kampong Speu",
+        booked: "850+",
+        price: 120,
+        duration: "1 Day",
+        image: "https://propertyarea.asia/wp-content/uploads/2023/08/3-45.jpg",
+        review: "(300 reviews)",
+        score: "4.6",
+        description: `
 Mong Reththy Sen Chey Agri-Tourism is a countryside destination in Kampong Speu Province, offering agricultural landscapes, plantation scenery, family activities, and opportunities to experience rural Cambodia.
 
 Day 1: Agricultural and Nature Experience
@@ -1746,18 +1746,18 @@ Evening:
 
 Safety: Follow the site's instructions, stay within visitor areas, and check activity availability before visiting.
 `
-  },
-  {
-    id: 50,
-    title: "Kampong Speu Water Park",
-    location: "Kampong Speu",
-    booked: "1,000+",
-    price: 50,
-    duration: "1 Day",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMRuAV5ZPw1mRljpUZk-P8yBQ0JbIZVwRUrSGmJQpP7rdefCfM8v3QBZO&s=10",
-    review: "(350 reviews)",
-    score: "4.5",
-    description: `
+    },
+    {
+        id: 50,
+        title: "Kampong Speu Water Park",
+        location: "Kampong Speu",
+        booked: "1,000+",
+        price: 50,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMRuAV5ZPw1mRljpUZk-P8yBQ0JbIZVwRUrSGmJQpP7rdefCfM8v3QBZO&s=10",
+        review: "(350 reviews)",
+        score: "4.5",
+        description: `
 Kampong Speu Water Park is a family-friendly recreational destination located in Chbar Mon. It offers swimming and water-based entertainment, making it a suitable place for families and groups of friends to spend a relaxing day.
 
 Day 1: Fun and Relaxation
@@ -1777,18 +1777,18 @@ Evening:
 
 Safety: Follow swimming pool rules, supervise children, use appropriate swimming equipment, and avoid swimming when feeling unwell.
 `
-  },
-  {
-    id: 51,
-    title: "Okorki Waterfall",
-    location: "Kampong Speu",
-    booked: "500+",
-    price: 130,
-    duration: "1 Day",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs9YEzkcM_c0iQnhUhRtVSYSeya3QOlYb0t7-nskt0fJuyxq_RWpuS8jg&s=10",
-    review: "(250 reviews)",
-    score: "4.5",
-    description: `
+    },
+    {
+        id: 51,
+        title: "Okorki Waterfall",
+        location: "Kampong Speu",
+        booked: "500+",
+        price: 130,
+        duration: "1 Day",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs9YEzkcM_c0iQnhUhRtVSYSeya3QOlYb0t7-nskt0fJuyxq_RWpuS8jg&s=10",
+        review: "(250 reviews)",
+        score: "4.5",
+        description: `
 Okorki Waterfall is a natural attraction in Traeng Trayueng, Kampong Speu Province. Surrounded by greenery and natural landscapes, it offers visitors a peaceful environment for enjoying the beauty of nature.
 
 Day 1: Discovering Okorki Waterfall
@@ -1808,18 +1808,18 @@ Evening:
 
 Safety: Be careful around wet rocks, check water conditions before swimming, and bring extra clothes.
 `
-  },
-  {
-    id: 52,
-    title: "Chon Los Waterfall",
-    location: "Kampong Speu",
-    booked: "400+",
-    price: 120,
-    duration: "1 Day",
-    image: "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/0e/db/82.jpg",
-    review: "(180 reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 52,
+        title: "Chon Los Waterfall",
+        location: "Kampong Speu",
+        booked: "400+",
+        price: 120,
+        duration: "1 Day",
+        image: "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/17/0e/db/82.jpg",
+        review: "(180 reviews)",
+        score: "4.7",
+        description: `
 Chon Los Waterfall is a scenic natural destination in the Aoral area of Kampong Speu Province. It is surrounded by forest and mountainous landscapes, making it an attractive destination for hiking, nature exploration, and photography.
 
 Day 1: Forest Hiking and Waterfall Exploration
@@ -1839,18 +1839,18 @@ Evening:
 
 Safety: Arrange local guidance, wear proper hiking shoes, bring sufficient water, and avoid visiting during dangerous weather conditions.
 `
-  },
-  {
-    id: 53,
-    title: "Noreak Borei Museum",
-    location: "Kampong Speu",
-    booked: "350+",
-    price: 120,
-    duration: "1 Day",
-    image: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QYg6GHwdmsXgvxarOfVCIo3jkVLO9_3tThJJaHYz1x_Xci1NQxSaUEj7OuQFSBla9rriMGoRCL94Uh5lC9zTCKkAGw2mz_E2bu7ah6aNQULef_dLMP-3w5PzSHwhoe8d3xrh8n=s1360-w1360-h1020-rw",
-    review: "(150 reviews)",
-    score: "4.5",
-    description: `
+    },
+    {
+        id: 53,
+        title: "Noreak Borei Museum",
+        location: "Kampong Speu",
+        booked: "350+",
+        price: 120,
+        duration: "1 Day",
+        image: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QYg6GHwdmsXgvxarOfVCIo3jkVLO9_3tThJJaHYz1x_Xci1NQxSaUEj7OuQFSBla9rriMGoRCL94Uh5lC9zTCKkAGw2mz_E2bu7ah6aNQULef_dLMP-3w5PzSHwhoe8d3xrh8n=s1360-w1360-h1020-rw",
+        review: "(150 reviews)",
+        score: "4.5",
+        description: `
 Noreak Borei Museum is a cultural attraction in Kampong Speu Province. It provides visitors with opportunities to discover Cambodian cultural heritage, Buddhist artifacts, historical objects, and traditional artistic displays.
 
 Day 1: Cultural and Historical Discovery
@@ -1870,18 +1870,18 @@ Evening:
 
 Safety: Respect cultural and religious objects, follow museum guidelines, and avoid touching displayed artifacts.
 `
-  },
-  {
-    id: 54,
-    title: "Phum Domnak Domrey Resort",
-    location: "Kampong Speu",
-    booked: "550+",
-    price: 120,
-    duration: "1 Day",
-    image: "https://www.cambodiahotelassociation.com.kh/wp-content/uploads/2026/01/domnakdomreyresort-pool-1024x640.jpg",
-    review: "(200 reviews)",
-    score: "4.6",
-    description: `
+    },
+    {
+        id: 54,
+        title: "Phum Domnak Domrey Resort",
+        location: "Kampong Speu",
+        booked: "550+",
+        price: 120,
+        duration: "1 Day",
+        image: "https://www.cambodiahotelassociation.com.kh/wp-content/uploads/2026/01/domnakdomreyresort-pool-1024x640.jpg",
+        review: "(200 reviews)",
+        score: "4.6",
+        description: `
 Phum Domnak Domrey Resort is a recreational destination in Kampong Speu Province, located near the Kirirom area. It offers a relaxing countryside atmosphere surrounded by natural scenery and outdoor recreational facilities.
 
 Day 1: Resort Relaxation and Outdoor Activities
@@ -1901,7 +1901,7 @@ Evening:
 
 Safety: Follow resort regulations, supervise children during outdoor activities, and check activity fees and availability before visiting.
 `
-  },
+    },
     {
         id: 55,
         title: "Angkor Wat Temple",
@@ -2544,9 +2544,9 @@ on approved routes, do not disturb wildlife, and
 bring plenty of water, sun protection, and first aid.
 `
     },
-    
 
-   // ==================== KAMPOT (9) ====================
+
+    // ==================== KAMPOT (9) ====================
     {
         id: 73,
         title: "Bokor Mountain",
@@ -2590,16 +2590,16 @@ Safety: Bring a light jacket for cool and misty weather, drive carefully on wind
 `
     },
     {
-    id: 74,
-    title: "Phnom Damrei (Elephant Mountain)",
-    location: "Kampot",
-    booked: "600+",
-    price: 80,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/phnom_domrei.jpg",
-    review: "(850 reviews)",
-    score: "4.6",
-    description: `
+        id: 74,
+        title: "Phnom Damrei (Elephant Mountain)",
+        location: "Kampot",
+        booked: "600+",
+        price: 80,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/phnom_domrei.jpg",
+        review: "(850 reviews)",
+        score: "4.6",
+        description: `
 Phnom Damrei, meaning Elephant Mountain, is a natural
 attraction located in Kampong Trach District, Kampot
 Province, Cambodia. It is known for its mountain
@@ -2627,18 +2627,18 @@ Safety: Wear comfortable shoes, bring drinking water,
 avoid climbing dangerous areas, and respect the
 surrounding natural environment.
 `
-},
-{
-    id: 75,
-    title: "Kampot Riverside",
-    location: "Kampot",
-    booked: "2k+",
-    price: 50,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/kompot_riverside.jpg",
-    review: "(2.1k reviews)",
-    score: "4.9",
-    description: `
+    },
+    {
+        id: 75,
+        title: "Kampot Riverside",
+        location: "Kampot",
+        booked: "2k+",
+        price: 50,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/kompot_riverside.jpg",
+        review: "(2.1k reviews)",
+        score: "4.9",
+        description: `
 Kampot Riverside is one of the most beautiful and
 relaxing public spaces in Kampot, Cambodia. Located
 along the Preaek Tuek Chhu River, it is famous for its
@@ -2668,18 +2668,18 @@ Safety: Stay aware of traffic when walking near
 the riverside, avoid swimming in unfamiliar areas,
 and keep personal belongings secure.
 `
-},
-{
-    id: 76,
-    title: "La Plantation Pepper Farm",
-    location: "Kampot",
-    booked: "1.5k+",
-    price: 90,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/pepper_farm.jpg",
-    review: "(1.3k reviews)",
-    score: "4.8",
-    description: `
+    },
+    {
+        id: 76,
+        title: "La Plantation Pepper Farm",
+        location: "Kampot",
+        booked: "1.5k+",
+        price: 90,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/pepper_farm.jpg",
+        review: "(1.3k reviews)",
+        score: "4.8",
+        description: `
 La Plantation is a famous pepper farm in Kampot,
 Cambodia. It offers visitors an opportunity to discover
 the traditional cultivation of Kampot pepper, learn about
@@ -2709,18 +2709,18 @@ Safety: Follow the farm's visitor instructions,
 wear comfortable shoes, stay on designated paths,
 and respect the agricultural environment.
 `
-},
-{
-    id: 77,
-    title: "Popokvil Waterfall",
-    location: "Kampot",
-    booked: "900+",
-    price: 100,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/popovill_waterfall.jpg",
-    review: "(1.1k reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 77,
+        title: "Popokvil Waterfall",
+        location: "Kampot",
+        booked: "900+",
+        price: 100,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/popovill_waterfall.jpg",
+        review: "(1.1k reviews)",
+        score: "4.7",
+        description: `
 Popokvil Waterfall is a beautiful natural attraction
 located within Preah Monivong Bokor National Park
 in Kampot Province. Surrounded by green forests and
@@ -2749,18 +2749,18 @@ Safety: Be careful on slippery rocks, avoid entering
 strong water currents, and follow park regulations.
 Check the weather before visiting.
 `
-},
-{
-    id: 78,
-    title: "Kampot Salt Fields",
-    location: "Kampot",
-    booked: "700+",
-    price: 60,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/salt_field.jpg",
-    review: "(780 reviews)",
-    score: "4.6",
-    description: `
+    },
+    {
+        id: 78,
+        title: "Kampot Salt Fields",
+        location: "Kampot",
+        booked: "700+",
+        price: 60,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/salt_field.jpg",
+        review: "(780 reviews)",
+        score: "4.6",
+        description: `
 Kampot Salt Fields are an important agricultural
 attraction in Kampot Province, Cambodia. The fields
 are known for traditional salt production, large
@@ -2791,18 +2791,18 @@ Safety: Respect workers and private working areas.
 Wear sun protection, bring drinking water, and visit
 during the salt production season for the best experience.
 `
-},
-{
-    id: 79,
-    title: "Phnom Chhngok Cave Temple",
-    location: "Kampot",
-    booked: "850+",
-    price: 75,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/phnom chhngok cave_temple.jpg",
-    review: "(950 reviews)",
-    score: "4.8",
-    description: `
+    },
+    {
+        id: 79,
+        title: "Phnom Chhngok Cave Temple",
+        location: "Kampot",
+        booked: "850+",
+        price: 75,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/phnom chhngok cave_temple.jpg",
+        review: "(950 reviews)",
+        score: "4.8",
+        description: `
 Phnom Chhngok Cave Temple is a unique historical
 and religious attraction in Kampot Province, Cambodia.
 Located inside a limestone cave, it features an ancient
@@ -2832,18 +2832,18 @@ Safety: Wear shoes with good grip, watch your
 steps inside the cave, respect religious sites,
 and avoid touching or damaging ancient structures.
 `
-},
-{
-    id: 80,
-    title: "Teuk Chhou Rapids",
-    location: "Kampot",
-    booked: "1.1k+",
-    price: 85,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/tuek chhou_rapids.jpg",
-    review: "(1.2k reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 80,
+        title: "Teuk Chhou Rapids",
+        location: "Kampot",
+        booked: "1.1k+",
+        price: 85,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/tuek chhou_rapids.jpg",
+        review: "(1.2k reviews)",
+        score: "4.7",
+        description: `
 Teuk Chhou Rapids is a popular riverside recreation
 destination located approximately 8–9 km north of
 Kampot town. It is famous for its flowing water,
@@ -2874,18 +2874,18 @@ Safety: Check water conditions before swimming,
 avoid slippery rocks and strong currents, supervise
 children, and keep the riverside clean.
 `
-},
-{
-    id: 81,
-    title: "Kampot Old Town",
-    location: "Kampot",
-    booked: "1.3k+",
-    price: 65,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/kompot old_town.jpg",
-    review: "(1.4k reviews)",
-    score: "4.8",
-    description: `
+    },
+    {
+        id: 81,
+        title: "Kampot Old Town",
+        location: "Kampot",
+        booked: "1.3k+",
+        price: 65,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/kompot old_town.jpg",
+        review: "(1.4k reviews)",
+        score: "4.8",
+        description: `
 Kampot Old Town is a charming historical area in
 Kampot, Cambodia. It is well known for its French-colonial
 architecture, traditional shophouses, local markets,
@@ -2914,21 +2914,21 @@ Evening:
 Safety: Be careful when crossing roads, respect
 local residents, and keep personal belongings secure.
 `
-},
+    },
 
-// ==================== PREAH SIHANOUK ====================
+    // ==================== PREAH SIHANOUK ====================
 
-{
-    id: 82,
-    title: "Koh Rong Island",
-    location: "Preah Sihanouk",
-    booked: "340+",
-    price: 150,
-    duration: "3 Day",
-    image: "../../../assets/images/destinations/koh rong.jpg",
-    review: "(722 reviews)",
-    score: "4.7",
-    description: `
+    {
+        id: 82,
+        title: "Koh Rong Island",
+        location: "Preah Sihanouk",
+        booked: "340+",
+        price: 150,
+        duration: "3 Day",
+        image: "../../../assets/images/destinations/koh rong.jpg",
+        review: "(722 reviews)",
+        score: "4.7",
+        description: `
 Koh Rong Island off the coast of Preah Sihanouk is known for white sandy beaches, clear turquoise waters, tropical forest trails, and relaxed island evenings.
 
 Day 1: Boat Transfer and Beach Arrival
@@ -2971,18 +2971,18 @@ Evening:
 
 Safety: Wear a life jacket on boats, swim only in safe designated zones, apply reef-safe sunscreen and stay hydrated, and follow local marine and weather advisories.
 `
-},
-{
-    id: 83,
-    title: "Koh Rong Sanloem",
-    location: "Preah Sihanouk",
-    booked: "1.8k+",
-    price: 140,
-    duration: "2 Day",
-    image: "../../../assets/images/destinations/koh rong saloen.jpg",
-    review: "(1.7k reviews)",
-    score: "4.9",
-    description: `
+    },
+    {
+        id: 83,
+        title: "Koh Rong Sanloem",
+        location: "Preah Sihanouk",
+        booked: "1.8k+",
+        price: 140,
+        duration: "2 Day",
+        image: "../../../assets/images/destinations/koh rong saloen.jpg",
+        review: "(1.7k reviews)",
+        score: "4.9",
+        description: `
 Koh Rong Sanloem is a beautiful tropical island
 located near Sihanoukville, Cambodia. It is famous
 for its peaceful atmosphere, soft white sand, clear
@@ -3023,18 +3023,18 @@ Safety: Check ferry schedules, follow local boat
 instructions, protect yourself from the sun,
 and avoid swimming in rough sea conditions.
 `
-},
-{
-    id: 84,
-    title: "Otres Beach",
-    location: "Preah Sihanouk",
-    booked: "1.6k+",
-    price: 70,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/otres_beach.jpg",
-    review: "(1.4k reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 84,
+        title: "Otres Beach",
+        location: "Preah Sihanouk",
+        booked: "1.6k+",
+        price: 70,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/otres_beach.jpg",
+        review: "(1.4k reviews)",
+        score: "4.7",
+        description: `
 Otres Beach is a popular coastal destination in
 Sihanoukville, Preah Sihanouk Province, Cambodia.
 It is known for its sandy shoreline, ocean views,
@@ -3064,18 +3064,18 @@ Safety: Follow beach safety signs, avoid swimming
 during rough sea conditions, use sunscreen,
 and keep the beach clean.
 `
-},
-{
-    id: 85,
-    title: "Ream National Park",
-    location: "Preah Sihanouk",
-    booked: "950+",
-    price: 110,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/rean national_park.jpg",
-    review: "(1.2k reviews)",
-    score: "4.8",
-    description: `
+    },
+    {
+        id: 85,
+        title: "Ream National Park",
+        location: "Preah Sihanouk",
+        booked: "950+",
+        price: 110,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/rean national_park.jpg",
+        review: "(1.2k reviews)",
+        score: "4.8",
+        description: `
 Ream National Park is a beautiful protected natural
 area located in Preah Sihanouk Province, Cambodia.
 It is famous for its mangrove forests, coastal
@@ -3105,18 +3105,18 @@ Safety: Follow park regulations, avoid disturbing
 wildlife, use a local guide for boat activities,
 and bring drinking water and insect repellent.
 `
-},
-{
-    id: 86,
-    title: "Kbal Chhay Waterfall",
-    location: "Preah Sihanouk",
-    booked: "1.1k+",
-    price: 85,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/kbal chhay waterfall.jpg",
-    review: "(1.3k reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 86,
+        title: "Kbal Chhay Waterfall",
+        location: "Preah Sihanouk",
+        booked: "1.1k+",
+        price: 85,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/kbal chhay waterfall.jpg",
+        review: "(1.3k reviews)",
+        score: "4.7",
+        description: `
 Kbal Chhay Waterfall is a natural attraction located
 near Sihanoukville, Preah Sihanouk Province, Cambodia.
 Surrounded by green forests and beautiful natural
@@ -3145,18 +3145,18 @@ Safety: Be careful around slippery rocks, avoid
 swimming during strong water flow, check weather
 conditions, and keep the natural area clean.
 `
-},
-{
-    id: 87,
-    title: "Independence Beach",
-    location: "Preah Sihanouk",
-    booked: "1.3k+",
-    price: 65,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/independence beach.jpg",
-    review: "(1.1k reviews)",
-    score: "4.6",
-    description: `
+    },
+    {
+        id: 87,
+        title: "Independence Beach",
+        location: "Preah Sihanouk",
+        booked: "1.3k+",
+        price: 65,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/independence beach.jpg",
+        review: "(1.1k reviews)",
+        score: "4.6",
+        description: `
 Independence Beach is a coastal attraction in
 Sihanoukville, Preah Sihanouk Province, Cambodia.
 It is known for its ocean views, sandy shoreline,
@@ -3186,18 +3186,18 @@ Safety: Follow beach regulations, avoid swimming
 in unsafe areas, protect yourself from the sun,
 and keep personal belongings secure.
 `
-},
-{
-    id: 88,
-    title: "Ochheuteal Beach",
-    location: "Preah Sihanouk",
-    booked: "1.9k+",
-    price: 75,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/ochheuteal_beach.jpg",
-    review: "(1.6k reviews)",
-    score: "4.7",
-    description: `
+    },
+    {
+        id: 88,
+        title: "Ochheuteal Beach",
+        location: "Preah Sihanouk",
+        booked: "1.9k+",
+        price: 75,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/ochheuteal_beach.jpg",
+        review: "(1.6k reviews)",
+        score: "4.7",
+        description: `
 Ochheuteal Beach is one of the best-known urban
 beaches in Sihanoukville, Cambodia. It features
 a long sandy coastline, beautiful ocean views,
@@ -3227,18 +3227,18 @@ Safety: Check swimming conditions, follow
 lifeguard instructions where available, use
 sunscreen, and keep the beach clean.
 `
-},
-{
-    id: 89,
-    title: "Wat Leu",
-    location: "Preah Sihanouk",
-    booked: "800+",
-    price: 55,
-    duration: "1 Day",
-    image: "../../../assets/images/destinations/wat lue.jpg",
-    review: "(950 reviews)",
-    score: "4.8",
-    description: `
+    },
+    {
+        id: 89,
+        title: "Wat Leu",
+        location: "Preah Sihanouk",
+        booked: "800+",
+        price: 55,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/wat lue.jpg",
+        review: "(950 reviews)",
+        score: "4.8",
+        description: `
 Wat Leu is a Buddhist temple located on a hill
 in Sihanoukville, Preah Sihanouk Province, Cambodia.
 It is known for its traditional Khmer religious
@@ -3269,19 +3269,19 @@ Safety: Dress respectfully when visiting the temple,
 remove shoes where required, avoid disturbing
 worshippers, and respect religious customs.
 `
-},
+    },
 
-{
-id: 90,
-title: "Golden Lions Roundabout",
-location: "Preah Sihanouk",
-booked: "1k+",
-price: 40,
-duration: "1 Day",
-image: "../../../assets/images/destinations/golden lion.jpg",
-review: "(1.1k reviews)",
-score: "4.5",
-description: `
+    {
+        id: 90,
+        title: "Golden Lions Roundabout",
+        location: "Preah Sihanouk",
+        booked: "1k+",
+        price: 40,
+        duration: "1 Day",
+        image: "../../../assets/images/destinations/golden lion.jpg",
+        review: "(1.1k reviews)",
+        score: "4.5",
+        description: `
 Golden Lions Roundabout is one of the most
 recognizable landmarks in Sihanoukville, Cambodia.
 The golden lion statues have become a famous
@@ -3311,7 +3311,7 @@ Safety: Use designated pedestrian crossings,
 avoid standing in the roundabout, and be careful
 of moving traffic when taking photographs.
 `
-},
+    },
 
 
 

@@ -1,8 +1,24 @@
 const params = new URLSearchParams(location.search);
-const id = Number(params.get("id"));
 const listName = params.get("list") === "top" ? "top" : "all";
-const tour = (listName === "top" ? topTour : tours).find(t => t.id === id);
+const source = listName === "top" ? topTour : tours;
+const tour = params.has("id")
+    ? source.find(t => t.id === Number(params.get("id")))
+    : source[0];
 const box = document.getElementById("detail");
+
+function mapSrc(t) {
+    let m = (typeof mapEmbeds !== "undefined" && mapEmbeds[t.id]) || "";
+    m = m.trim();
+
+    if (m.startsWith("<iframe")) {                        // បិទភ្ជាប់ <iframe> ទាំងមូល
+        const s = m.match(/src="([^"]+)"/);
+        m = s ? s[1] : "";
+    }
+    if (m.startsWith("https://www.google.com/maps/embed")) return m;
+    return `https://maps.google.com/maps?q=${encodeURIComponent(
+        `${t.title}, ${t.location}, Cambodia`
+    )}&z=13&output=embed`;
+}
 
 if (!tour) {
     box.innerHTML = `<p class="empty">Tour not found. <a href="../tours/Tour.html">View tours</a></p>`;
@@ -17,6 +33,12 @@ if (!tour) {
             <article class="about">
                 <h2>About This Tour</h2>
                 <p class="desc">${(tour.description || "Details coming soon.").trim()}</p>
+
+                <h2 class="map-title">Location</h2>
+                <div class="map">
+                    <iframe src="${mapSrc(tour)}" loading="lazy" allowfullscreen
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
             </article>
             <form id="bookForm" class="book-box">
                 <h3>$${price} / person</h3>
@@ -40,12 +62,6 @@ if (!tour) {
 
     document.getElementById("bookForm").addEventListener("submit", e => {
         e.preventDefault();
-        const currentUser = sessionStorage.getItem("tourfcg_user");
-        const clash = currentUser && findActiveBookingOnDate(currentUser, date.value);
-        if (clash) {
-            alert(`You already have a booking on ${date.value} (${clash.tour}). Cancel it in Booking History first.`);
-            return;
-        }
         sessionStorage.setItem("booking", JSON.stringify({
             tourId: tour.id, list: listName, date: date.value, guests: Number(guests.value)
         }));
