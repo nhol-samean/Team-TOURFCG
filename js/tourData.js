@@ -1224,32 +1224,33 @@ Safety: Watch your step around uneven ancient stones, dress modestly when enteri
 
     {
         id: 32,
-        title: "Bat Cave",
+        title: "Phnom Proek",
         location: "Battambang",
         booked: "1,400+",
         price: 100,
         duration: "1 Day",
-        image: "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/5c/13/ab.jpg",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkt5DQXZ5ThhSRYV1OacboXKLNYfnPIAbquLW0vNmVyRZ1hG18uAdPauU&s=10",
         review: "(980 reviews)",
         score: "4.9",
         description: `
-The Bat Cave at Phnom Sampeau offers one of Cambodia's most extraordinary natural wildlife spectacles, as millions of wrinkle-lipped bats pour into the evening sky at dusk.
+Phnom Proek is a peaceful natural destination in Battambang Province, known for its beautiful mountain scenery, fresh air, and relaxing countryside atmosphere. Visitors can enjoy the natural surroundings and explore the local area.
 
-Day 1: Evening Bat Exodus Spectacle
+Day 1: Explore Phnom Proek
 Morning:
-- Explore Battambang's countryside villages and local craft markets.
-- Enjoy a relaxed local lunch in town.
+- Travel from Battambang town to Phnom Proek.
+- Enjoy the scenic countryside views along the way.
+- Explore the mountain area and surrounding nature.
 
 Afternoon:
-- Travel to the base of Phnom Sampeau in the late afternoon.
-- Settle into a comfortable viewing spot facing the cliffside cave mouth.
+- Discover the local surroundings and enjoy the peaceful atmosphere.
+- Take photos of the beautiful landscapes.
+- Relax and enjoy local food before returning to town.
 
 Evening:
-- Watch thousands upon thousands of bats emerge in a continuous swirling stream for nearly an hour.
-- Capture dramatic silhouette photographs against the sunset sky.
-- Return to Battambang for dinner.
+- Enjoy the sunset and the quiet countryside scenery.
+- Return to Battambang town.
 
-Safety: Observe quietly without using bright flashlights or lasers toward the cave, keep a respectful distance, and bring insect repellent for dusk.
+Safety: Wear comfortable shoes, bring drinking water, protect yourself from the sun, and follow local guidance when exploring the area.
 `
     },
 
