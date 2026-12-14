@@ -10,7 +10,7 @@ function mapSrc(t) {
     let m = (typeof mapEmbeds !== "undefined" && mapEmbeds[t.id]) || "";
     m = m.trim();
 
-    if (m.startsWith("<iframe")) {                        // បិទភ្ជាប់ <iframe> ទាំងមូល
+    if (m.startsWith("<iframe")) {                        
         const s = m.match(/src="([^"]+)"/);
         m = s ? s[1] : "";
     }

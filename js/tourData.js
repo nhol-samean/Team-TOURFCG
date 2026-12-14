@@ -639,7 +639,7 @@ and follow instructions from local site managers.
 
     {
         id: 16,
-        title: "Lam Da Beach",
+        title: "Koh Kong Krav Beach",
         location: "Koh Kong",
         booked: "250+",
         price: 75,
