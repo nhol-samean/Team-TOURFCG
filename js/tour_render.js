@@ -197,7 +197,7 @@ document.addEventListener("click", function(e) {
     const card = e.target.closest(".top-card");
     if (!card) return;
 
-    location.href = `/components/pages/toursDetail/Tourdetail.html?id=${card.dataset.id}&list=${card.dataset.list}`;
+    location.href = `/components/pages/toursDetail/TourDetail.html?id=${card.dataset.id}&list=${card.dataset.list}`;
 });
 
 renderTopTour();
