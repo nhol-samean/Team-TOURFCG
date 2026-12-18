@@ -14,7 +14,7 @@ function showInvoice(code, note) {
                 <button type="button" onclick="print()">Print</button>
                 ${b.status !== "Cancelled" ? `<button type="button" id="cancelBtn" class="danger">Cancel Booking</button>` : ""}
                 <a href="/components/pages/contact/profile.html">Booking History</a>
-                <a href="/components/pages/tours/tour.html">Back to Tours</a>
+                <a href="/components/pages/tours/Tour.html">Back to Tours</a>
             </div>
         </div>`;
     document.getElementById("cancelBtn")?.addEventListener("click", async () => {
@@ -24,7 +24,7 @@ function showInvoice(code, note) {
 }
 
 if (!tour) {
-    box.innerHTML = `<div class="card"><p>No booking selected.</p><a href="/components/pages/tours/tour.html">View tours</a></div>`;
+    box.innerHTML = `<div class="card"><p>No booking selected.</p><a href="/components/pages/tours/Tour.html">View tours</a></div>`;
 } else if (!user) {
     location.href = "/components/pages/contact/login.html";
 } else if (findActiveBookingOnDate(user, data.date)) {
